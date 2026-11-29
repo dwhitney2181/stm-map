@@ -1,4 +1,11 @@
 {
+"aberdeen|new south wales, australia": {
+"kind": "boundary/administrative",
+"lat": -32.16913,
+"lon": 150.89462,
+"osm": "Aberdeen, New South Wales, Australia",
+"tried": "2026-11-29T18:49:17+00:00"
+},
 "aberdeen|south dakota": {
 "kind": "boundary/administrative",
 "lat": 45.46498,
@@ -34,6 +41,13 @@
 "osm": "Agency, Agency Township, Wapello County, Iowa, 52530, United States",
 "tried": "2026-11-29T18:41:03+00:00"
 },
+"airdrie|alberta, canada": {
+"kind": "boundary/administrative",
+"lat": 51.28597,
+"lon": -114.01062,
+"osm": "Airdrie, Alberta, Canada",
+"tried": "2026-11-29T18:49:13+00:00"
+},
 "albia|iowa": {
 "kind": "boundary/administrative",
 "lat": 41.02646,
@@ -68,6 +82,13 @@
 "lon": -81.71508,
 "osm": "Alturas, Polk County, Florida, 33820, United States",
 "tried": "2026-11-29T18:34:12+00:00"
+},
+"alvo|nebraska": {
+"kind": "boundary/administrative",
+"lat": 40.87194,
+"lon": -96.38751,
+"osm": "Alvo, Greenwood Precinct, Cass County, Nebraska, United States",
+"tried": "2026-11-29T18:49:06+00:00"
 },
 "ambridge|pennsylvania": {
 "kind": "boundary/administrative",
@@ -110,6 +131,13 @@
 "lon": -93.29134,
 "osm": "Andover, Anoka County, Minnesota, 55304, United States",
 "tried": "2026-11-29T18:38:25+00:00"
+},
+"andover|minnesota": {
+"kind": "boundary/administrative",
+"lat": 45.2333,
+"lon": -93.29134,
+"osm": "Andover, Anoka County, Minnesota, 55304, United States",
+"tried": "2026-11-29T18:49:08+00:00"
 },
 "anniston|alabama": {
 "kind": "boundary/administrative",
@@ -180,6 +208,13 @@
 "lon": -106.82356,
 "osm": "Aspen, Pitkin County, Colorado, United States",
 "tried": "2026-11-29T18:41:17+00:00"
+},
+"atascocita|texas": {
+"kind": "place/town",
+"lat": 29.99901,
+"lon": -95.16201,
+"osm": "Atascocita, Harris County, Texas, 77346, United States",
+"tried": "2026-11-29T18:49:12+00:00"
 },
 "atchison|kansas": {
 "kind": "boundary/administrative",
@@ -293,6 +328,13 @@
 "osm": "Beckley, Raleigh County, West Virginia, 25801, United States",
 "tried": "2026-11-29T18:37:06+00:00"
 },
+"beckley|west virginia": {
+"kind": "boundary/administrative",
+"lat": 37.77817,
+"lon": -81.18816,
+"osm": "Beckley, Raleigh County, West Virginia, 25801, United States",
+"tried": "2026-11-29T18:49:05+00:00"
+},
 "belfast|maine": {
 "kind": "boundary/administrative",
 "lat": 44.42618,
@@ -397,6 +439,13 @@
 "lon": -88.88938,
 "osm": "Biloxi, Harrison County, Mississippi, United States",
 "tried": "2026-11-29T18:39:36+00:00"
+},
+"bismarck|north dakota": {
+"kind": "boundary/administrative",
+"lat": 46.80833,
+"lon": -100.78374,
+"osm": "Bismarck, Burleigh County, North Dakota, United States",
+"tried": "2026-11-29T18:49:09+00:00"
 },
 "bismark|north dakota": {
 "kind": "boundary/administrative",
@@ -531,6 +580,13 @@
 "osm": "Brownington, Orleans County, Vermont, United States",
 "tried": "2026-11-29T18:37:02+00:00"
 },
+"brownstown township|michigan": {
+"kind": "boundary/administrative",
+"lat": 42.15292,
+"lon": -83.27532,
+"osm": "Brownstown Charter Township, Wayne County, Michigan, 48134, United States",
+"tried": "2026-11-29T18:49:01+00:00"
+},
 "brownsville township|michigan": {
 "kind": "place/hamlet",
 "lat": 41.8781,
@@ -635,6 +691,13 @@
 "lon": -94.23845,
 "osm": "Cameron, Clinton County, Missouri, 64429, United States",
 "tried": "2026-11-29T18:38:39+00:00"
+},
+"camp sherman|oregon": {
+"kind": "place/hamlet",
+"lat": 44.46009,
+"lon": -121.64323,
+"osm": "Camp Sherman, Jefferson County, Oregon, 97730, United States",
+"tried": "2026-11-29T18:49:20+00:00"
 },
 "canistota|south dakota": {
 "kind": "boundary/administrative",
@@ -1679,6 +1742,13 @@
 "osm": "Festus, River View Township, Jefferson County, Missouri, 63028, United States",
 "tried": "2026-11-29T18:34:25+00:00"
 },
+"fillmore|utah": {
+"kind": "boundary/administrative",
+"lat": 38.96881,
+"lon": -112.32359,
+"osm": "Fillmore, Millard County, Utah, 84631, United States",
+"tried": "2026-11-29T18:49:14+00:00"
+},
 "fishkill|new york": {
 "kind": "boundary/administrative",
 "lat": 41.53557,
@@ -1741,6 +1811,13 @@
 "lon": -85.24566,
 "osm": "Fort Oglethorpe, Catoosa County, Georgia, 30742, United States",
 "tried": "2026-11-29T18:36:37+00:00"
+},
+"fort pierce|florida": {
+"kind": "boundary/administrative",
+"lat": 27.44671,
+"lon": -80.32561,
+"osm": "Fort Pierce, Saint Lucie County, Florida, United States",
+"tried": "2026-11-29T18:49:16+00:00"
 },
 "fort smith|montana": {
 "kind": "place/locality",
@@ -1826,12 +1903,26 @@
 "osm": "Gaffney, Cherokee County, South Carolina, 29342, United States",
 "tried": "2026-11-29T18:34:42+00:00"
 },
+"gainesboro|tennessee": {
+"kind": "boundary/administrative",
+"lat": 36.35543,
+"lon": -85.65887,
+"osm": "Gainesboro, Jackson County, Middle Tennessee, Tennessee, United States",
+"tried": "2026-11-29T18:48:59+00:00"
+},
 "gander|newfoundland,\ncanada": {
 "kind": "boundary/administrative",
 "lat": 48.95923,
 "lon": -54.61879,
 "osm": "Gander, Newfoundland, Newfoundland and Labrador, Canada",
 "tried": "2026-11-29T18:31:52+00:00"
+},
+"gander|newfoundland, canada": {
+"kind": "boundary/administrative",
+"lat": 48.95923,
+"lon": -54.61879,
+"osm": "Gander, Newfoundland, Newfoundland and Labrador, Canada",
+"tried": "2026-11-29T18:48:52+00:00"
 },
 "gans|oklahoma": {
 "kind": "boundary/administrative",
@@ -1958,6 +2049,13 @@
 "lon": -98.78041,
 "osm": "Great Bend, Barton County, Kansas, 67350, United States",
 "tried": "2026-11-29T18:39:47+00:00"
+},
+"great linford|uk": {
+"kind": "boundary/administrative",
+"lat": 52.07178,
+"lon": -0.76004,
+"osm": "Great Linford, Wolverton, Milton Keynes, City of Milton Keynes, England, United Kingdom",
+"tried": "2026-11-29T18:48:51+00:00"
 },
 "greeley|colorado": {
 "kind": "boundary/administrative",
@@ -2638,6 +2736,10 @@
 "osm": "LaPlace, Saint John the Baptist Parish, Louisiana, 70068, United States",
 "tried": "2026-11-29T18:44:19+00:00"
 },
+"laporte|indiana": {
+"miss": true,
+"tried": "2026-11-29T18:48:55+00:00"
+},
 "largo|maryland": {
 "kind": "place/town",
 "lat": 38.88151,
@@ -2770,6 +2872,13 @@
 "lon": -71.17116,
 "osm": "Little Compton, Newport County, Rhode Island, United States",
 "tried": "2026-11-29T18:34:02+00:00"
+},
+"llanfair|wales, united kingdom": {
+"kind": "boundary/administrative",
+"lat": 52.85319,
+"lon": -4.07394,
+"osm": "Llanfair, Harlech, Gwynedd, Wales, United Kingdom",
+"tried": "2026-11-29T18:49:07+00:00"
 },
 "logan|ohio": {
 "kind": "boundary/administrative",
@@ -3030,6 +3139,13 @@
 "osm": "Mexborough, Doncaster, South Yorkshire, England, S64 9AU, United Kingdom",
 "tried": "2026-11-29T18:34:34+00:00"
 },
+"mexborough|south yorkshire, england": {
+"kind": "place/town",
+"lat": 53.49371,
+"lon": -1.291,
+"osm": "Mexborough, Doncaster, South Yorkshire, England, S64 9AU, United Kingdom",
+"tried": "2026-11-29T18:49:00+00:00"
+},
 "middle river|maryland": {
 "kind": "place/town",
 "lat": 39.33427,
@@ -3149,6 +3265,13 @@
 "osm": "Montville Township, Medina County, Ohio, United States",
 "tried": "2026-11-29T18:36:31+00:00"
 },
+"mooresville|missouri": {
+"kind": "boundary/administrative",
+"lat": 39.74529,
+"lon": -93.71771,
+"osm": "Mooresville, Livingston County, Missouri, United States",
+"tried": "2026-11-29T18:48:58+00:00"
+},
 "moorhead|minnesota": {
 "kind": "boundary/administrative",
 "lat": 46.87391,
@@ -3197,6 +3320,13 @@
 "lon": -117.00016,
 "osm": "Moscow, Latah County, Idaho, United States",
 "tried": "2026-11-29T18:38:15+00:00"
+},
+"moses lake|washington": {
+"kind": "boundary/administrative",
+"lat": 47.13014,
+"lon": -119.27808,
+"osm": "Moses Lake, Grant County, Washington, 98837, United States",
+"tried": "2026-11-29T18:49:03+00:00"
 },
 "moses|washington": {
 "kind": "place/hamlet",
@@ -3821,6 +3951,13 @@
 "osm": "Pocahontas, Randolph County, Arkansas, 72455, United States",
 "tried": "2026-11-29T18:40:00+00:00"
 },
+"pocomoke city|maryland": {
+"kind": "boundary/administrative",
+"lat": 38.07568,
+"lon": -75.56798,
+"osm": "Pocomoke City, Worcester County, Maryland, 21851, United States",
+"tried": "2026-11-29T18:49:15+00:00"
+},
 "port angeles|washington": {
 "kind": "boundary/administrative",
 "lat": 48.11815,
@@ -4283,6 +4420,20 @@
 "osm": "Socastee, Worthington Estates, Stalvey, Horry County, South Carolina, 29578, United States",
 "tried": "2026-11-29T18:39:46+00:00"
 },
+"south kingstown|rhode island": {
+"kind": "boundary/administrative",
+"lat": 41.45494,
+"lon": -71.53947,
+"osm": "South Kingstown, South County, Rhode Island, United States",
+"tried": "2026-11-29T18:48:57+00:00"
+},
+"south lake tahoe|california": {
+"kind": "boundary/administrative",
+"lat": 38.93193,
+"lon": -119.97802,
+"osm": "South Lake Tahoe, El Dorado County, California, United States",
+"tried": "2026-11-29T18:48:50+00:00"
+},
 "south salt lake|utah": {
 "kind": "boundary/administrative",
 "lat": 40.70747,
@@ -4416,6 +4567,13 @@
 "osm": "Stanford, Judith Basin County, Montana, United States",
 "tried": "2026-11-29T18:33:05+00:00"
 },
+"starke|florida": {
+"kind": "boundary/administrative",
+"lat": 29.94435,
+"lon": -82.11011,
+"osm": "Starke, Bradford County, Florida, 32091, United States",
+"tried": "2026-11-29T18:49:10+00:00"
+},
 "starkville|mississippi": {
 "kind": "boundary/administrative",
 "lat": 33.46387,
@@ -4450,6 +4608,13 @@
 "lon": -72.68562,
 "osm": "Stowe, Lamoille County, Vermont, 05672, United States",
 "tried": "2026-11-29T18:42:38+00:00"
+},
+"strathroy|ontario, canada": {
+"kind": "place/town",
+"lat": 42.95618,
+"lon": -81.62202,
+"osm": "Strathroy, Strathroy-Caradoc, Middlesex County, Southwestern Ontario, Ontario, N7G 1M7, Canada",
+"tried": "2026-11-29T18:48:56+00:00"
 },
 "streamwood|illinois": {
 "kind": "boundary/administrative",
@@ -4527,6 +4692,13 @@
 "lon": -96.83603,
 "osm": "Tea, Delapre Township, Lincoln County, South Dakota, 57064, United States",
 "tried": "2026-11-29T18:35:41+00:00"
+},
+"tellico plains|tennessee": {
+"kind": "boundary/administrative",
+"lat": 35.3626,
+"lon": -84.29402,
+"osm": "Tellico Plains, Monroe County, East Tennessee, Tennessee, United States",
+"tried": "2026-11-29T18:49:04+00:00"
 },
 "tequesta|florida": {
 "kind": "boundary/administrative",
@@ -4864,6 +5036,13 @@
 "osm": "Wenham, Essex County, Massachusetts, 01984, United States",
 "tried": "2026-11-29T18:45:14+00:00"
 },
+"west liberty|iowa": {
+"kind": "boundary/administrative",
+"lat": 41.57002,
+"lon": -91.26377,
+"osm": "West Liberty, Wapsinonoc Township, Muscatine County, Iowa, 52776, United States",
+"tried": "2026-11-29T18:49:19+00:00"
+},
 "west wendover|nevada": {
 "kind": "boundary/administrative",
 "lat": 40.74097,
@@ -4954,6 +5133,13 @@
 "lon": -93.42853,
 "osm": "Willard, Greene County, Missouri, United States",
 "tried": "2026-11-29T18:39:51+00:00"
+},
+"willard|ohio": {
+"kind": "boundary/administrative",
+"lat": 41.05311,
+"lon": -82.7263,
+"osm": "Willard, Huron County, Ohio, United States",
+"tried": "2026-11-29T18:49:18+00:00"
 },
 "williamsburg|indiana": {
 "kind": "place/village",
