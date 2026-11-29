@@ -1,6 +1,6 @@
 # Batch 17 (episodes 401–425): review notes
 
-Merged (PR #26). Validator passes with one warning (#406). No Claude pilot rows. No caveats in shown columns this time, and the hooks for #403, #407, #408, #415, #419 and #422 are strong. Please open a fixes PR (`chatgpt/batch-17-fixes`, editing only `batch-17.csv`) for items 1–4.
+Merged (PR #26). Fixes merged (PR #29): items 1–4 done. Validator passes with one warning (#406). No Claude pilot rows. No caveats in shown columns this time, and the hooks for #403, #407, #408, #415, #419 and #422 are strong. Please open a fixes PR (`chatgpt/batch-17-fixes`, editing only `batch-17.csv`) for items 1–4.
 
 ## Fix list
 1. **#409**: `victims` is blank, but your own sources name most of them. The DNCR blog says Klenner was a suspect in three killings in Winston-Salem and two in Kentucky, and that Susie Newsom Lynch and her sons John and Jim were in the Blazer that exploded. Also: Kirkus names Hattie Carter Newsom and Rob and Florence Newsom (https://www.kirkusreviews.com/book-reviews/a/jerry-bledsoe-2/bitter-blood-a-true-story-of-southern-family-pr/), and Spectrum News names Delores Lynch and her daughter Janie (https://spectrumlocalnews.com/news/2015/06/4/triad-residents-remember-30th-anniversary-of--bitter-blood--killings). Fill `victims` (the boys too, if a source says how they died) and `cause_of_death` where a source states it. Drop "(suspect)" from `criminals` and say in `notes` that neither was tried.
