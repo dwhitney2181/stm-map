@@ -125,7 +125,8 @@
     border: 2px solid rgba(14,16,19,.9); box-shadow: 0 0 0 4px rgba(217,72,59,.25);
   }
   .cluster.mine { box-shadow: 0 0 0 4px rgba(217,72,59,.25), 0 0 0 6px var(--gold); }
-  .leaflet-container { font: inherit; }
+  .leaflet-container { font: inherit; background: #0b0d10; }
+  .dark-tiles { filter: invert(100%) hue-rotate(180deg) grayscale(55%) brightness(82%) contrast(88%); }
   .leaflet-tooltip.tip {
     background: var(--panel); color: var(--ink); border: 1px solid var(--line);
     box-shadow: 0 4px 14px rgba(0,0,0,.4); font-size: 12.5px; padding: 5px 8px;
@@ -295,9 +296,10 @@
   const HOME_ZOOM = window.innerWidth < 820 ? 3 : 4;
   const map = L.map("map", { zoomControl: false, worldCopyJump: true, minZoom: 2 }).setView([39.5, -97], HOME_ZOOM);
   L.control.zoom({ position: "bottomright" }).addTo(map);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-    maxZoom: 18, subdomains: "abcd",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  // OpenStreetMap's standard tiles (no API key), darkened with a CSS filter on .dark-tiles
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19, className: "dark-tiles",
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
   }).addTo(map);
 
   const legend = L.control({ position: "bottomleft" });
