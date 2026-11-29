@@ -198,7 +198,7 @@ def parse_feed_title(title):
         m = re.match(r"^(.*\S)\s+in\s+([^,]+,.+)$", parts[i])
         loc = m and place(m.group(2))
         if loc:
-            return num, " - ".join(parts[:i] + [m.group(1)] + parts[i + 1:]), loc
+            return num, " - ".join(parts[:i] + [m.group(1).rstrip(" ,;")] + parts[i + 1:]), loc
     return num, " - ".join(parts), None
 
 
@@ -278,7 +278,7 @@ def read_fan_sheet():
         if re.fullmatch(r"\d+", first_line):
             vcount = int(first_line)
             victims = victims.split("\n", 1)[1].strip() if "\n" in victims else ""
-        spoiler = re.split(r"\n-{3,}", get("spoiler"), 1)[0].strip()
+        spoiler = re.split(r"\n-{3,}", get("spoiler"), maxsplit=1)[0].strip()
         info = get("info")
         out[num] = {
             "title": title,

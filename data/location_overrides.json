@@ -1,1 +1,16 @@
-{}
+{
+  "by_episode": {
+    "338": {
+      "town": "Llanfairpwllgwyngyll (Anglesey)",
+      "region": "Wales, United Kingdom",
+      "lat": 53.2219,
+      "lon": -4.2097
+    }
+  },
+  "by_place": {
+    "LaPorte|Indiana": [
+      41.6106,
+      -86.7225
+    ]
+  }
+}
