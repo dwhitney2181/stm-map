@@ -1,10 +1,11 @@
-# Batch 30 (episodes 726–750): leads so far
+# Batch 30 (episodes 726–750): status
 
-Claude has rows for 727–734, 736 and 738. These are partial leads for the rest, from searches that ran out before they were confirmed. They're leads, not facts.
+All 25 episodes researched by Claude. Gaps to fill in a follow-up pass:
 
-- **#726** (Brunswick, GA): likely the May 1, 1989 killings of Patrick Russell Kappus (40) and his daughter Emma Kappus (15), found in a shed. The suspect's name was only partly found ("Roddy Elroy …").
-- **#735** (Keeling, VA): not the 2019 Bernard case. Still unidentified.
-- **#737** (Arab, AL), **#739** (Stab, KY), **#740** (Selma, NC): searched briefly, nothing confirmed.
-- **#741–750**: not searched yet.
-- **#728**: still needs Perry Carl Monroe's charge, conviction and sentence.
-- **#732**: still needs John R. Robinson's sentence and how Janice Barnett died (the 1995 Tennessee appeal opinions should have both).
+- **#726** Childress: outcome of the retrial after the 1996 Georgia Supreme Court reversal; whether there were co-defendants.
+- **#740** Grice: Marlow's first name; Grice's age and cause of death; Marlow's sentence; Howell's sentence after the 1994 resentencing order. The Justia opinions (State v. Howell 1994, State v. Marlow 1993) should have most of it.
+- **#742** Reynolds: exact charge and conviction date.
+- **#744** Moilanen: confirm conviction date and sentence in a news or court source (only TV recaps so far).
+- **#745** Reldan: whether the Heynes conviction stood; Heynes's age.
+- **#741** Leger: crime date and ages from a court source.
+- Ages missing: #730 victims, #732 victims, #737 Cathy Padgett.
