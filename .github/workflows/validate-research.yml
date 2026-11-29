@@ -6,10 +6,13 @@ on:
   pull_request:
     paths:
       - "data/research/**"
+      - "tools/validate_research.py"
   push:
     branches: [main]
     paths:
       - "data/research/**"
+      - "tools/validate_research.py"
+      - ".github/workflows/validate-research.yml"
 
 permissions:
   contents: read
