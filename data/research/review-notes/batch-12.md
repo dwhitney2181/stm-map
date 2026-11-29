@@ -14,3 +14,6 @@ Merged. Validator clean apart from one warning (#278 hook). Structure is fine an
 Strong: #276 (buried alive), #284 (fake detective), #290 (waterbed), #292 (fake assassin), #293 (the rabbi), #296 (Pizza Hut confession). #289 is fine because Roper v. Simmons really is what the case is known for.
 
 Rewrite these. They read like court history or are vague: #277, #278 (the validator warning), #279, #281, #282, #283, #286, #291, #294, #297, #300. Say what makes the case memorable, and use the episode title as the clue (e.g. #278 "He's Dead... Where's My Beer?", #281 "Adam Sandler Killed My Family", #287 "Meat Cleavers & Ham Fishing"). #297: Charlotte Perry was Bourque's estranged girlfriend, so the hook should say that directly.
+
+## After fixes (merged)
+Nearly everything is done, and the hooks are much better (#278, #279, #281, #287, #291). Still open: cause of death for #290 and #291, and Glenn Harrelson's cause in #296.
