@@ -1,0 +1,47 @@
+name: Update the map
+
+# Pulls the show's feed, the fan-made STM sheet and Desmond's own log,
+# places any new towns on the map, and commits the result.
+# A source that can't be read keeps its previous copy.
+on:
+  schedule:
+    - cron: "17 14 * * 5"   # Fridays 14:17 UTC (7:17 am Utah), after Thursday's episode
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "data/location_overrides.json"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stm-map-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download the feed and both sheets
+        env:
+          MY_SHEET_CSV_URL: ${{ vars.MY_SHEET_CSV_URL }}
+        run: python3 tools/fetch_sources.py
+      - name: Build the map data (geocoding new towns)
+        run: python3 tools/build.py
+      - name: Save if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Map update ($(date -u +'%b %d %H:%M UTC'))"
+          git pull --rebase origin main
+          git push origin HEAD:main

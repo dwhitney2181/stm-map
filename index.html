@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STMurder Map</title>
+<meta name="description" content="A fan-made map of every Small Town Murder episode: the town, the case, and how it ended.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23d9483b' stroke='%230e1013' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.css">
+<style>
+  :root {
+    --bg: #0e1013;
+    --panel: #15181d;
+    --panel-2: #1b1f26;
+    --ink: #ebe7df;
+    --muted: #9298a2;
+    --line: #2a2f38;
+    --red: #d9483b;
+    --gold: #e9b931;
+    --slate: #6f7b8c;
+    --manila: #ebe0c3;
+    --manila-dark: #d8c9a3;
+    --paper-ink: #2a2419;
+    --font-type: "Special Elite", "Courier New", monospace;
+    --font-body: "Public Sans", system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink); font: 14px/1.45 var(--font-body);
+    display: grid; grid-template-rows: auto 1fr; overflow: hidden;
+  }
+  button, input, select { font: inherit; color: inherit; }
+
+  /* ---------- header ---------- */
+  header {
+    display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+    padding: 10px 18px; border-bottom: 1px solid var(--line); background: var(--panel);
+  }
+  .brand { display: flex; align-items: baseline; gap: 12px; }
+  .brand h1 {
+    margin: 0; font: 26px/1 var(--font-type); letter-spacing: .04em; color: var(--ink);
+  }
+  .brand h1 span { color: var(--red); }
+  .brand p { margin: 0; color: var(--muted); font-size: 13px; }
+  .tally { margin-left: auto; display: flex; gap: 18px; }
+  .tally div { text-align: right; }
+  .tally b { display: block; font: 20px/1.1 var(--font-type); color: var(--ink); }
+  .tally small { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
+
+  /* ---------- layout ---------- */
+  main { display: grid; grid-template-columns: 380px 1fr; min-height: 0; position: relative; }
+  aside {
+    display: flex; flex-direction: column; min-height: 0;
+    background: var(--panel); border-right: 1px solid var(--line);
+  }
+  #map { min-height: 0; background: #0b0d10; }
+
+  /* ---------- controls ---------- */
+  .controls { padding: 14px 14px 10px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
+  .search {
+    width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--panel-2); outline: none;
+  }
+  .search:focus { border-color: var(--gold); }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  select {
+    flex: 1; min-width: 0; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--panel-2);
+  }
+  .chip {
+    padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line);
+    background: transparent; cursor: pointer; font-size: 12.5px; color: var(--muted);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .chip:hover { color: var(--ink); border-color: #3a404b; }
+  .chip[aria-pressed="true"] { color: #15181d; background: var(--ink); border-color: var(--ink); }
+  .chip .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .result-line { color: var(--muted); font-size: 12px; display: flex; justify-content: space-between; }
+  .linkish { background: none; border: 0; color: var(--gold); cursor: pointer; padding: 0; font-size: 12px; }
+
+  /* ---------- episode list ---------- */
+  #list { overflow-y: auto; flex: 1; min-height: 0; padding: 4px 0 12px; }
+  .ep {
+    display: grid; grid-template-columns: 52px 1fr; gap: 2px 10px; width: 100%;
+    padding: 9px 14px; border: 0; border-left: 3px solid transparent; background: none;
+    text-align: left; cursor: pointer;
+  }
+  .ep:hover { background: var(--panel-2); }
+  .ep.active { background: var(--panel-2); border-left-color: var(--gold); }
+  .ep .num { font: 15px/1.3 var(--font-type); color: var(--muted); grid-row: span 2; }
+  .ep .t { font-weight: 600; }
+  .ep .w { color: var(--muted); font-size: 12.5px; display: flex; gap: 6px; align-items: center; }
+  .ep .w .dot { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+  .ep .nopin { font-size: 11px; color: var(--slate); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  .empty { padding: 30px 18px; color: var(--muted); text-align: center; }
+
+  /* ---------- stats ---------- */
+  details.stats { border-top: 1px solid var(--line); padding: 10px 14px; }
+  details.stats summary { cursor: pointer; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+  .bars { display: grid; gap: 5px; margin-top: 10px; }
+  .bar { display: grid; grid-template-columns: 110px 1fr 30px; gap: 8px; align-items: center; font-size: 12.5px; }
+  .bar button { background: none; border: 0; text-align: left; padding: 0; cursor: pointer; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar i { display: block; height: 8px; border-radius: 4px; background: var(--red); opacity: .8; }
+  .bar span { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* ---------- legend ---------- */
+  .legend {
+    background: rgba(21,24,29,.92); border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; font-size: 12px; color: var(--muted); display: grid; gap: 4px;
+  }
+  .legend div { display: flex; align-items: center; gap: 7px; }
+  .legend .dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #0e1013; box-shadow: 0 0 0 1px rgba(255,255,255,.25); }
+
+  /* ---------- pins & clusters ---------- */
+  .pin { border-radius: 50%; border: 2px solid #0e1013; box-shadow: 0 0 0 1px rgba(255,255,255,.3); }
+  .pin.sel { box-shadow: 0 0 0 3px var(--ink), 0 0 14px rgba(233,185,49,.8); }
+  .cluster {
+    display: grid; place-items: center; border-radius: 50%;
+    background: rgba(217,72,59,.88); color: #fff; font: 13px/1 var(--font-type);
+    border: 2px solid rgba(14,16,19,.9); box-shadow: 0 0 0 4px rgba(217,72,59,.25);
+  }
+  .cluster.mine { box-shadow: 0 0 0 4px rgba(217,72,59,.25), 0 0 0 6px var(--gold); }
+  .leaflet-container { font: inherit; }
+  .leaflet-tooltip.tip {
+    background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+    box-shadow: 0 4px 14px rgba(0,0,0,.4); font-size: 12.5px; padding: 5px 8px;
+  }
+  .leaflet-tooltip.tip::before { display: none; }
+  .leaflet-control-attribution { background: rgba(14,16,19,.75) !important; color: #7d838d !important; }
+  .leaflet-control-attribution a { color: #a7adb6 !important; }
+  .leaflet-bar a { background: var(--panel) !important; color: var(--ink) !important; border-color: var(--line) !important; }
+
+  /* ---------- case file ---------- */
+  #case {
+    position: absolute; top: 14px; right: 14px; bottom: 14px; width: min(460px, calc(100% - 28px));
+    z-index: 1000; display: none; flex-direction: column;
+    filter: drop-shadow(0 18px 40px rgba(0,0,0,.55));
+  }
+  #case.open { display: flex; }
+  .tab {
+    align-self: flex-start; margin-left: 22px; padding: 6px 18px 4px;
+    background: var(--manila-dark); color: var(--paper-ink); border-radius: 10px 10px 0 0;
+    font: 13px/1.2 var(--font-type); letter-spacing: .08em;
+  }
+  .folder {
+    flex: 1; min-height: 0; overflow-y: auto; background: var(--manila); color: var(--paper-ink);
+    border-radius: 4px 10px 10px 10px; padding: 22px 24px 26px; position: relative;
+    background-image: repeating-linear-gradient(0deg, transparent 0 27px, rgba(80,60,20,.06) 27px 28px);
+  }
+  .close {
+    position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border-radius: 50%;
+    border: 1px solid rgba(42,36,25,.25); background: rgba(255,255,255,.35); cursor: pointer;
+    color: var(--paper-ink); font-size: 18px; line-height: 1;
+  }
+  .stamp {
+    display: inline-block; transform: rotate(-4deg); border: 2px solid #b3261e; color: #b3261e;
+    padding: 2px 10px; font: 15px/1.3 var(--font-type); letter-spacing: .1em; border-radius: 4px;
+    opacity: .85; margin-bottom: 10px;
+  }
+  .stamp.est { border-style: dashed; }
+  .folder h2 { font: 26px/1.15 var(--font-type); margin: 2px 40px 6px 0; }
+  .where { font-weight: 600; font-size: 15px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: #5e5440; font-size: 12.5px; margin-top: 4px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+  .tag { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; background: rgba(42,36,25,.1); }
+  .tag.gold { background: #e9b931; color: #2a2419; font-weight: 600; }
+  .sec { margin-top: 18px; }
+  .sec h3 {
+    font: 13px/1.2 var(--font-type); letter-spacing: .12em; text-transform: uppercase;
+    margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px dashed rgba(42,36,25,.35);
+    display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+  }
+  .src { font: 10.5px/1 var(--font-body); letter-spacing: .04em; text-transform: none; color: #6f6550; white-space: nowrap; }
+  .src.mine { color: #8a6a00; font-weight: 700; }
+  .blurb { margin: 0; white-space: pre-line; }
+  .along { margin: 8px 0 0; font-style: italic; color: #4a4232; white-space: pre-line; }
+  dl { margin: 0; display: grid; grid-template-columns: 112px 1fr; gap: 8px 12px; }
+  dt { font: 12px/1.45 var(--font-type); color: #6f6550; text-transform: uppercase; letter-spacing: .05em; }
+  dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+  .spoiler-wrap { position: relative; }
+  .spoilers-on .spoiler-wrap.hidden > :not(.reveal) { filter: blur(6px); user-select: none; pointer-events: none; }
+  .reveal { display: none; }
+  .spoilers-on .spoiler-wrap.hidden .reveal {
+    display: block; position: absolute; inset: 0; margin: auto; width: max-content; height: max-content;
+    background: var(--paper-ink); color: var(--manila); border: 0; border-radius: 6px;
+    padding: 8px 14px; font: 13px var(--font-type); letter-spacing: .06em; cursor: pointer; z-index: 2;
+  }
+  .not-logged { margin-top: 18px; padding: 10px 12px; border: 1px dashed rgba(42,36,25,.4); border-radius: 6px; font-size: 13px; color: #5e5440; }
+  .folder a { color: #7a2a12; }
+  .listen { display: inline-block; margin-top: 18px; font-weight: 600; }
+
+  footer.credits { padding: 10px 14px 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11.5px; }
+  footer.credits a { color: #b9bec6; }
+
+  /* ---------- small screens ---------- */
+  @media (max-width: 820px) {
+    body { display: block; overflow: auto; height: auto; }
+    header { padding: 10px 12px; }
+    .brand p { display: none; }
+    .tally { gap: 12px; }
+    .tally b { font-size: 17px; }
+    main { display: flex; flex-direction: column; }
+    #map { order: 1; height: 52vh; flex: none; }
+    aside { order: 2; border-right: 0; border-top: 1px solid var(--line); }
+    #list { flex: none; overflow: visible; }
+    .legend { font-size: 11px; padding: 6px 8px; }
+    #case { position: fixed; inset: 0; width: auto; top: 0; right: 0; bottom: 0; }
+    .tab { margin-top: 10px; }
+    .folder { border-radius: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>STMURDER <span>MAP</span></h1>
+    <p>Every Small Town Murder episode, pinned to its town.</p>
+  </div>
+  <div class="tally" aria-live="polite">
+    <div><b id="t-eps">–</b><small>episodes</small></div>
+    <div><b id="t-places">–</b><small>states &amp; countries</small></div>
+    <div><b id="t-mine">–</b><small>in my log</small></div>
+  </div>
+</header>
+
+<main>
+  <aside>
+    <div class="controls">
+      <input id="q" class="search" type="search" placeholder="Search towns, titles, names…" aria-label="Search episodes">
+      <div class="row">
+        <select id="region" aria-label="State or country"><option value="">All states &amp; countries</option></select>
+        <select id="sort" aria-label="Sort">
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+          <option value="place">By state, town</option>
+        </select>
+      </div>
+      <div class="row" role="group" aria-label="Filters">
+        <button class="chip" data-f="mine" aria-pressed="false"><span class="dot" style="background:var(--gold)"></span>My log</button>
+        <button class="chip" data-f="birds" aria-pressed="false">🐦 Birds</button>
+        <button class="chip" data-f="jr" aria-pressed="false">Jr. in the mix</button>
+        <button class="chip" data-f="meth" aria-pressed="false">Meth</button>
+        <button class="chip" data-f="express" aria-pressed="false">Express</button>
+        <button class="chip" data-f="spoil" aria-pressed="false" title="Blur victims, killers and outcomes until you click">Hide spoilers</button>
+      </div>
+      <div class="result-line"><span id="count">Loading…</span><button class="linkish" id="reset" hidden>Clear filters</button></div>
+    </div>
+    <div id="list" role="list"></div>
+    <details class="stats">
+      <summary>Most visited</summary>
+      <div class="bars" id="bars"></div>
+    </details>
+    <footer class="credits">
+      Fan-made, not affiliated with the show. Details come from my own log, the
+      <a href="https://docs.google.com/spreadsheets/d/1DQdMrm0Wgy9sMMbGjcbYOv3decc6yBPtDBXb2XSA3lg" target="_blank" rel="noopener">fan-made STM spreadsheet</a>
+      and the show's feed. Towns placed with OpenStreetMap. <span id="updated"></span>
+    </footer>
+  </aside>
+  <div id="map" aria-label="Map of episodes"></div>
+
+  <section id="case" aria-live="polite" aria-label="Case file">
+    <div class="tab" id="case-tab">CASE FILE</div>
+    <div class="folder" id="folder"></div>
+  </section>
+</main>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script>
+(() => {
+  const COLORS = { mine: "#e9b931", fan: "#d9483b", feed: "#6f7b8c" };
+  const state = { eps: [], byN: new Map(), filters: new Set(), q: "", region: "", sort: "new", sel: null };
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+  };
+
+  const tier = (e) => (e.mine ? "mine" : e.fan ? "fan" : "feed");
+  const place = (e) => [e.town, e.st || e.region].filter(Boolean).join(", ");
+  const year = (e) => (e.date || "").slice(0, 4);
+  const fmtDate = (d) => {
+    if (!d) return "";
+    const [y, m, day] = d.split("-").map(Number);
+    return new Date(y, m - 1, day).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  };
+
+  // ---------- map ----------
+  const HOME_ZOOM = window.innerWidth < 820 ? 3 : 4;
+  const map = L.map("map", { zoomControl: false, worldCopyJump: true, minZoom: 2 }).setView([39.5, -97], HOME_ZOOM);
+  L.control.zoom({ position: "bottomright" }).addTo(map);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+    maxZoom: 18, subdomains: "abcd",
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  }).addTo(map);
+
+  const legend = L.control({ position: "bottomleft" });
+  legend.onAdd = () => {
+    const d = L.DomUtil.create("div", "legend");
+    d.innerHTML =
+      `<div><span class="dot" style="background:${COLORS.mine}"></span>In my log</div>` +
+      `<div><span class="dot" style="background:${COLORS.fan}"></span>Details from the fan sheet</div>` +
+      `<div><span class="dot" style="background:${COLORS.feed}"></span>Show summary only</div>`;
+    return d;
+  };
+  legend.addTo(map);
+
+  const cluster = L.markerClusterGroup({
+    showCoverageOnHover: false, maxClusterRadius: 44, spiderfyDistanceMultiplier: 1.4,
+    iconCreateFunction(c) {
+      const kids = c.getAllChildMarkers();
+      const n = kids.length, size = n < 10 ? 30 : n < 50 ? 36 : n < 150 ? 42 : 48;
+      const hasMine = kids.some((m) => m.options.ep.mine);
+      return L.divIcon({ html: `<div class="cluster${hasMine ? " mine" : ""}" style="width:${size}px;height:${size}px">${n}</div>`, className: "", iconSize: [size, size] });
+    },
+  });
+  map.addLayer(cluster);
+  const markers = new Map();
+
+  function pinIcon(e, sel) {
+    const s = sel ? 18 : e.mine ? 15 : 13;
+    return L.divIcon({ className: "", iconSize: [s, s],
+      html: `<div class="pin${sel ? " sel" : ""}" style="width:${s}px;height:${s}px;background:${COLORS[tier(e)]}"></div>` });
+  }
+
+  // ---------- data ----------
+  fetch("data/episodes.json", { cache: "no-cache" })
+    .then((r) => r.json())
+    .then(init)
+    .catch(() => { $("#count").textContent = "Couldn't load the episode data."; });
+
+  function init(data) {
+    state.eps = data.episodes.map((e) => ({
+      ...e,
+      hay: [e.n, e.title, e.town, e.region, e.st, e.summary,
+            e.fan?.victims, e.fan?.perps, e.mine?.victims, e.mine?.criminals].join(" ").toLowerCase(),
+    }));
+    state.eps.forEach((e) => state.byN.set(e.n, e));
+    const regions = new Map();
+    state.eps.forEach((e) => { if (e.region) regions.set(e.region, (regions.get(e.region) || 0) + 1); });
+
+    $("#t-eps").textContent = state.eps.length.toLocaleString();
+    $("#t-places").textContent = regions.size;
+    $("#t-mine").textContent = state.eps.filter((e) => e.mine).length;
+    if (data.generated) $("#updated").textContent = `Updated ${new Date(data.generated).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}.`;
+
+    const sel = $("#region");
+    [...regions.keys()].sort().forEach((r) => sel.add(new Option(`${r} (${regions.get(r)})`, r)));
+
+    const top = [...regions.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+    const max = top[0]?.[1] || 1;
+    $("#bars").innerHTML = top.map(([r, n]) =>
+      `<div class="bar"><button data-r="${esc(r)}">${esc(r)}</button><i style="width:${(n / max) * 100}%"></i><span>${n}</span></div>`).join("");
+    $("#bars").addEventListener("click", (ev) => {
+      const b = ev.target.closest("button[data-r]");
+      if (b) { sel.value = b.dataset.r; state.region = b.dataset.r; render(true); }
+    });
+
+    for (const e of state.eps) {
+      if (e.lat == null) continue;
+      const m = L.marker([e.lat, e.lon], { icon: pinIcon(e), ep: e, keyboard: false });
+      m.bindTooltip(`<b>#${e.n}</b> ${esc(e.title)}<br>${esc(place(e))}`, { className: "tip", direction: "top", offset: [0, -8] });
+      m.on("click", () => open(e.n));
+      markers.set(e.n, m);
+    }
+
+    if (store.get("stm-spoil") === "1") toggleFilter("spoil", true);
+    render(false);
+    const h = location.hash.match(/ep=(\d+)/);
+    if (h && state.byN.has(+h[1])) open(+h[1], true);
+  }
+
+  // ---------- filtering ----------
+  function matches(e) {
+    const f = state.filters;
+    if (f.has("mine") && !e.mine) return false;
+    if (f.has("birds") && !e.birds) return false;
+    if (f.has("jr") && !e.fan?.jr) return false;
+    if (f.has("meth") && !e.fan?.meth) return false;
+    if (f.has("express") && !e.express) return false;
+    if (state.region && e.region !== state.region) return false;
+    if (state.q) {
+      const words = state.q.split(/\s+/).filter(Boolean);
+      if (!words.every((w) => e.hay.includes(w))) return false;
+    }
+    return true;
+  }
+
+  function sorted(list) {
+    const s = state.sort;
+    return list.slice().sort((a, b) =>
+      s === "old" ? a.n - b.n :
+      s === "place" ? (a.region || "~").localeCompare(b.region || "~") || (a.town || "").localeCompare(b.town || "") || a.n - b.n :
+      b.n - a.n);
+  }
+
+  function render(fit) {
+    const shown = sorted(state.eps.filter(matches));
+    const onMap = shown.filter((e) => markers.has(e.n));
+
+    cluster.clearLayers();
+    cluster.addLayers(onMap.map((e) => markers.get(e.n)));
+
+    const active = state.filters.size - (state.filters.has("spoil") ? 1 : 0) + (state.q ? 1 : 0) + (state.region ? 1 : 0);
+    $("#reset").hidden = active === 0;
+    const off = shown.length - onMap.length;
+    $("#count").textContent = `${shown.length.toLocaleString()} episode${shown.length === 1 ? "" : "s"}` + (off ? ` · ${off} not pinned` : "");
+
+    const list = $("#list");
+    if (!shown.length) {
+      list.innerHTML = `<div class="empty">No episodes match.<br>Try fewer filters.</div>`;
+    } else {
+      list.innerHTML = shown.map((e) =>
+        `<button class="ep${state.sel === e.n ? " active" : ""}" role="listitem" data-n="${e.n}">` +
+        `<span class="num">#${e.n}${e.est ? "?" : ""}</span>` +
+        `<span class="t">${esc(e.title)}</span>` +
+        `<span class="w"><span class="dot" style="background:${COLORS[tier(e)]}"></span>${esc(place(e) || "Location unknown")}${year(e) ? " · " + year(e) : ""}` +
+        `${markers.has(e.n) ? "" : ' <span class="nopin">no pin</span>'}</span></button>`).join("");
+    }
+
+    if (fit && onMap.length) {
+      const b = L.latLngBounds(onMap.map((e) => [e.lat, e.lon]));
+      map.flyToBounds(b.pad(0.15), { maxZoom: 9, duration: 0.6 });
+    }
+  }
+
+  function toggleFilter(f, on) {
+    const btn = document.querySelector(`.chip[data-f="${f}"]`);
+    const now = on ?? !state.filters.has(f);
+    now ? state.filters.add(f) : state.filters.delete(f);
+    btn.setAttribute("aria-pressed", String(now));
+    if (f === "spoil") {
+      document.body.classList.toggle("spoilers-on", now);
+      store.set("stm-spoil", now ? "1" : "0");
+    }
+  }
+
+  document.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => {
+    toggleFilter(b.dataset.f);
+    if (b.dataset.f !== "spoil") render(false);
+  }));
+  let qt;
+  $("#q").addEventListener("input", (ev) => {
+    clearTimeout(qt);
+    qt = setTimeout(() => { state.q = ev.target.value.trim().toLowerCase(); render(false); }, 120);
+  });
+  $("#region").addEventListener("change", (ev) => { state.region = ev.target.value; render(true); });
+  $("#sort").addEventListener("change", (ev) => { state.sort = ev.target.value; render(false); });
+  $("#reset").addEventListener("click", () => {
+    ["mine", "birds", "jr", "meth", "express"].forEach((f) => toggleFilter(f, false));
+    state.q = ""; $("#q").value = ""; state.region = ""; $("#region").value = "";
+    render(false); map.flyTo([39.5, -97], HOME_ZOOM, { duration: 0.6 });
+  });
+  $("#list").addEventListener("click", (ev) => {
+    const b = ev.target.closest(".ep");
+    if (b) open(+b.dataset.n, true);
+  });
+
+  // ---------- case file ----------
+  function field(label, val) {
+    return val ? `<dt>${esc(label)}</dt><dd>${esc(val)}</dd>` : "";
+  }
+  function section(title, srcLabel, srcClass, body, spoiler) {
+    if (!body) return "";
+    const inner = spoiler
+      ? `<div class="spoiler-wrap hidden">${body}<button class="reveal" type="button">Open the file</button></div>`
+      : body;
+    return `<div class="sec"><h3>${esc(title)}<span class="src ${srcClass}">${esc(srcLabel)}</span></h3>${inner}</div>`;
+  }
+
+  function caseHTML(e) {
+    const m = e.mine || {}, f = e.fan || {};
+    const tags = [];
+    if (e.mine) tags.push(`<span class="tag gold">In my log</span>`);
+    if (e.express) tags.push(`<span class="tag">Express episode</span>`);
+    if (e.live) tags.push(`<span class="tag">Live episode</span>`);
+    if (e.birds === true) tags.push(`<span class="tag">🐦 Birds mentioned</span>`);
+    if (e.birds === false) tags.push(`<span class="tag">No birds</span>`);
+    if (f.jr) tags.push(`<span class="tag">Jr. in the mix</span>`);
+    if (f.meth) tags.push(`<span class="tag">Meth involved</span>`);
+    if (f.hava) tags.push(`<span class="tag">Hava Nagila</span>`);
+
+    const meta = [
+      e.date && `Released ${fmtDate(e.date)}`,
+      (m.crime_date || f.crime_date) && `Crime: ${m.crime_date || f.crime_date}`,
+      e.length && `Length: ${e.length}`,
+    ].filter(Boolean).map((s) => `<span>${esc(s)}</span>`).join("");
+
+    let html = `<button class="close" type="button" aria-label="Close case file">×</button>` +
+      `<div class="stamp${e.est ? " est" : ""}" title="${e.est ? "Number estimated from release order" : ""}">No. ${e.n}${e.est ? "?" : ""}</div>` +
+      `<h2>${esc(e.title)}</h2>` +
+      `<div class="where">${esc([e.town, e.region].filter(Boolean).join(", ") || "Location unknown")}</div>` +
+      `<div class="meta">${meta}</div>` +
+      (tags.length ? `<div class="tags">${tags.join("")}</div>` : "");
+
+    const blurb = (e.summary ? `<p class="blurb">${esc(e.summary)}</p>` : "") + (e.along ? `<p class="along">${esc(e.along)}</p>` : "");
+    html += section("This week", e.src?.includes("feed") ? "from the show" : "from the fan sheet", "", blurb, false);
+
+    if (e.mine) {
+      const body = `<dl>${field("Victims", m.victims)}${field("Cause of death", m.cause)}${field("Criminals", m.criminals)}` +
+        `${field("Charge", m.charge)}${field("Sentence", m.sentence)}${field("Convicted", m.conviction)}` +
+        `${field("Last meal", m.last_meal)}${field("Claim to fame", m.claim)}</dl>`;
+      html += section("Cast of characters", "from my log", "mine", body.length > 9 ? body : "", true);
+      if (m.song) html += section("Song", "from my log", "mine", `<p class="blurb">${esc(m.song)}</p>`, false);
+    }
+    if (e.fan && (f.victims || f.perps || f.outcome || f.spoiler || f.survivors)) {
+      const vic = f.victims ? (f.victim_count ? `${f.victim_count} killed\n` : "") + f.victims : "";
+      const body = `<dl>${field("Victims", vic)}${field("Perpetrators", f.perps)}${field("Survivors", f.survivors)}` +
+        `${field("Outcome", f.outcome)}${field("In short", f.spoiler)}</dl>`;
+      html += section(e.mine ? "Fan sheet notes" : "Cast of characters", "from the fan sheet", "", body, true);
+      if (f.source_link) html += `<p style="font-size:12.5px;margin:8px 0 0">Source the fan sheet cites: <a href="${esc(f.source_link)}" target="_blank" rel="noopener">${esc(new URL(f.source_link).hostname)}</a></p>`;
+    }
+    if (!e.mine && !e.fan) {
+      html += `<div class="not-logged">Nothing logged on this one yet: no victims, sentences or birds on file.</div>`;
+    }
+    if (f.triggers) html += section("Trigger warnings", "from the fan sheet", "", `<p class="blurb">${esc(f.triggers)}</p>`, false);
+    if (e.link) html += `<a class="listen" href="${esc(e.link)}" target="_blank" rel="noopener">Listen to this episode ↗</a>`;
+    if (e.lat == null) html += `<div class="not-logged">This one isn't pinned yet; its town couldn't be placed on the map.</div>`;
+    return html;
+  }
+
+  function open(n, fly) {
+    const e = state.byN.get(n);
+    if (!e) return;
+    if (state.sel != null && markers.has(state.sel)) markers.get(state.sel).setIcon(pinIcon(state.byN.get(state.sel)));
+    state.sel = n;
+    const folder = $("#folder");
+    folder.innerHTML = caseHTML(e);
+    folder.scrollTop = 0;
+    $("#case-tab").textContent = `CASE FILE · ${e.st || e.region || "UNKNOWN"}`;
+    $("#case").classList.add("open");
+    history.replaceState(null, "", `#ep=${n}`);
+    document.querySelectorAll(".ep.active").forEach((b) => b.classList.remove("active"));
+    const li = document.querySelector(`.ep[data-n="${n}"]`);
+    if (li) { li.classList.add("active"); if (fly) li.scrollIntoView({ block: "nearest" }); }
+    const m = markers.get(n);
+    if (m) {
+      m.setIcon(pinIcon(e, true));
+      if (fly) cluster.zoomToShowLayer(m, () => {
+        const z = Math.max(map.getZoom(), 7);
+        const pt = map.project(m.getLatLng(), z);
+        if (window.innerWidth > 820) pt.x += Math.min(230, map.getSize().x / 4); // keep pin clear of the folder
+        map.flyTo(map.unproject(pt, z), z, { duration: 0.6 });
+      });
+    }
+  }
+
+  function closeCase() {
+    $("#case").classList.remove("open");
+    if (state.sel != null && markers.has(state.sel)) markers.get(state.sel).setIcon(pinIcon(state.byN.get(state.sel)));
+    document.querySelectorAll(".ep.active").forEach((b) => b.classList.remove("active"));
+    state.sel = null;
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+
+  $("#folder").addEventListener("click", (ev) => {
+    if (ev.target.closest(".close")) return closeCase();
+    const r = ev.target.closest(".reveal");
+    if (r) r.parentElement.classList.remove("hidden");
+  });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && $("#case").classList.contains("open")) closeCase(); });
+})();
+</script>
+</body>
+</html>
