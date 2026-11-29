@@ -1,0 +1,30 @@
+# STMurder Map: notes for Claude
+
+An interactive map of every Small Town Murder episode, served by GitHub Pages at https://dwhitney2181.github.io/stm-map/. Desmond owns it. Claude is the lead developer and research reviewer; ChatGPT researches through branches and pull requests. **Read `RESEARCH.md` before any research or review**; it has the roles, the schema and the rules for facts.
+
+## How the pieces fit
+- `tools/fetch_sources.py` downloads the show's RSS feed, the old fan spreadsheet and Desmond's Google Sheet (tab "STM", gid 0) into `data/raw/`. `tools/build.py` merges them with `data/research/batch-*.csv` into `data/episodes.json`, `data/research/worklist.csv` and `data/case_details.csv`. `index.html` is the whole site.
+- Per field, the map uses Desmond's sheet first, then research, then the fan sheet. Never copy research into Desmond's sheet: his cells override the map, so a copy there would freeze old values. His sheet's "Case details (live)" tab reads `data/case_details.csv` on its own.
+- The "Update the map" Action runs weekly and on pushes that touch `tools/`, research batch files or overrides. It fetches, geocodes, rebuilds and commits the generated files. "Check research" runs the validator on PRs and pushes.
+- The map shows no source labels and no references to Desmond or the fan sheet, and no killers' photos (he asked; the answer was no).
+
+## Working in this environment
+- From the shell only GitHub is reachable. Feed, Sheets, OpenStreetMap and Wikipedia fetches happen in the Action, not here.
+- `gh` isn't authenticated. Read PRs, branches and Action runs with `curl -s https://api.github.com/repos/dwhitney2181/stm-map/...` (public repo).
+- Push with `git -c push.negotiate=true push origin main`. If it's rejected, `git pull --rebase origin main` first.
+- Commit only source files (research CSVs, `batches.csv`, review notes, code). The Action rebuilds and commits the generated files, so committing them yourself just risks conflicts.
+
+## Reviewing a ChatGPT pull request
+1. `git fetch origin "+refs/heads/BRANCH:refs/remotes/origin/BRANCH"`, then `git diff --stat main...origin/BRANCH`. It should change only its own `data/research/batch-NN.csv`.
+2. Check out that file from the branch, run `python3 tools/validate_research.py`, and diff its rows against `main`. Pilot rows by Claude must be unchanged.
+3. Spot-check a few rows against their sources (a couple of searches, not a re-research). Look for facts not in a listed source, calculated ages, caveats in shown columns, and `claim_to_fame` that's a summary or court history instead of the hook.
+4. Restore `main`'s copy, then either merge (`git merge --no-ff origin/BRANCH`, push; GitHub marks the PR merged) or write `data/research/review-notes/batch-NN.md` with a numbered fix list. Minor style issues: merge and note them for the next batch rather than sending the batch back.
+5. Update the batch's status and notes in `data/research/batches.csv`.
+
+## Researching a Claude batch
+- Start from `data/research/worklist.csv` (title, town, the show's summary, any old leads) and `data/research/review-notes/batch-NN.md` if there is one. Episodes after about #550 have no leads, so identify each case from the town plus the summary.
+- Budget about three searches per episode. If one won't resolve, skip it and list it in the batch's review-notes file for later rather than burning searches.
+- Write rows to `data/research/batch-NN.csv` with `researched_by` = `claude`, validate, commit and push one batch at a time.
+
+## Keeping usage down
+Desmond's usage is limited. Keep replies short. Don't re-read big files (`episodes.json` is large), and don't spawn subagents. When a chat gets long, finish the current batch and suggest starting a fresh chat; everything needed is in this repo.
