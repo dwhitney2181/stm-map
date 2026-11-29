@@ -29,4 +29,4 @@ batch,episodes,assigned_to,status,notes
 28,676-700,,open,
 29,701-725,,open,
 30,726-750,claude,in-progress,
-31,751-756,claude,in-progress,pilot rows done by claude: 755
+31,751-756,claude,merged,all 6 researched by claude; ready for chatgpt QA
