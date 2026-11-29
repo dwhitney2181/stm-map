@@ -1,7 +1,7 @@
 batch,episodes,assigned_to,status,notes
 01,1-25,chatgpt,merged,"merged (PRs: batch, fixes #1, round 2 #2)"
 02,26-50,chatgpt,merged,"merged (PR #3); gaps in 34, 37, 40 listed in review-notes/batch-02.md"
-03,51-75,chatgpt,in-progress,
+03,51-75,chatgpt,merged,merged (PR #4); claim_to_fame rewrites + fixes requested in review-notes/batch-03.md
 04,76-100,chatgpt,open,
 05,101-125,chatgpt,open,
 06,126-150,chatgpt,open,
