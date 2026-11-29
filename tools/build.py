@@ -51,7 +51,26 @@ US = {
 }
 BY_NAME = {v.lower(): k for k, v in US.items()}
 BY_NAME.update({"washington d.c.": "DC", "washington, d.c.": "DC", "d.c.": "DC",
-                "virgin islands": "VI"})
+                "virgin islands": "VI", "massachussets": "MA", "massachusets": "MA",
+                "conneticut": "CT", "pennsylvannia": "PA", "tennesee": "TN",
+                "missisippi": "MS", "louisianna": "LA", "west virgina": "WV"})
+
+# Places outside the US that can end an episode title ("Town, Ontario").
+INTL = {
+    "canada", "alberta", "british columbia", "manitoba", "new brunswick",
+    "newfoundland", "newfoundland and labrador", "nova scotia", "ontario", "quebec",
+    "saskatchewan", "prince edward island", "yukon", "england", "scotland", "wales",
+    "northern ireland", "ireland", "uk", "united kingdom", "australia",
+    "new south wales", "queensland", "south australia", "victoria",
+    "western australia", "tasmania", "northern territory", "new zealand", "mexico",
+    "germany", "france", "italy", "spain", "japan", "norway", "sweden", "iceland",
+    "netherlands", "belgium", "denmark", "finland", "south africa", "india",
+}
+ALIASES = {"can": "Canada", "u.k.": "UK", "u.k": "UK", "aus": "Australia", "nz": "New Zealand"}
+
+# Geocoder results that are a road, building, park etc. rather than a town.
+BAD_KINDS = ("highway/", "building/", "amenity/", "leisure/", "water/", "railway/",
+             "shop/", "tourism/", "office/", "natural/", "landuse/", "man_made/")
 
 
 # ---------------------------------------------------------------- helpers
@@ -68,9 +87,21 @@ def key(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
 
+def one_line(s):
+    """Fan-sheet cells sometimes carry notes ("Ontario,\\nCanada", "...\\n\\n1ST INTL
+    EPISODE!!", "Florida,\\n&\\nTexas"): keep the first place, on one line."""
+    s = clean(s)
+    s = re.split(r"\n\s*\n", s, maxsplit=1)[0]
+    s = re.sub(r"\s*\n\s*", " ", s)
+    s = re.split(r"\s+&\s+|\s+/\s+", s, maxsplit=1)[0]
+    return s.strip(" ,;")
+
+
 def region_info(region):
     """'AR ', 'Arkansas' or 'Ontario, Canada' -> (display, state_abbr or None)."""
-    r = clean(region).rstrip(".")
+    r = one_line(region).rstrip(".")
+    parts = [p.strip() for p in r.split(",")]
+    r = ", ".join(ALIASES.get(p.lower(), p) for p in parts if p)
     if not r:
         return "", None
     up = r.upper()
@@ -135,6 +166,42 @@ def feed_summary(desc):
 
 
 # ------------------------------------------------------------ the sources
+def is_region(s):
+    s = s.strip().rstrip(".").lower()
+    return s.upper() in US or s in BY_NAME or s in INTL or s in ALIASES
+
+
+def parse_feed_title(title):
+    """'#272 - STM Express - Groundhog For Breakfast - Elizabeth, West Virginia'
+       '#11 - Murder & Worse in South Lake Tahoe, California - Part 1'
+       'Lawnmower Man - Willard, Ohio - SPECIAL GUEST: WILL FORTE!!'
+    -> (number or None, title, (town, region) or None)"""
+    parts = [p.strip() for p in re.split(r"\s+[-–—]\s+", title) if p.strip()]
+    num = None
+    if parts and re.fullmatch(r"#?\d+", parts[0]):
+        num = int(parts.pop(0).lstrip("#"))
+    if parts and re.fullmatch(r"stm express", parts[0], re.I):
+        parts.pop(0)
+    def place(s):  # "Town, Region" or "Town, Province, Country"
+        segs = [x.strip() for x in s.split(",")]
+        if 2 <= len(segs) <= 3 and segs[0] and is_region(segs[-1]):
+            return segs[0], ", ".join(segs[1:])
+        return None
+
+    # a whole segment that is the place, searched from the end
+    for i in range(len(parts) - 1, 0, -1):
+        loc = place(parts[i])
+        if loc:
+            return num, " - ".join(parts[:i] + parts[i + 1:]), loc
+    # older style: "Three Charred Bodies in Manistique, Michigan"
+    for i in range(len(parts) - 1, -1, -1):
+        m = re.match(r"^(.*\S)\s+in\s+([^,]+,.+)$", parts[i])
+        loc = m and place(m.group(2))
+        if loc:
+            return num, " - ".join(parts[:i] + [m.group(1)] + parts[i + 1:]), loc
+    return num, " - ".join(parts), None
+
+
 def read_feed():
     path = os.path.join(RAW, "feed.xml")
     if not os.path.exists(path):
@@ -143,19 +210,8 @@ def read_feed():
     items = []
     for it in root.iter("item"):
         title = clean(it.findtext("title"))
-        loc = None
-        parts = re.split(r"\s+[-–—]\s+", title)
-        if len(parts) >= 2 and "," in parts[-1]:
-            town, _, region = parts[-1].rpartition(",")
-            loc = (clean(town), clean(region))
-            name_parts = parts[:-1]
-        else:
-            name_parts = parts
-        num = first_int(it.findtext("itunes:episode", namespaces=NS) or "")
-        if name_parts and re.fullmatch(r"#?\d+", name_parts[0].strip()):
-            num = num or int(name_parts[0].strip().lstrip("#"))
-            name_parts = name_parts[1:]
-        name = " - ".join(name_parts).strip()
+        num, name, loc = parse_feed_title(title)
+        num = first_int(it.findtext("itunes:episode", namespaces=NS) or "") or num
         try:
             date = parsedate_to_datetime(it.findtext("pubDate") or "")
         except (TypeError, ValueError):
@@ -214,6 +270,8 @@ def read_fan_sheet():
         num, title = first_int(get("num")), get("title")
         if not num or not title:
             continue  # placeholder rows with only a number
+        if title.upper().startswith("DUPLICATE"):
+            continue  # #333 was pulled by the show
         victims = get("victims")
         vcount = None
         first_line = victims.split("\n", 1)[0].strip()
@@ -224,7 +282,7 @@ def read_fan_sheet():
         info = get("info")
         out[num] = {
             "title": title,
-            "town": get("town"),
+            "town": one_line(get("town")),
             "region": get("region"),
             "release": parse_date(get("release")),
             "express": yes(get("express")),
@@ -292,6 +350,14 @@ class Geocoder:
                 self.cache = json.load(f)
         except (OSError, ValueError):
             self.cache = {}
+        # forget earlier answers that were a road, park, building or a whole county
+        for k in list(self.cache):
+            v = self.cache[k]
+            town = k.split("|")[0]
+            county = (v.get("osm", "").split(",")[0].lower().endswith(" county")
+                      and "county" not in town)
+            if "lat" in v and (v.get("kind", "").startswith(BAD_KINDS) or county):
+                del self.cache[k]
 
     def save(self):
         with open(CACHE, "w", encoding="utf-8") as f:
@@ -309,8 +375,19 @@ class Geocoder:
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
 
+    @staticmethod
+    def _ok(f, town):
+        kind = f'{f.get("category", "")}/{f.get("type", "")}'
+        if kind.startswith(BAD_KINDS):
+            return False
+        name = (f.get("name") or "").lower()
+        if name.endswith(" county") and "county" not in town.lower():
+            return False
+        return True
+
     def lookup(self, town, region, abbr):
         town1 = re.split(r"\s*(?:/|&|\band\b|;)\s*", town)[0].strip()
+        town1 = re.sub(r"\s*\(.*?\)\s*", " ", town1).strip()  # "Cove Fort (Fillmore)"
         ck = f"{town1}|{region}".lower()
         hit = self.cache.get(ck)
         if hit and "lat" in hit:
@@ -326,27 +403,30 @@ class Geocoder:
             return None
         res = None
         try:
+            base = {"format": "jsonv2", "addressdetails": 1, "limit": 5}
             if abbr:
                 want = f"US-{abbr}"
                 attempts = [
-                    {"city": town1, "state": US[abbr], "country": "United States"},
+                    {"city": town1, "state": US[abbr], "country": "United States",
+                     "featureType": "settlement"},
+                    {"q": f"{town1}, {US[abbr]}, United States", "featureType": "settlement"},
                     {"q": f"{town1}, {US[abbr]}, United States"},
-                    {"q": f"{town1}, {US[abbr]}"},
                 ]
                 for a in attempts:
-                    found = self._get({**a, "format": "jsonv2", "addressdetails": 1,
-                                       "limit": 5})
-                    for f in found:
+                    for f in self._get({**base, **a}):
                         ad = f.get("address", {})
-                        if ad.get("ISO3166-2-lvl4") == want or ad.get("state") == US[abbr]:
+                        in_state = ad.get("ISO3166-2-lvl4") == want or ad.get("state") == US[abbr]
+                        if in_state and self._ok(f, town1):
                             res = f
                             break
                     if res:
                         break
             else:
-                found = self._get({"q": f"{town1}, {region}", "format": "jsonv2",
-                                   "addressdetails": 1, "limit": 1})
-                res = found[0] if found else None
+                for a in ({"q": f"{town1}, {region}", "featureType": "settlement"},
+                          {"q": f"{town1}, {region}"}):
+                    res = next((f for f in self._get({**base, **a}) if self._ok(f, town1)), None)
+                    if res:
+                        break
         except Exception as e:
             print(f"  geocode error for {town1}, {region}: {e}")
             return None
@@ -391,8 +471,9 @@ def main(argv):
     feed_by_num, feed_extra = {}, []
     for it in feed:
         n = it["num"] or by_title.get(key(it["name"]))
-        if n and n not in feed_by_num:
-            feed_by_num[n] = it
+        if n and (n not in feed_by_num or
+                  (it["type"] in ("", "full") and feed_by_num[n]["type"] not in ("", "full"))):
+            feed_by_num[n] = it  # a full episode beats a trailer with the same number
         elif it["loc"]:
             feed_extra.append(it)
 
@@ -415,18 +496,18 @@ def main(argv):
         src = [s for s, v in (("mine", m), ("fan", f), ("feed", fd)) if v]
 
         title = (fd and fd["name"]) or (f and f["title"]) or (m and m["title"])
-        if m and m.get("town"):
-            town, region = m["town"], m["region"]
-        elif f and f.get("town"):
-            town, region = f["town"], f["region"]
-        elif fd and fd["loc"]:
-            town, region = fd["loc"]
-        else:
-            town, region = "", ""
-        region_disp, abbr = region_info(region)
-        if not abbr and fd and fd["loc"] and key(fd["loc"][0]) == key(town):
-            # e.g. my log says "AR"; feed spells it out - either way we want the state
-            region_disp, abbr = region_info(fd["loc"][1])
+        # Where it happened: my log, then the show's own title, then the fan sheet.
+        # If one can't be placed (typo, wrong state), the next one is tried.
+        cands = []
+        for t, r in ((m and m.get("town"), m and m.get("region")),
+                     (fd and fd["loc"] and fd["loc"][0], fd and fd["loc"] and fd["loc"][1]),
+                     (f and f.get("town"), f and f.get("region"))):
+            if t:
+                disp, ab = region_info(r or "")
+                c = (one_line(t), disp, ab)
+                if c[0] and c not in cands:
+                    cands.append(c)
+        town, region_disp, abbr = cands[0] if cands else ("", "", None)
 
         date = (fd and fd["date"]) or (m and m.get("release")) or (f and f["release"])
 
@@ -476,7 +557,11 @@ def main(argv):
             lat, lon = ov_place[place_key]
             loc = {"lat": lat, "lon": lon}
         if not loc and ep["town"]:
-            loc = geo.lookup(ep["town"], ep["region"], ep["st"])
+            for t, r, ab in ([(ep["town"], ep["region"], ep["st"])] if o else cands):
+                loc = geo.lookup(t, r, ab)
+                if loc:
+                    ep["town"], ep["region"], ep["st"] = t, r, ab
+                    break
         if loc:
             ep["lat"], ep["lon"] = loc["lat"], loc["lon"]
         else:
