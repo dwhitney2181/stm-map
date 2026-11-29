@@ -1,6 +1,6 @@
 # Batch 09 (episodes 201–225): review notes
 
-Merged. Validator clean. Spot-check: #203 (Hampton officer Robert McLaughlin Sr. killed neighbor Robert Cushing, June 1, 1988; pardon hearing denied 2024) matches news reports, except the accomplice (fix 1). #214 hook (Thompson v. Oklahoma) is good.
+Merged, and fixes merged (all three items done). Validator clean. Spot-check: #203 (Hampton officer Robert McLaughlin Sr. killed neighbor Robert Cushing, June 1, 1988; pardon hearing denied 2024) matches news reports, except the accomplice (fix 1). #214 hook (Thompson v. Oklahoma) is good.
 
 ## Fixes (one PR, branch `chatgpt/batch-09-fixes`)
 1. #203 `criminals`: "His wife, Cook (accomplice)" → `Susan McLaughlin (later Cook; wife, accomplice)`. She was convicted of accomplice to first-degree murder, conspiracy and two counts of witness tampering, and is serving life without parole (InDepthNH, https://indepthnh.org/?p=428081). Add her to `charge` and `sentence`; McLaughlin Sr.'s conviction was 1990, first-degree murder and conspiracy, life without parole.
