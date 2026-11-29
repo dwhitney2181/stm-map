@@ -25,8 +25,8 @@ batch,episodes,assigned_to,status,notes
 24,576-600,chatgpt,open,
 25,601-625,chatgpt,open,
 26,626-650,chatgpt,open,
-27,651-675,,open,
-28,676-700,,open,
-29,701-725,,open,
-30,726-750,claude,in-progress,
+27,651-675,chatgpt,open,
+28,676-700,chatgpt,open,
+29,701-725,chatgpt,open,
+30,726-750,chatgpt,open,"claude researched 727-734, 736, 738 (728 and 732 need sentences); chatgpt: finish 726, 735, 737, 739-750 and fill gaps in 728/732"
 31,751-756,claude,merged,all 6 researched by claude; ready for chatgpt QA

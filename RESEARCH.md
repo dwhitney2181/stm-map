@@ -22,16 +22,17 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 **Current assignments**
 
-- Claude: batch 30 (726–750) and batch 31 (751–756), in progress.
-- ChatGPT: batches 01–26 (1–650), in order, starting with batch 01.
-- Batches 27–29 (651–725): unassigned.
-- Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526, 755). Leave those rows as they are; QA them instead (below).
+- ChatGPT: batches 01–30 (1–750), in order. Batch 01 is merged; fix the items in `data/research/review-notes/batch-01.md` on `chatgpt/batch-01-fixes` first, then continue with batch 02.
+- Batch 30: Claude already researched 727–734, 736 and 738. ChatGPT finishes 726, 735, 737 and 739–750, and fills the missing sentences for 728 and 732. Leave Claude's other rows as they are.
+- Claude: reviews and merges every research pull request, QAs ChatGPT's rows, and maintains the code. Batch 31 (751–756) is done and waiting for ChatGPT's QA.
+- Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
+- `batches.csv` on `main` is the source of truth. Re-read it before starting each batch.
 
 ## Workflow for a research batch
 
 1. Branch from the latest `main`: `chatgpt/batch-NN` (or `claude/batch-NN`).
 2. Add or edit **only** `data/research/batch-NN.csv`. If it doesn't exist, create it with the header below. Don't touch code, `data/episodes.json`, or any other generated file.
-3. Run `python3 tools/validate_research.py` if you can. The pull request runs it automatically either way, and a failing check won't be merged.
+3. Run `python3 tools/validate_research.py` if you can. **If you can't, open the pull request anyway**: the PR check runs it automatically, and a failing check won't be merged (Claude will say what to fix).
 4. Open one pull request per batch, titled `Research batch NN (episodes X–Y)`.
 5. Claude reviews it: the check has to pass, and Claude spot-checks rows against their sources. Claude either merges it or writes what needs fixing in `data/research/review-notes/batch-NN.md` on `main`.
 
