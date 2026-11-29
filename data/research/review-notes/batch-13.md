@@ -10,3 +10,6 @@ Merged. Validator clean. Good batch, with strong hooks in #301 (the OKCupid reco
 
 ## Hooks to rewrite
 These are meta or vague: #304 ("The episode also examines…"), #306 ("The court record describes…"), #316, #318, #320, #321, #322, #325. Don't describe the episode or the court record. Say what happened, and use the title as the clue (e.g. #322 "Ninja Cowboy Butcher", #325 "The Devil's Gift").
+
+## After fixes (merged)
+All items addressed. Cause of death is still blank for #305, #316 and #318.
