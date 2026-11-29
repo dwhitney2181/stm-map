@@ -1,25 +1,25 @@
 episode,batch,researched,title,town,region,released,show_summary,lead_link,lead_crime_date,lead_victims,lead_criminals
-1,01,no,A Quadruple Murder in Mississippi,Sarah,Mississippi,2017-01-18,"For our first episode, we look at a quadruple murder in the small town of Sarah, Mississippi.",http://www.clarkprosecutor.org/html/death/US/brawner1298.htm,"Apr 25, 2001","Carl Craft (47, ex-FIL),
+1,01,yes,A Quadruple Murder in Mississippi,Sarah,Mississippi,2017-01-18,"For our first episode, we look at a quadruple murder in the small town of Sarah, Mississippi.",http://www.clarkprosecutor.org/html/death/US/brawner1298.htm,"Apr 25, 2001","Carl Craft (47, ex-FIL),
 Jane Craft (47, ex-MIL),
 Barbara (23, ex-wife), &
 Paige (3, daughter).","Jan Michael Brawner, Jr. (23)"
-2,01,no,A Kidnapping & Murder - Part 1,Raynham,Massachusetts,2017-01-25,"This week, we check out what was the peaceful, affluent town of Raynham, Massachusetts, until a day in 1978 that changed everything. A monster of a human being becomes the stuff of nightmares with this brutal killing.",https://wbsm.com/the-death-of-james-kater-video/,"Sep 8, 1978",Mary Lou Arruda (15),James Kater
-3,01,no,A Kidnapping & Murder - Part 2,Raynham,Massachusetts,2017-02-01,"This week, we finish up the story of what was the peaceful, affluent town of Raynham, Massachusetts, until a day in 1978 that changed everything. A monster of a human being becomes the stuff of nightmares with this brutal killing.",https://wbsm.com/the-death-of-james-kater-video/,"Sep 8, 1978",Mary Lou Arruda (15),James Kater
-4,01,no,Three Charred Bodies,Manistique,Michigan,2017-02-08,"This week, we head to the tiny vacation town of Manistique, Michigan to see what happens when the case of 3 charred bodies, found in a burned out car is handled by a rookie prosecutor. Treachery, deceit, and extreme violence, followed by stupidity, ineptitude, and even more treachery. It's a twisted tale of stolen drugs, spurned advances, and revenge.",https://www.freep.com/story/news/local/michigan/2015/12/05/triple-homicide-upper-peninsula/75468204/,"Apr 17, 2015","Heather Aldridge (25),
+2,01,yes,A Kidnapping & Murder - Part 1,Raynham,Massachusetts,2017-01-25,"This week, we check out what was the peaceful, affluent town of Raynham, Massachusetts, until a day in 1978 that changed everything. A monster of a human being becomes the stuff of nightmares with this brutal killing.",https://wbsm.com/the-death-of-james-kater-video/,"Sep 8, 1978",Mary Lou Arruda (15),James Kater
+3,01,yes,A Kidnapping & Murder - Part 2,Raynham,Massachusetts,2017-02-01,"This week, we finish up the story of what was the peaceful, affluent town of Raynham, Massachusetts, until a day in 1978 that changed everything. A monster of a human being becomes the stuff of nightmares with this brutal killing.",https://wbsm.com/the-death-of-james-kater-video/,"Sep 8, 1978",Mary Lou Arruda (15),James Kater
+4,01,yes,Three Charred Bodies,Manistique,Michigan,2017-02-08,"This week, we head to the tiny vacation town of Manistique, Michigan to see what happens when the case of 3 charred bodies, found in a burned out car is handled by a rookie prosecutor. Treachery, deceit, and extreme violence, followed by stupidity, ineptitude, and even more treachery. It's a twisted tale of stolen drugs, spurned advances, and revenge.",https://www.freep.com/story/news/local/michigan/2015/12/05/triple-homicide-upper-peninsula/75468204/,"Apr 17, 2015","Heather Aldridge (25),
 Carrie Nelson (31),
 Jody Hutchinson (42)","Gary Cordell (Convicted),
 Kenneth ""Spark"" Brunke (?)"
-5,01,no,A Murder For Greed,Eaton,Ohio,2017-02-15,"This week, we check out the old fashioned town of Eaton, Ohio, where a man's sudden disappearance leads to an investigation that uses some crafty police work to get a confession in the case. This concludes with a gruesome discovery, that was right under everyone's nose, the whole time.","https://www.whio.com/news/sister-boyfriend-accused-preble-homicide/e1v5pxRtIhrVevhELpT7DK/
+5,01,yes,A Murder For Greed,Eaton,Ohio,2017-02-15,"This week, we check out the old fashioned town of Eaton, Ohio, where a man's sudden disappearance leads to an investigation that uses some crafty police work to get a confession in the case. This concludes with a gruesome discovery, that was right under everyone's nose, the whole time.","https://www.whio.com/news/sister-boyfriend-accused-preble-homicide/e1v5pxRtIhrVevhELpT7DK/
 
 https://www.daytondailynews.com/news/preble-couple-sentenced-murder-case/GBTYKeK01qybwPOyLRCB0I/","Jan 20, 2007",Timothy Johnson,"Pamela Henry (47),
 Adam Scott (28)"
 6,01,yes,The Best & Brightest Murdered,Hawkins,Texas,2017-02-22,"This week, we check out the tiny, straight-laced town of Hawkins, Texas, where the murders of 3 beloved teenagers made the local people begin locking their doors. The suspect's attempts to literally escape justice are as brazen as his life of wreaking havoc.",http://murderpedia.org/male.M/m1/mcfadden-jerry-walter.htm,"May 4, 1986","Suzanne Denise Harrison (18),
 Gena Turner (20),
 Bryan Boone (19)","Jerry Walter ""the Animal"" McFadden"
-7,01,no,"A Young, Budding Serial Killer",St. Johns,Arizona,2017-03-01,"This week, we look at the quiet mountain community of St. Johns, Arizona, where one of the youngest serial killers in history was just getting started, when an unexpected event, derails his plans for more murder. And a small town police chief ends up hearing the tale of his life.",https://www.wmicentral.com/news_premium/serial-killer-inmon-sentenced-to-years/article_94a4b2f4-dfd5-11e0-ba86-001cc4c002e0.html,Multiple,"Ricky Flores (16),
+7,01,yes,"A Young, Budding Serial Killer",St. Johns,Arizona,2017-03-01,"This week, we look at the quiet mountain community of St. Johns, Arizona, where one of the youngest serial killers in history was just getting started, when an unexpected event, derails his plans for more murder. And a small town police chief ends up hearing the tale of his life.",https://www.wmicentral.com/news_premium/serial-killer-inmon-sentenced-to-years/article_94a4b2f4-dfd5-11e0-ba86-001cc4c002e0.html,Multiple,"Ricky Flores (16),
 William “Stoney” McCarragher (72),
 Daniel ""Hummer Dan"" Achten (60)",William Inmon
-8,01,no,A Trail Of Ashes & Bodies,Otisco,New York,2017-03-08,"This week, we check out the small, upstate New York town of Otisco, where a woman began her career of arson, and murder that would extend across the area, and the years. She escaped justice for over 20 years, before finally having to face her horrible crimes.",http://murderpedia.org/female.W/w/winters-shirley.htm,Multiple,"up to 7
+8,01,yes,A Trail Of Ashes & Bodies,Otisco,New York,2017-03-08,"This week, we check out the small, upstate New York town of Otisco, where a woman began her career of arson, and murder that would extend across the area, and the years. She escaped justice for over 20 years, before finally having to face her horrible crimes.",http://murderpedia.org/female.W/w/winters-shirley.htm,Multiple,"up to 7
 
 Fire:
 Colleen (3)
@@ -27,17 +27,17 @@ John (20 mths)
 
 SIDS:
 Ronald Jr. (5 mths old)",Shirley Winters
-9,01,no,Jealously Turns Into Multiple Murders,Burlingame,Kansas,2017-03-15,"This week, we check out the tiny town of Burlingame, Kansas, where a jilted husband takes his anger out on everyone in sight. The events, and aftermath have left this town in shock, and disbelief at one of the most heartless acts possible.",http://murderpedia.org/male.K/k/kahler-james-kraig.htm,"Nov 28, 2009","Karen Kahler (44, wife- but separated),
+9,01,yes,Jealously Turns Into Multiple Murders,Burlingame,Kansas,2017-03-15,"This week, we check out the tiny town of Burlingame, Kansas, where a jilted husband takes his anger out on everyone in sight. The events, and aftermath have left this town in shock, and disbelief at one of the most heartless acts possible.",http://murderpedia.org/male.K/k/kahler-james-kraig.htm,"Nov 28, 2009","Karen Kahler (44, wife- but separated),
 Emily (18, daughter),
 Lauren (16, daughter),
 Dorothy White (82, kids' great-gma).","James Kraig Kahler (46, husband/father)"
-10,01,no,A British Tourist Murdered,Monticello,Florida,2017-03-22,"This week, we check out the small, tourist town of Monticello, Florida, where the senseless murder of a British tourist, and the attempted murder of another, starts to affect the tourism industry, and causes laws to change.",https://www.nytimes.com/1993/10/23/us/4-florida-teen-agers-charged-in-killing-of-tourist.html,"Sep 14, 1993","Gary Collie (34, random crime, no relation)","Cedric Demond Green (13),
+10,01,yes,A British Tourist Murdered,Monticello,Florida,2017-03-22,"This week, we check out the small, tourist town of Monticello, Florida, where the senseless murder of a British tourist, and the attempted murder of another, starts to affect the tourism industry, and causes laws to change.",https://www.nytimes.com/1993/10/23/us/4-florida-teen-agers-charged-in-killing-of-tourist.html,"Sep 14, 1993","Gary Collie (34, random crime, no relation)","Cedric Demond Green (13),
 Aundra Akins (14),
 Deron Maurice Spear (16, Cedric's 1/2 brother),
 John Jerome ""Billy Joe"" Crumity (16)
 
 4 black teens, only Crumity is a local (others from Tallahassee)"
-11,01,no,Murder & Worse - Part 1,South Lake Tahoe,California,2017-03-29,"This week, we check out the small town of South Lake Tahoe, California, where a man honed his twisted fantasies, and eventually acted on them, drawing the attention of the nation to this town of ski chalets, and trailer parks.",http://murderpedia.org/male.C/c/coddington-herbert.htm,"Aug 18, 1981- Sheila
+11,01,yes,Murder & Worse - Part 1,South Lake Tahoe,California,2017-03-29,"This week, we check out the small town of South Lake Tahoe, California, where a man honed his twisted fantasies, and eventually acted on them, drawing the attention of the nation to this town of ski chalets, and trailer parks.",http://murderpedia.org/male.C/c/coddington-herbert.htm,"Aug 18, 1981- Sheila
 
 May 16, 1987- Mabs & Dottie
 
@@ -53,7 +53,7 @@ Sheila Keister (12)
 Murdered:
 Maybelle ""Mabs"" Martin (69, owner of finishing school),
 Dorothy ""Dottie"" Walsh (67, frield of Mabs)",Herbert James Coddington (28)
-12,01,no,Murder & Worse - Part 2,South Lake Tahoe,California,2017-04-05,"This week, we return for part 2, to the small town of South Lake Tahoe, California, where a man honed his twisted fantasies, and eventually acted on them, drawing the attention of the nation to this town of ski chalets, and trailer parks.",http://murderpedia.org/male.C/c/coddington-herbert.htm,"Aug 18, 1981- Sheila
+12,01,yes,Murder & Worse - Part 2,South Lake Tahoe,California,2017-04-05,"This week, we return for part 2, to the small town of South Lake Tahoe, California, where a man honed his twisted fantasies, and eventually acted on them, drawing the attention of the nation to this town of ski chalets, and trailer parks.",http://murderpedia.org/male.C/c/coddington-herbert.htm,"Aug 18, 1981- Sheila
 
 May 16, 1987- Mabs & Dottie
 
@@ -69,38 +69,38 @@ Sheila Keister (12)
 Murdered:
 Maybelle ""Mabs"" Martin (69, owner of finishing school),
 Dorothy ""Dottie"" Walsh (67, frield of Mabs)",Herbert James Coddington (28)
-13,01,no,Murder Bubbling Under The Surface,Old Orchard Beach,Maine,2017-04-12,"This week, we look at the close knit town of Old Orchard Beach, Maine, where a young man's murderous urges went unnoticed, until it was too late. His actions would shock everyone, and leave nothing the same in this beach community.",http://murderpedia.org/male.C/c/cushing-matthew.htm,"Feb 20, 2008","Christopher Bolduc (42, step-dad),
+13,01,yes,Murder Bubbling Under The Surface,Old Orchard Beach,Maine,2017-04-12,"This week, we look at the close knit town of Old Orchard Beach, Maine, where a young man's murderous urges went unnoticed, until it was too late. His actions would shock everyone, and leave nothing the same in this beach community.",http://murderpedia.org/male.C/c/cushing-matthew.htm,"Feb 20, 2008","Christopher Bolduc (42, step-dad),
 Carol (42, mom),
 Josh (15, half-brother)",Matthew Paul Cushing (19)
-14,01,no,"One Drifter, Two Murders",Ovando,Montana,2017-04-19,"This week, we check out the extremely small town of Ovando, Montana, where a drifter came into town, and committed a shocking crime. Luckily, his stupidity left a trail for police to follow, leading to his demise, and his eventual request for a good, old fashioned hanging. Find out if he gets what he wants, in the end.",http://murderpedia.org/male.L/l1/langford-terry-allen.htm,"Jul 5, 1988
+14,01,yes,"One Drifter, Two Murders",Ovando,Montana,2017-04-19,"This week, we check out the extremely small town of Ovando, Montana, where a drifter came into town, and committed a shocking crime. Luckily, his stupidity left a trail for police to follow, leading to his demise, and his eventual request for a good, old fashioned hanging. Find out if he gets what he wants, in the end.",http://murderpedia.org/male.L/l1/langford-terry-allen.htm,"Jul 5, 1988
 
 & 1991","+ 1
 Celene & Edward ""Ned"" Blackwell,
 then,
 Male inmate (stabbed w/ knife) during a 1991 riot at Montana State Prison.",Terry Allen Langford
-15,01,no,An Heiress & A Brutal Murder,Warrenton,Virginia,2017-04-26,"This week, we look into the affluent town of Warrenton, Virgina, where an heiress, and her Argentinian Polo player boyfriend's relationship turns sour, and leads to murder, among the horse farms, and large estates of the wealthy, and powerful.",http://murderpedia.org/female.C/c/cummings-susan.htm,"Sep 7, 1997","Roberto Villegas (38, boyfriend)",Susan Cummings
-16,01,no,A House Of Horrors,Lino Lakes,Minnesota,2017-05-03,"This week, we look at the town of Lino Lakes, Minnesota, where a family did their best to try to help one of their own, with the result of 5 senseless murders, that this town will never forget.",http://murderpedia.org/male.D/d/dame-lawrence.htm,"Oct 18, 2000","Donna Mimbach (29, sister), Todd Mimbach (32, brother-in-law), & their children: John Mimbach (12), Amber Duval ( 9), & Daniel Mimbach (22 months)","Lawrence ""Larry"" Dame"
-17,01,no,Fame & Fortune From Serial Murder,Great Linford,UK,2017-05-10,"This week, we look at the town of Great Linford, in the U.K., where a young man had ambitions of fame & fortune, and tried to achieve them through being a serial killer, with horrible results.",http://murderpedia.org/male.D/d/davis-gregory-a.htm,"Jan 28, 2003","Dorothy Rogers (48),
+15,01,yes,An Heiress & A Brutal Murder,Warrenton,Virginia,2017-04-26,"This week, we look into the affluent town of Warrenton, Virgina, where an heiress, and her Argentinian Polo player boyfriend's relationship turns sour, and leads to murder, among the horse farms, and large estates of the wealthy, and powerful.",http://murderpedia.org/female.C/c/cummings-susan.htm,"Sep 7, 1997","Roberto Villegas (38, boyfriend)",Susan Cummings
+16,01,yes,A House Of Horrors,Lino Lakes,Minnesota,2017-05-03,"This week, we look at the town of Lino Lakes, Minnesota, where a family did their best to try to help one of their own, with the result of 5 senseless murders, that this town will never forget.",http://murderpedia.org/male.D/d/dame-lawrence.htm,"Oct 18, 2000","Donna Mimbach (29, sister), Todd Mimbach (32, brother-in-law), & their children: John Mimbach (12), Amber Duval ( 9), & Daniel Mimbach (22 months)","Lawrence ""Larry"" Dame"
+17,01,yes,Fame & Fortune From Serial Murder,Great Linford,UK,2017-05-10,"This week, we look at the town of Great Linford, in the U.K., where a young man had ambitions of fame & fortune, and tried to achieve them through being a serial killer, with horrible results.",http://murderpedia.org/male.D/d/davis-gregory-a.htm,"Jan 28, 2003","Dorothy Rogers (48),
 and her son Michael (19)
 No relation",Gregory Davis (24)
-18,01,no,A Triple Murdering Con Man,Golden,Colorado,2017-05-17,"This week, we look at the picturesque town of Golden, Colorado, where a career con man took his crimes to the next, brutal level, leaving the town in shock over the gruesome results.",http://murderpedia.org/male.N/n/neal-william-lee.htm,Jun-Jul 1998,"Angela Fite
+18,01,yes,A Triple Murdering Con Man,Golden,Colorado,2017-05-17,"This week, we look at the picturesque town of Golden, Colorado, where a career con man took his crimes to the next, brutal level, leaving the town in shock over the gruesome results.",http://murderpedia.org/male.N/n/neal-william-lee.htm,Jun-Jul 1998,"Angela Fite
 Candace Walters
 Rebecca Holberton","William Lee ""Wild Bill Cody"" Neal (43)"
-19,01,no,"Two Deaths, One Unexpected Murderer",Eldorado,Illinois,2017-05-24,"This week, we take a peek at the rural town of Eldorado, Illinois, where the successful, and beloved town doctor tries to keep some gruesome family secrets, causing the town to rally behind him, and be horrified by the results of the trial.",http://murderpedia.org/male.C/c/cavaness-john.htm,"Apr 7, 1977,
+19,01,yes,"Two Deaths, One Unexpected Murderer",Eldorado,Illinois,2017-05-24,"This week, we take a peek at the rural town of Eldorado, Illinois, where the successful, and beloved town doctor tries to keep some gruesome family secrets, causing the town to rally behind him, and be horrified by the results of the trial.",http://murderpedia.org/male.C/c/cavaness-john.htm,"Apr 7, 1977,
 &
 Dec 13, 1984","Mark Dale Cavaness (22, son),
 &
 Sean Cavaness (22, son)","Dr. John Dale Cavaness (born 1925, father)"
-20,01,no,"Jealousy, Meth, Icepicks & Murder",Tonasket,Washington,2017-05-31,"This week, we check out the very rural town of Tonasket, Washington, where a married man's extracurricular activities get a young woman brutally, and viciously killed, as the town reacts with horror, at each new detail.",http://murderpedia.org/female.H/h/hirst-pavek.htm,"Mar 1, 2009","Michelle Lee Kitterman (25, her husband's pregnant mistress)","Lacey Hirst-Pavek (36),
+20,01,yes,"Jealousy, Meth, Icepicks & Murder",Tonasket,Washington,2017-05-31,"This week, we check out the very rural town of Tonasket, Washington, where a married man's extracurricular activities get a young woman brutally, and viciously killed, as the town reacts with horror, at each new detail.",http://murderpedia.org/female.H/h/hirst-pavek.htm,"Mar 1, 2009","Michelle Lee Kitterman (25, her husband's pregnant mistress)","Lacey Hirst-Pavek (36),
 Tansy Mathis (meth dealer),
 David E. Richards,
 Brent ""Hollywood"" Phillips"
-21,01,no,A Sinister & Murderous Plot,Anniston,Alabama,2017-06-07,"This week, we take a peek at the town of Anniston, Alabama, where 2 men hatched a terrible plan, that spun out of control, leaving 2 people at the bottom of a river.",http://www.clarkprosecutor.org/html/death/US/boyd1245.htm,"Mar 26, 1986","Fred Blackman, Jr (76, husband)
+21,01,yes,A Sinister & Murderous Plot,Anniston,Alabama,2017-06-07,"This week, we take a peek at the town of Anniston, Alabama, where 2 men hatched a terrible plan, that spun out of control, leaving 2 people at the bottom of a river.",http://www.clarkprosecutor.org/html/death/US/boyd1245.htm,"Mar 26, 1986","Fred Blackman, Jr (76, husband)
 Evelyn Cane Blackman (41, wife)
 
 Julie (20, Evelyn's daughter from prev marriage; ex-gf of Boyd)","William Glenn Boyd,
 Robert Denton Milstead"
-22,01,no,A Deadly Massacre,Chimayo,New Mexico,2017-06-14,"This week, we look at the mountain town of Chimayo, New Mexico, where a man snapped, and began a massacre of everyone around his home. A manhunt ensued, and the results of the case are still felt, today.",https://murderpedia.org/male.A/a/abeyta-ricky.htm,"Jan 26, 1991","Ignacita Vasquez Sandoval (36, gf),
+22,01,yes,A Deadly Massacre,Chimayo,New Mexico,2017-06-14,"This week, we look at the mountain town of Chimayo, New Mexico, where a man snapped, and began a massacre of everyone around his home. A manhunt ensued, and the results of the case are still felt, today.",https://murderpedia.org/male.A/a/abeyta-ricky.htm,"Jan 26, 1991","Ignacita Vasquez Sandoval (36, gf),
 Cheryl Rendon (24, Sandoval's sister)
 Maryellen (19, Sandoval's daughter),
 Macario Gonzales (18, Maryellen's bf),
@@ -108,13 +108,13 @@ Justin Gonzales (5 mths, Maryellen's daughter)
 
 Sheriff's Deputy Jerry Martinez (30),
 State Police Sgt. Glen Huber (35)",Ricky Abeyta (21)
-23,01,no,A Nasty Pair Of Murders,Ocean Grove,New Jersey,2017-06-21,"This week, we take a look at the old timey beach town of Ocean Grove, New Jersey, where a young man thought he could get away with 2 horrific murders. Legal factors, and small town publicity become a factor as this story twists & turns, with life in the balance.",http://murderpedia.org/male.B/b/bey-marko.htm,"Apr 1 & 26, 1983","Cheryl Alston (19)
+23,01,yes,A Nasty Pair Of Murders,Ocean Grove,New Jersey,2017-06-21,"This week, we take a look at the old timey beach town of Ocean Grove, New Jersey, where a young man thought he could get away with 2 horrific murders. Legal factors, and small town publicity become a factor as this story twists & turns, with life in the balance.",http://murderpedia.org/male.B/b/bey-marko.htm,"Apr 1 & 26, 1983","Cheryl Alston (19)
 Carol Peniston (47)
 
 no relation to either victim","Marko Bey (17, 18)"
-24,01,no,"Bad Decisions, Deadly Results",Eufaula,Oklahoma,2017-06-28,"This week, we look into the sleepy town of Eufaula, Oklahoma, where a down on their luck, and meth addled couple hatch an ill conceived plan that leads to a brutal double murder.",http://www.clarkprosecutor.org/html/death/US/mcelmurry870.htm,"Aug 2, 1999",2 victim(s),"Harold Loyd McElmurry III,
+24,01,yes,"Bad Decisions, Deadly Results",Eufaula,Oklahoma,2017-06-28,"This week, we look into the sleepy town of Eufaula, Oklahoma, where a down on their luck, and meth addled couple hatch an ill conceived plan that leads to a brutal double murder.",http://www.clarkprosecutor.org/html/death/US/mcelmurry870.htm,"Aug 2, 1999",2 victim(s),"Harold Loyd McElmurry III,
 Vickie McElmurry"
-25,01,no,A Killer Caught In A Questionable Way,Gander,"Newfoundland, Canada",2017-07-05,"This week, we check out the out of the way town of Gander, Newfoundland, Canada, where police use a strategy to gain a confession from what they think is one of the most cold blooded killers they've ever encountered.",https://en.wikipedia.org/wiki/Nelson_Hart,"Aug 4, 2002",2 victim(s),Nelson Hart
+25,01,yes,A Killer Caught In A Questionable Way,Gander,"Newfoundland, Canada",2017-07-05,"This week, we check out the out of the way town of Gander, Newfoundland, Canada, where police use a strategy to gain a confession from what they think is one of the most cold blooded killers they've ever encountered.",https://en.wikipedia.org/wiki/Nelson_Hart,"Aug 4, 2002",2 victim(s),Nelson Hart
 26,02,no,"Two Murders, Two Murderers",Maynardville,Tennessee,2017-07-12,"This week, we take a look at the small town of Maynardville, Tennessee, where two young men turn a night of fun & drinking into the most grisly murder scene this area has ever seen.",http://murderpedia.org/male.W/w/west-stephen-michael.htm,"Mar 17, 1986",2 victim(s),"Ronnie Martin,
 Stephen Michael West"
 27,02,no,"Family Problems, Killer Solutions",East Lyme,Connecticut,2017-07-19,"This week, we look at the town of East Lyme, Connecticut, where a family squabble led to battles in the courtroom, followed by a murder for hire plot from a pair of lawyers that shocked the area, and still divides the family members.",http://murderpedia.org/female.C/c/carpenter-beth.htm,"Mar 10, 1994",1 victim(s),"Beth Ann Carpenter,
