@@ -14,8 +14,8 @@ batch,episodes,assigned_to,status,notes
 13,301-325,chatgpt,merged,"merged (fixes merged); gaps in review-notes/batch-13.md"
 14,326-350,chatgpt,merged,"merged (fixes merged); gaps in review-notes/batch-14.md"
 15,351-375,chatgpt,merged,"merged; gaps in review-notes/batch-15.md"
-16,376-400,chatgpt,merged,"merged (PR #25); fixes requested in review-notes/batch-16.md"
-17,401-425,chatgpt,open,
+16,376-400,chatgpt,merged,"merged (PR #25, fixes PR #27); #398 unresolved, row removed; see review-notes/batch-16.md"
+17,401-425,chatgpt,merged,"merged (PR #26); fixes requested in review-notes/batch-17.md"
 18,426-450,chatgpt,open,
 19,451-475,chatgpt,open,
 20,476-500,chatgpt,open,pilot rows done by claude: 500

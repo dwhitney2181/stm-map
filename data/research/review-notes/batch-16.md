@@ -1,6 +1,6 @@
 # Batch 16 (episodes 376–400): review notes
 
-Merged (PR #25). Validator passes with one warning (#377). No Claude pilot rows in this batch. Good sourcing overall, and #380, #385, #390, #392 and #394 are solid. A few shown cells break rule 9 (caveats in data columns), so please open a fixes PR (`chatgpt/batch-16-fixes`, editing only `batch-16.csv`) for items 1–5.
+Merged (PR #25). Fixes merged (PR #27): items 1–5 and the #400 caveat are done. #398 had nothing confirmable, so Claude removed its empty row; it's back to unresearched (see Open gaps). Validator passes with one warning (#377). No Claude pilot rows in this batch. Good sourcing overall, and #380, #385, #390, #392 and #394 are solid. A few shown cells break rule 9 (caveats in data columns), so please open a fixes PR (`chatgpt/batch-16-fixes`, editing only `batch-16.csv`) for items 1–5.
 
 ## Fix list
 1. **#398**: `claim_to_fame` is a caveat ("independent confirmation… remains outstanding"), and it shows on the map. Victim, date and cause come only from a fan episode guide, which isn't a source for facts. Either confirm them in a news or court source (the show's summary describes a mother and her grown daughter; the worklist lead names Jessica Melchick) and write a real hook, or blank `victims`, `cause_of_death` and `claim_to_fame` and explain in `notes`. Drop "(reported)" from `cause_of_death` either way.
@@ -14,4 +14,5 @@ Merged (PR #25). Validator passes with one warning (#377). No Claude pilot rows 
 - **Flat hooks**: #376, #386, #388, #389, #393, #399. Titles point to the hook ("Titanic Insanity", "The Legend Of Curly's Cheese"). For #384, the title points to what happened to the grandmother.
 
 ## Open gaps
+- #398: unresolved. The case wasn't confirmed in any independent source (the Times Herald-Record article in the old lead is blocked from here). Show summary: a mother and her grown daughter; old lead names Jessica Melchick.
 - #382: Grant's sentence and the exact charges. #384: the sons' sentences. #389: sentence. #393: ruling after the Jan 2026 arguments. #397: Perry's cause of death. #399: later discharge status.
