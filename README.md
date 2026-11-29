@@ -6,13 +6,13 @@ Not affiliated with the show.
 
 ## Where the data comes from
 
-| Source | What it gives | Priority |
-|---|---|---|
-| My log, the Google Sheet "Small Town Murder" (tab STM) | My own notes: victims, cause of death, criminals, charge, sentence, last meal, birds, song, claim to fame | Highest. Gold pins |
-| [Fan-made STM spreadsheet](https://docs.google.com/spreadsheets/d/1DQdMrm0Wgy9sMMbGjcbYOv3decc6yBPtDBXb2XSA3lg) | Town, victims, perpetrators, outcomes and fun flags (Jr., meth, Hava Nagila) for episodes 1–700 | Red pins |
-| The show's podcast feed | Every episode's title, town, release date and "This week…" summary, including new ones | Gray pins when nothing else has the episode |
+Each case-file field is taken from the first of these that has it:
 
-Towns are placed with OpenStreetMap's Nominatim geocoder. Results are cached in `data/geocache.json`, so each town is only looked up once.
+1. **My log**, the Google Sheet "Small Town Murder" (tab STM): my own entries always win, and Birds and Song only come from here.
+2. **`data/research.csv`**: researched case details (victims, cause of death, criminals, charge, sentence, conviction, last meal, claim to fame) with a link to the full case and the sources used.
+3. **The fan-made STM spreadsheet**: fills gaps (crime date, victim count, perpetrators) for episodes not yet researched.
+
+The show's podcast feed gives every episode's title, town, release date and "This week…" summary. Town facts come from Wikipedia (`data/towns.json`), and towns are placed with OpenStreetMap's Nominatim (`data/geocache.json`).
 
 ## How it updates
 
@@ -40,4 +40,4 @@ Saving that file starts a rebuild automatically.
 - `index.html` – the page (Leaflet map with clustering, vendored in `vendor/`)
 - `data/episodes.json` – the merged episode data the page reads
 - `data/raw/` – the downloaded sources
-- `tools/fetch_sources.py`, `tools/build.py` – the update scripts (Python standard library only)
+- `tools/fetch_sources.py`, `tools/build.py`, `tools/town_facts.py` – the update scripts (Python standard library only)

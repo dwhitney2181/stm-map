@@ -124,7 +124,6 @@
     background: rgba(217,72,59,.88); color: #fff; font: 13px/1 var(--font-type);
     border: 2px solid rgba(14,16,19,.9); box-shadow: 0 0 0 4px rgba(217,72,59,.25);
   }
-  .cluster.mine { box-shadow: 0 0 0 4px rgba(217,72,59,.25), 0 0 0 6px var(--gold); }
   .leaflet-container { font: inherit; background: #0b0d10; }
   .dark-tiles { filter: invert(100%) hue-rotate(180deg) grayscale(55%) brightness(82%) contrast(88%); }
   .leaflet-tooltip.tip {
@@ -198,7 +197,8 @@
   details.more dl { margin-top: 10px; }
   .not-logged { margin-top: 18px; padding: 10px 12px; border: 1px dashed rgba(42,36,25,.4); border-radius: 6px; font-size: 13px; color: #5e5440; }
   .folder a { color: #7a2a12; }
-  .listen { display: inline-block; margin-top: 18px; font-weight: 600; }
+  .links { display: flex; flex-direction: column; gap: 6px; margin-top: 20px; font-weight: 600; }
+  .small-link { margin: 6px 0 0; font-size: 12.5px; }
 
   footer.credits { padding: 10px 14px 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11.5px; }
   footer.credits a { color: #b9bec6; }
@@ -230,7 +230,7 @@
   <div class="tally" aria-live="polite">
     <div><b id="t-eps">–</b><small>episodes</small></div>
     <div><b id="t-places">–</b><small>states &amp; countries</small></div>
-    <div><b id="t-mine">–</b><small>in my log</small></div>
+    <div><b id="t-mine">–</b><small>cases detailed</small></div>
   </div>
 </header>
 
@@ -247,10 +247,8 @@
         </select>
       </div>
       <div class="row" role="group" aria-label="Filters">
-        <button class="chip" data-f="mine" aria-pressed="false"><span class="dot" style="background:var(--gold)"></span>My log</button>
+        <button class="chip" data-f="executed" aria-pressed="false">Executed</button>
         <button class="chip" data-f="birds" aria-pressed="false">🐦 Birds</button>
-        <button class="chip" data-f="jr" aria-pressed="false">Jr. in the mix</button>
-        <button class="chip" data-f="meth" aria-pressed="false">Meth</button>
         <button class="chip" data-f="express" aria-pressed="false">Express</button>
         <button class="chip" data-f="spoil" aria-pressed="false" title="Blur victims, killers and outcomes until you click">Hide spoilers</button>
       </div>
@@ -262,9 +260,8 @@
       <div class="bars" id="bars"></div>
     </details>
     <footer class="credits">
-      Fan-made, not affiliated with the show. Details come from my own log, the
-      <a href="https://docs.google.com/spreadsheets/d/1DQdMrm0Wgy9sMMbGjcbYOv3decc6yBPtDBXb2XSA3lg" target="_blank" rel="noopener">fan-made STM spreadsheet</a>
-      and the show's feed. Towns placed with OpenStreetMap. <span id="updated"></span>
+      Fan-made, not affiliated with Small Town Murder. Case details from court records, news coverage and Murderpedia;
+      town facts from Wikipedia; towns placed with OpenStreetMap. <span id="updated"></span>
     </footer>
   </aside>
   <div id="map" aria-label="Map of episodes"></div>
@@ -279,7 +276,7 @@
 <script src="vendor/leaflet.markercluster.js"></script>
 <script>
 (() => {
-  const COLORS = { mine: "#e9b931", fan: "#d9483b", feed: "#6f7b8c" };
+  const COLORS = { full: "#d9483b", thin: "#6f7b8c" };
   const state = { eps: [], byN: new Map(), filters: new Set(), q: "", region: "", sort: "new", sel: null };
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -288,7 +285,9 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch {} },
   };
 
-  const tier = (e) => (e.mine ? "mine" : e.fan ? "fan" : "feed");
+  const hasCase = (e) => !!(e.case && (e.case.victims || e.case.criminals));
+  const tier = (e) => (hasCase(e) ? "full" : "thin");
+  const executed = (e) => /\bexecuted\b/i.test((e.case && e.case.sentence) || "");
   const place = (e) => [e.town, e.st || e.region].filter(Boolean).join(", ");
   const year = (e) => (e.date || "").slice(0, 4);
   const fmtDate = (d) => {
@@ -311,9 +310,8 @@
   legend.onAdd = () => {
     const d = L.DomUtil.create("div", "legend");
     d.innerHTML =
-      `<div><span class="dot" style="background:${COLORS.mine}"></span>In my log</div>` +
-      `<div><span class="dot" style="background:${COLORS.fan}"></span>Details from the fan sheet</div>` +
-      `<div><span class="dot" style="background:${COLORS.feed}"></span>Show summary only</div>`;
+      `<div><span class="dot" style="background:${COLORS.full}"></span>Case details</div>` +
+      `<div><span class="dot" style="background:${COLORS.thin}"></span>Summary only, for now</div>`;
     return d;
   };
   legend.addTo(map);
@@ -323,15 +321,14 @@
     iconCreateFunction(c) {
       const kids = c.getAllChildMarkers();
       const n = kids.length, size = n < 10 ? 30 : n < 50 ? 36 : n < 150 ? 42 : 48;
-      const hasMine = kids.some((m) => m.options.ep.mine);
-      return L.divIcon({ html: `<div class="cluster${hasMine ? " mine" : ""}" style="width:${size}px;height:${size}px">${n}</div>`, className: "", iconSize: [size, size] });
+      return L.divIcon({ html: `<div class="cluster" style="width:${size}px;height:${size}px">${n}</div>`, className: "", iconSize: [size, size] });
     },
   });
   map.addLayer(cluster);
   const markers = new Map();
 
   function pinIcon(e, sel) {
-    const s = sel ? 18 : e.mine ? 15 : 13;
+    const s = sel ? 18 : 13;
     return L.divIcon({ className: "", iconSize: [s, s],
       html: `<div class="pin${sel ? " sel" : ""}" style="width:${s}px;height:${s}px;background:${COLORS[tier(e)]}"></div>` });
   }
@@ -346,7 +343,7 @@
     state.eps = data.episodes.map((e) => ({
       ...e,
       hay: [e.n, e.title, e.town, e.region, e.st, e.summary,
-            e.fan?.victims, e.fan?.perps, e.mine?.victims, e.mine?.criminals].join(" ").toLowerCase(),
+            e.case?.victims, e.case?.criminals].join(" ").toLowerCase(),
     }));
     state.eps.forEach((e) => state.byN.set(e.n, e));
     const regions = new Map();
@@ -354,7 +351,7 @@
 
     $("#t-eps").textContent = state.eps.length.toLocaleString();
     $("#t-places").textContent = regions.size;
-    $("#t-mine").textContent = state.eps.filter((e) => e.mine).length;
+    $("#t-mine").textContent = state.eps.filter(hasCase).length;
     if (data.generated) $("#updated").textContent = `Updated ${new Date(data.generated).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}.`;
 
     const sel = $("#region");
@@ -386,10 +383,8 @@
   // ---------- filtering ----------
   function matches(e) {
     const f = state.filters;
-    if (f.has("mine") && !e.mine) return false;
+    if (f.has("executed") && !executed(e)) return false;
     if (f.has("birds") && !e.birds) return false;
-    if (f.has("jr") && !e.fan?.jr) return false;
-    if (f.has("meth") && !e.fan?.meth) return false;
     if (f.has("express") && !e.express) return false;
     if (state.region && e.region !== state.region) return false;
     if (state.q) {
@@ -460,7 +455,7 @@
   $("#region").addEventListener("change", (ev) => { state.region = ev.target.value; render(true); });
   $("#sort").addEventListener("change", (ev) => { state.sort = ev.target.value; render(false); });
   $("#reset").addEventListener("click", () => {
-    ["mine", "birds", "jr", "meth", "express"].forEach((f) => toggleFilter(f, false));
+    ["executed", "birds", "express"].forEach((f) => toggleFilter(f, false));
     state.q = ""; $("#q").value = ""; state.region = ""; $("#region").value = "";
     render(false); map.flyTo([39.5, -97], HOME_ZOOM, { duration: 0.6 });
   });
@@ -473,29 +468,26 @@
   function field(label, val) {
     return val ? `<dt>${esc(label)}</dt><dd>${esc(val)}</dd>` : "";
   }
-  function section(title, srcLabel, srcClass, body, spoiler) {
+  function section(title, body, spoiler) {
     if (!body) return "";
     const inner = spoiler
       ? `<div class="spoiler-wrap hidden">${body}<button class="reveal" type="button">Open the file</button></div>`
       : body;
-    return `<div class="sec"><h3>${esc(title)}<span class="src ${srcClass}">${esc(srcLabel)}</span></h3>${inner}</div>`;
+    return `<div class="sec"><h3>${esc(title)}</h3>${inner}</div>`;
   }
 
+
   function caseHTML(e) {
-    const m = e.mine || {}, f = e.fan || {};
+    const c = e.case || {};
     const tags = [];
-    if (e.mine) tags.push(`<span class="tag gold">In my log</span>`);
     if (e.express) tags.push(`<span class="tag">Express episode</span>`);
-    if (e.live) tags.push(`<span class="tag">Live episode</span>`);
+    if (executed(e)) tags.push(`<span class="tag">Executed</span>`);
     if (e.birds === true) tags.push(`<span class="tag">🐦 Birds mentioned</span>`);
     if (e.birds === false) tags.push(`<span class="tag">No birds</span>`);
-    if (f.jr) tags.push(`<span class="tag">Jr. in the mix</span>`);
-    if (f.meth) tags.push(`<span class="tag">Meth involved</span>`);
-    if (f.hava) tags.push(`<span class="tag">Hava Nagila</span>`);
 
     const meta = [
       e.date && `Released ${fmtDate(e.date)}`,
-      (m.crime_date || f.crime_date) && `Crime: ${m.crime_date || f.crime_date}`,
+      c.crime_date && `Crime: ${c.crime_date}`,
       e.length && `Length: ${e.length}`,
     ].filter(Boolean).map((s) => `<span>${esc(s)}</span>`).join("");
 
@@ -507,36 +499,30 @@
       (tags.length ? `<div class="tags">${tags.join("")}</div>` : "");
 
     const blurb = (e.summary ? `<p class="blurb">${esc(e.summary)}</p>` : "") + (e.along ? `<p class="along">${esc(e.along)}</p>` : "");
-    html += section("This week", e.src?.includes("feed") ? "from the show" : "from the fan sheet", "", blurb, false);
+    html += section("This week", blurb, false);
 
-    if (e.mine) {
-      const body = `<dl>${field("Victims", m.victims)}${field("Cause of death", m.cause)}${field("Criminals", m.criminals)}` +
-        `${field("Charge", m.charge)}${field("Sentence", m.sentence)}${field("Convicted", m.conviction)}` +
-        `${field("Last meal", m.last_meal)}${field("Claim to fame", m.claim)}</dl>`;
-      html += section("Cast of characters", "from my log", "mine", body.length > 9 ? body : "", true);
-      if (m.song) html += section("Song", "from my log", "mine", `<p class="blurb">${esc(m.song)}</p>`, false);
+    const caseBody = `<dl>${field("Victims", c.victims)}${field("Cause of death", c.cause)}` +
+      `${field("Criminal(s)", c.criminals)}${field("Charge", c.charge)}${field("Sentence", c.sentence)}` +
+      `${field("Convicted", c.conviction)}${field("Last meal", c.last_meal)}${field("Survivors", c.survivors)}</dl>`;
+    html += section("The case", caseBody.length > 9 ? caseBody : "", true);
+    if (!hasCase(e)) html += `<div class="not-logged">Case details for this one are still being researched.</div>`;
+    if (c.claim) html += section("Claim to fame", `<p class="blurb">${esc(c.claim)}</p>`, true);
+
+    if (e.town_facts) {
+      const t = e.town_facts;
+      html += section(`The town`, `<p class="blurb">${esc(t.text)}</p>` +
+        (t.url ? `<p class="small-link"><a href="${esc(t.url)}" target="_blank" rel="noopener">More on Wikipedia ↗</a></p>` : ""), false);
     }
-    if (e.fan && (f.victims || f.victim_count || f.perps || f.outcome || f.spoiler || f.survivors)) {
-      const vic = [f.victim_count ? `${f.victim_count} killed` : "", f.victims].filter(Boolean).join("\n");
-      const body = `<dl>${field("Victims", vic)}${field("Perpetrators", f.perps)}${field("Survivors", f.survivors)}` +
-        `${field("Substances", f.substances)}${field("Outcome", f.outcome)}${field("In short", f.spoiler)}</dl>`;
-      html += section(e.mine ? "Fan sheet notes" : "Cast of characters", "from the fan sheet", "", body, true);
-      if (f.source_link) {
-        let host = f.source_link;
-        try { host = new URL(f.source_link).hostname.replace(/^www\./, ""); } catch {}
-        html += `<p style="font-size:12.5px;margin:8px 0 0">Source the fan sheet cites: <a href="${esc(f.source_link)}" target="_blank" rel="noopener">${esc(host)}</a></p>`;
-      }
+    if (e.song) html += section("Song", `<p class="blurb">${esc(e.song)}</p>`, false);
+
+    const links = [];
+    if (c.link) {
+      let host = c.link;
+      try { host = new URL(c.link).hostname.replace(/^www\./, ""); } catch {}
+      links.push(`<a href="${esc(c.link)}" target="_blank" rel="noopener">Full case (${esc(host)}) ↗</a>`);
     }
-    if (f.motto || f.quirks || f.panhandle || f.rants) {
-      html += `<details class="more"><summary>More from the fan sheet</summary><dl>` +
-        `${field("Town notes", f.motto)}${field("Quirky bits", f.quirks)}${field("Panhandle behavior", f.panhandle)}` +
-        `${field("Rants & tangents", f.rants)}</dl></details>`;
-    }
-    if (!e.mine && !e.fan) {
-      html += `<div class="not-logged">Nothing logged on this one yet: no victims, sentences or birds on file.</div>`;
-    }
-    if (f.triggers) html += section("Trigger warnings", "from the fan sheet", "", `<p class="blurb">${esc(f.triggers)}</p>`, false);
-    if (e.link) html += `<a class="listen" href="${esc(e.link)}" target="_blank" rel="noopener">Listen to this episode ↗</a>`;
+    if (e.link) links.push(`<a href="${esc(e.link)}" target="_blank" rel="noopener">Listen to this episode ↗</a>`);
+    if (links.length) html += `<div class="links">${links.join("")}</div>`;
     if (e.lat == null) html += `<div class="not-logged">This one isn't pinned yet; its town couldn't be placed on the map.</div>`;
     return html;
   }

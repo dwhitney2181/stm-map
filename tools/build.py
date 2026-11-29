@@ -232,6 +232,7 @@ def read_feed():
             "date": date,
             **split_along(feed_summary(it.findtext("description") or "")),
             "type": clean(it.findtext("itunes:episodeType", namespaces=NS)),
+            "express": bool(re.search(r"\bSTM Express\b", title, re.I)),
             "duration": clean(it.findtext("itunes:duration", namespaces=NS)),
             "link": clean(it.findtext("link")),
             "guid": clean(it.findtext("guid")),
@@ -380,6 +381,28 @@ def read_my_log():
     return out
 
 
+def read_research():
+    """data/research.csv: one row per researched episode, Desmond's columns."""
+    path = os.path.join(ROOT, "data", "research.csv")
+    if not os.path.exists(path):
+        return {}
+    out = {}
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f):
+            n = first_int(row.get("episode", ""))
+            if n:
+                out[n] = {k: clean(v) for k, v in row.items() if k != "episode"}
+    return out
+
+
+def read_towns():
+    try:
+        with open(os.path.join(ROOT, "data", "towns.json"), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
 # -------------------------------------------------------------- geocoding
 class Geocoder:
     def __init__(self, enabled, limit):
@@ -499,6 +522,7 @@ def main(argv):
     ov_place = {k.lower(): v for k, v in overrides.get("by_place", {}).items()}
 
     feed, fan, mine = read_feed(), read_fan_sheet(), read_my_log()
+    research, towns = read_research(), read_towns()
     print(f"sources: feed {len(feed)} items, fan sheet {len(fan)} episodes, "
           f"my log {len(mine)} episodes")
 
@@ -550,6 +574,32 @@ def main(argv):
 
         date = (fd and fd["date"]) or (m and m.get("release")) or (f and f["release"])
 
+        r = research.get(n, {})
+        fm = f or {}
+        mm = m or {}
+
+        def pick(*vals):
+            return next((v for v in vals if v), "")
+
+        fan_victims = ""
+        if fm.get("victims") or fm.get("victim_count"):
+            count = fm.get("victim_count")
+            fan_victims = fm.get("victims") or (f"{count} victim" + ("s" if count != 1 else ""))
+        # Each field: my log, then research, then the fan sheet to fill gaps.
+        case = prune({
+            "crime_date": pick(mm.get("crime_date"), r.get("crime_date"), fm.get("crime_date")),
+            "victims": pick(mm.get("victims"), r.get("victims"), fan_victims),
+            "cause": pick(mm.get("cause"), r.get("cause_of_death")),
+            "criminals": pick(mm.get("criminals"), r.get("criminals"), fm.get("perps")),
+            "charge": pick(mm.get("charge"), r.get("charge")),
+            "sentence": pick(mm.get("sentence"), r.get("sentence"),
+                             "" if r else fm.get("outcome")),
+            "conviction": pick(mm.get("conviction"), r.get("conviction")),
+            "last_meal": pick(mm.get("last_meal"), r.get("last_meal")),
+            "claim": pick(mm.get("claim"), r.get("claim_to_fame"), fm.get("spoiler")),
+            "survivors": fm.get("survivors") if not r else "",
+            "link": pick(r.get("case_link"), fm.get("source_link")),
+        })
         ep = {
             "n": n,
             "est": n in estimated,
@@ -560,29 +610,15 @@ def main(argv):
             "date": iso(date),
             "summary": (fd and fd["summary"]) or (f and split_along(f["summary"])["summary"]) or "",
             "along": (f and f["along"]) or (fd and fd["along"]),
-            "express": f and f["express"],
-            "live": f and f["live"],
+            "express": bool((f and f["express"]) or (fd and fd["express"])),
             "length": (f and f["length"]) or (fd and fd["duration"]),
             "link": fd and fd["link"],
-            "src": src,
+            "case": case,
+            "song": mm.get("song"),
+            "src": src + (["research"] if r else []),
         }
-        if f:
-            ep["fan"] = prune({
-                "crime_date": f["crime_date"], "victims": f["victims"],
-                "victim_count": f["victim_count"], "perps": f["perps"],
-                "survivors": f["survivors"], "outcome": f["outcome"],
-                "spoiler": f["spoiler"], "triggers": f["triggers"],
-                "quirks": f["quirks"], "motto": f["motto"], "panhandle": f["panhandle"],
-                "rants": f["rants"], "substances": f["substances"],
-                "jr": f["jr"], "meth": f["meth"], "hava": f["hava"],
-                "source_link": f["source_link"],
-            })
-        if m:
-            ep["mine"] = prune({k: m[k] for k in (
-                "crime_date", "victims", "cause", "criminals", "charge", "sentence",
-                "conviction", "last_meal", "song", "claim")})
-            if m["birds"] is not None:
-                ep["birds"] = m["birds"]
+        if m and m["birds"] is not None:
+            ep["birds"] = m["birds"]
 
         # location: per-episode override > per-place override > geocoder
         loc = None
@@ -607,6 +643,9 @@ def main(argv):
             ep["lat"], ep["lon"] = loc["lat"], loc["lon"]
         else:
             unmapped.append(n)
+        t = towns.get(f'{ep["town"]}|{ep["region"]}')
+        if t and t.get("extract"):
+            ep["town_facts"] = {"text": t["extract"], "url": t.get("url", "")}
         keep = {"n": n}
         if "birds" in ep:
             keep["birds"] = ep["birds"]  # "No birds" is worth showing too
@@ -619,6 +658,10 @@ def main(argv):
         "counts": {
             "episodes": len(episodes), "mapped": mapped, "unmapped": len(unmapped),
             "from_my_log": sum(1 for e in episodes if "mine" in e.get("src", [])),
+            "researched": sum(1 for e in episodes if "research" in e.get("src", [])),
+            "with_case_details": sum(1 for e in episodes
+                                     if e.get("case", {}).get("victims") or e.get("case", {}).get("criminals")),
+            "with_town_facts": sum(1 for e in episodes if e.get("town_facts")),
             "from_fan_sheet": sum(1 for e in episodes if "fan" in e.get("src", [])),
             "from_feed": sum(1 for e in episodes if "feed" in e.get("src", [])),
             "feed_items_not_placed": len(unplaced_feed),

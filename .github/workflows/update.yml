@@ -12,6 +12,7 @@ on:
     paths:
       - "tools/**"
       - "data/location_overrides.json"
+      - "data/research.csv"
       - ".github/workflows/update.yml"
 
 permissions:
@@ -36,6 +37,11 @@ jobs:
         run: python3 tools/fetch_sources.py
       - name: Build the map data (geocoding new towns)
         run: python3 tools/build.py
+      - name: Town facts from Wikipedia
+        continue-on-error: true
+        run: |
+          python3 tools/town_facts.py
+          python3 tools/build.py --no-geocode
       - name: Save if anything changed
         if: always()
         run: |
