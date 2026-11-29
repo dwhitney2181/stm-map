@@ -38,6 +38,19 @@ def fetch(url):
         return r.read()
 
 
+def titled_rows(data):
+    """How many episodes in a fan-sheet CSV have a title."""
+    import csv, io
+    rows = list(csv.reader(io.StringIO(data.decode("utf-8-sig", "replace"))))
+    if not rows:
+        return 0
+    head = [h.lower() for h in rows[0]]
+    col = next((i for i, h in enumerate(head) if h.startswith("episode title")), None)
+    if col is None:
+        return 0
+    return sum(1 for r in rows[1:] if col < len(r) and r[col].strip())
+
+
 def main():
     os.makedirs(RAW, exist_ok=True)
     ok = True
@@ -49,6 +62,14 @@ def main():
             if must_contain not in body[:5000] and must_contain not in body:
                 raise ValueError("response doesn't look like the expected file "
                                  "(is the sheet shared 'Anyone with the link'?)")
+            # The fan sheet isn't maintained any more: if it ever comes back much
+            # smaller (rows deleted, sheet wiped), keep the copy we have.
+            if name == "fan_sheet.csv" and os.path.exists(path):
+                with open(path, "rb") as f:
+                    before = titled_rows(f.read())
+                after = titled_rows(body)
+                if after < before * 0.95:
+                    raise ValueError(f"new copy has {after} episodes vs {before} saved")
             with open(path, "wb") as f:
                 f.write(body)
             print(f"[ok]   {name}: {len(body):,} bytes")

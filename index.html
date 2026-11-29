@@ -191,6 +191,11 @@
     background: var(--paper-ink); color: var(--manila); border: 0; border-radius: 6px;
     padding: 8px 14px; font: 13px var(--font-type); letter-spacing: .06em; cursor: pointer; z-index: 2;
   }
+  details.more { margin-top: 18px; border-top: 1px dashed rgba(42,36,25,.35); padding-top: 10px; }
+  details.more summary {
+    cursor: pointer; font: 13px/1.2 var(--font-type); letter-spacing: .12em; text-transform: uppercase;
+  }
+  details.more dl { margin-top: 10px; }
   .not-logged { margin-top: 18px; padding: 10px 12px; border: 1px dashed rgba(42,36,25,.4); border-radius: 6px; font-size: 13px; color: #5e5440; }
   .folder a { color: #7a2a12; }
   .listen { display: inline-block; margin-top: 18px; font-weight: 600; }
@@ -511,12 +516,21 @@
       html += section("Cast of characters", "from my log", "mine", body.length > 9 ? body : "", true);
       if (m.song) html += section("Song", "from my log", "mine", `<p class="blurb">${esc(m.song)}</p>`, false);
     }
-    if (e.fan && (f.victims || f.perps || f.outcome || f.spoiler || f.survivors)) {
-      const vic = f.victims ? (f.victim_count ? `${f.victim_count} killed\n` : "") + f.victims : "";
+    if (e.fan && (f.victims || f.victim_count || f.perps || f.outcome || f.spoiler || f.survivors)) {
+      const vic = [f.victim_count ? `${f.victim_count} killed` : "", f.victims].filter(Boolean).join("\n");
       const body = `<dl>${field("Victims", vic)}${field("Perpetrators", f.perps)}${field("Survivors", f.survivors)}` +
-        `${field("Outcome", f.outcome)}${field("In short", f.spoiler)}</dl>`;
+        `${field("Substances", f.substances)}${field("Outcome", f.outcome)}${field("In short", f.spoiler)}</dl>`;
       html += section(e.mine ? "Fan sheet notes" : "Cast of characters", "from the fan sheet", "", body, true);
-      if (f.source_link) html += `<p style="font-size:12.5px;margin:8px 0 0">Source the fan sheet cites: <a href="${esc(f.source_link)}" target="_blank" rel="noopener">${esc(new URL(f.source_link).hostname)}</a></p>`;
+      if (f.source_link) {
+        let host = f.source_link;
+        try { host = new URL(f.source_link).hostname.replace(/^www\./, ""); } catch {}
+        html += `<p style="font-size:12.5px;margin:8px 0 0">Source the fan sheet cites: <a href="${esc(f.source_link)}" target="_blank" rel="noopener">${esc(host)}</a></p>`;
+      }
+    }
+    if (f.motto || f.quirks || f.panhandle || f.rants) {
+      html += `<details class="more"><summary>More from the fan sheet</summary><dl>` +
+        `${field("Town notes", f.motto)}${field("Quirky bits", f.quirks)}${field("Panhandle behavior", f.panhandle)}` +
+        `${field("Rants & tangents", f.rants)}</dl></details>`;
     }
     if (!e.mine && !e.fan) {
       html += `<div class="not-logged">Nothing logged on this one yet: no victims, sentences or birds on file.</div>`;

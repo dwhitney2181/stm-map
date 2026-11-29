@@ -165,6 +165,14 @@ def feed_summary(desc):
     return keep[0] if keep else ""
 
 
+def split_along(text):
+    """Older feed descriptions run 'This week...' and 'Along the way...' together."""
+    m = re.search(r"\s*(\(part \d\)\s*)?Along the way\b", text, re.I)
+    if m and m.start() > 0:
+        return {"summary": text[:m.start()].strip(), "along": text[m.start():].strip()}
+    return {"summary": text, "along": ""}
+
+
 # ------------------------------------------------------------ the sources
 def is_region(s):
     s = s.strip().rstrip(".").lower()
@@ -222,7 +230,7 @@ def read_feed():
             "raw_title": title,
             "loc": loc,
             "date": date,
-            "summary": feed_summary(it.findtext("description") or ""),
+            **split_along(feed_summary(it.findtext("description") or "")),
             "type": clean(it.findtext("itunes:episodeType", namespaces=NS)),
             "duration": clean(it.findtext("itunes:duration", namespaces=NS)),
             "link": clean(it.findtext("link")),
@@ -241,7 +249,24 @@ FAN_COLS = [  # (field, header starts with)
     ("survivors", "survivor"), ("jr", "is there a jr"), ("meth", "is meth"),
     ("motto", "town motto"), ("hava", "hava nagila"),
     ("spoiler", "summary (w/ spoilers)"), ("outcome", "crime convicted of"),
+    ("panhandle", "pan-handle"), ("rants", "rants"),
 ]
+
+NA = ("n/a", "na", "-", "none")
+
+
+def substances(v):
+    """'Is meth involved? (Or other substances?)' is free text: 'Meth', 'Y',
+    'N (but Y on crack)', 'alcohol, drugs'... -> (meth: bool|None, note)."""
+    v = clean(v)
+    if not v or v.lower() in NA:
+        return None, ""
+    meth = bool(re.search(r"\bmeth", v, re.I)) or bool(re.match(r"y\b", v, re.I))
+    note = re.sub(r"^(y|n|yes|no)\b[\s.,:]*", "", v, flags=re.I).strip(" ()\n")
+    note = re.sub(r",?\s*\n\s*", ", ", note).strip(", ")
+    if note.lower() in ("meth", "y", "yes"):
+        note = ""
+    return meth, note
 
 
 def read_csv(name):
@@ -265,7 +290,12 @@ def read_fan_sheet():
                 idx[field] = i
                 break
     out = {}
+    prev = {}
     for r in rows:
+        # '"' in a cell means "same as the row above" (two-part episodes)
+        r = [prev.get(i, "") if c.strip() in ('"', '\u201c', '\u201d', '""') else c
+             for i, c in enumerate(r)]
+        prev = dict(enumerate(r))
         get = lambda f: clean(r[idx[f]]) if f in idx and idx[f] < len(r) else ""
         num, title = first_int(get("num")), get("title")
         if not num or not title:
@@ -274,11 +304,15 @@ def read_fan_sheet():
             continue  # #333 was pulled by the show
         victims = get("victims")
         vcount = None
-        first_line = victims.split("\n", 1)[0].strip()
-        if re.fullmatch(r"\d+", first_line):
-            vcount = int(first_line)
-            victims = victims.split("\n", 1)[1].strip() if "\n" in victims else ""
-        spoiler = re.split(r"\n-{3,}", get("spoiler"), maxsplit=1)[0].strip()
+        m = re.match(r"(\d+)\b[ \t]*(.*)", victims, re.S)
+        if m:  # "4\nCarl Craft (47, ex-FIL)..." or just "1" or "1 (+?)"
+            vcount = int(m.group(1))
+            victims = m.group(2).strip()
+        spoiler_all = get("spoiler")
+        spoiler, _, quirks = spoiler_all.partition("\n---")
+        spoiler, quirks = spoiler.strip(), quirks.lstrip("-").strip()
+        meth, subst = substances(get("meth"))
+        motto = get("motto")
         info = get("info")
         out[num] = {
             "title": title,
@@ -298,8 +332,13 @@ def read_fan_sheet():
             "survivors": "" if get("survivors").lower() in ("n/a", "na") else get("survivors"),
             "outcome": "" if get("outcome").lower() in ("n/a", "na") else get("outcome"),
             "spoiler": spoiler,
+            "quirks": quirks,
+            "motto": "" if motto.lower() in NA else motto,
+            "panhandle": "" if get("panhandle").lower() in NA else get("panhandle"),
+            "rants": get("rants"),
             "jr": yes(get("jr")) if get("jr") else None,
-            "meth": yes(get("meth")) if get("meth") else None,
+            "meth": meth,
+            "substances": subst,
             "hava": yes(get("hava")) if get("hava") else None,
             "source_link": info if re.match(r"https?://", info) else "",
         }
@@ -519,8 +558,8 @@ def main(argv):
             "region": region_disp,
             "st": abbr,
             "date": iso(date),
-            "summary": (fd and fd["summary"]) or (f and f["summary"]) or "",
-            "along": f and f["along"],
+            "summary": (fd and fd["summary"]) or (f and split_along(f["summary"])["summary"]) or "",
+            "along": (f and f["along"]) or (fd and fd["along"]),
             "express": f and f["express"],
             "live": f and f["live"],
             "length": (f and f["length"]) or (fd and fd["duration"]),
@@ -533,6 +572,8 @@ def main(argv):
                 "victim_count": f["victim_count"], "perps": f["perps"],
                 "survivors": f["survivors"], "outcome": f["outcome"],
                 "spoiler": f["spoiler"], "triggers": f["triggers"],
+                "quirks": f["quirks"], "motto": f["motto"], "panhandle": f["panhandle"],
+                "rants": f["rants"], "substances": f["substances"],
                 "jr": f["jr"], "meth": f["meth"], "hava": f["hava"],
                 "source_link": f["source_link"],
             })
