@@ -48,7 +48,7 @@ def main():
     seen = {}
     for path in sorted(glob.glob(os.path.join(RES, "*.csv"))):
         name = os.path.basename(path)
-        if name == "batches.csv":
+        if name in ("batches.csv", "worklist.csv"):
             continue
         m = re.fullmatch(r"batch-(\d{2})\.csv", name)
         if not m:
