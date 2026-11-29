@@ -22,7 +22,7 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 **Current assignments**
 
-- ChatGPT: batches 01–30 (1–750), in order. Batch 01 and its first fixes are merged; do round 2 of `data/research/review-notes/batch-01.md` on `chatgpt/batch-01-claims`, then continue with batch 02.
+- ChatGPT: batches 01–30 (1–750), in order. Batches 01 and 02 are merged; batch 03 is next. Check `data/research/review-notes/` for notes on earlier batches.
 - Batch 30: Claude already researched 727–734, 736 and 738. ChatGPT finishes 726, 735, 737 and 739–750, and fills the missing sentences for 728 and 732. Leave Claude's other rows as they are.
 - Claude: reviews and merges every research pull request, QAs ChatGPT's rows, and maintains the code. Batch 31 (751–756) is done and waiting for ChatGPT's QA.
 - Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
@@ -65,7 +65,7 @@ episode,crime_date,victims,cause_of_death,criminals,charge,sentence,conviction,l
 | `sentence` | Sentence and what happened after (released, died in prison, executed) | `Death. Executed by lethal injection Oct 17, 2024` |
 | `conviction` | When and how | `July 1987, jury trial` |
 | `last_meal` | Only if executed and documented | `A seafood platter from a local restaurant` |
-| `claim_to_fame` | What the case is known for: the hook or twist a listener would remember, in one sentence of your own words (220 characters max). Not appeal history, unless a ruling is why the case is famous. Shown on the map behind the spoiler blur | `Man hiding in the wrong house to ambush his ex-girlfriend kills the elderly couple who live there` · **not** `The California Supreme Court affirmed the judgment in 2000.` |
+| `claim_to_fame` | What the case is known for: the hook or twist a listener would remember, in one sentence of your own words (220 characters max). Not appeal history, unless a ruling is why the case is famous, and not a formula like "The murder of X led to…". The episode title is usually the clue. Shown on the map behind the spoiler blur | `Man hiding in the wrong house to ambush his ex-girlfriend kills the elderly couple who live there` · **not** `The California Supreme Court affirmed the judgment in 2000.` |
 | `case_link` | The single best page on the case (court opinion, Murderpedia, major news). Must also be in `sources` | |
 | `sources` | Every URL the row's facts came from, separated by spaces | |
 | `notes` | Conflicts between sources, anything not found, QA notes | `Victim's age is 16 in 1978 reports, 17 in a 2018 AP story.` |

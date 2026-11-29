@@ -1,7 +1,7 @@
 batch,episodes,assigned_to,status,notes
-01,1-25,chatgpt,merged,fixes merged (PR #1); chatgpt: rewrite claim_to_fame and small fixes on chatgpt/batch-01-claims (review-notes round 2)
-02,26-50,chatgpt,open,pilot rows done by claude: 48
-03,51-75,chatgpt,open,
+01,1-25,chatgpt,merged,"merged (PRs: batch, fixes #1, round 2 #2)"
+02,26-50,chatgpt,merged,"merged (PR #3); gaps in 34, 37, 40 listed in review-notes/batch-02.md"
+03,51-75,chatgpt,in-progress,
 04,76-100,chatgpt,open,
 05,101-125,chatgpt,open,
 06,126-150,chatgpt,open,
