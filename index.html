@@ -249,6 +249,7 @@
       <div class="row" role="group" aria-label="Filters">
         <button class="chip" data-f="executed" aria-pressed="false">Executed</button>
         <button class="chip" data-f="birds" aria-pressed="false">🐦 Birds</button>
+        <button class="chip" data-f="meth" aria-pressed="false">Meth</button>
         <button class="chip" data-f="express" aria-pressed="false">Express</button>
         <button class="chip" data-f="spoil" aria-pressed="false" title="Blur victims, killers and outcomes until you click">Hide spoilers</button>
       </div>
@@ -385,6 +386,7 @@
     const f = state.filters;
     if (f.has("executed") && !executed(e)) return false;
     if (f.has("birds") && !e.birds) return false;
+    if (f.has("meth") && !e.meth) return false;
     if (f.has("express") && !e.express) return false;
     if (state.region && e.region !== state.region) return false;
     if (state.q) {
@@ -455,7 +457,7 @@
   $("#region").addEventListener("change", (ev) => { state.region = ev.target.value; render(true); });
   $("#sort").addEventListener("change", (ev) => { state.sort = ev.target.value; render(false); });
   $("#reset").addEventListener("click", () => {
-    ["executed", "birds", "express"].forEach((f) => toggleFilter(f, false));
+    ["executed", "birds", "meth", "express"].forEach((f) => toggleFilter(f, false));
     state.q = ""; $("#q").value = ""; state.region = ""; $("#region").value = "";
     render(false); map.flyTo([39.5, -97], HOME_ZOOM, { duration: 0.6 });
   });
@@ -484,6 +486,9 @@
     if (executed(e)) tags.push(`<span class="tag">Executed</span>`);
     if (e.birds === true) tags.push(`<span class="tag">🐦 Birds mentioned</span>`);
     if (e.birds === false) tags.push(`<span class="tag">No birds</span>`);
+    if (e.meth) tags.push(`<span class="tag">Meth involved</span>`);
+    if (e.jr) tags.push(`<span class="tag">A Jr. in the mix</span>`);
+    if (e.hava) tags.push(`<span class="tag">Hava Nagila</span>`);
 
     const meta = [
       e.date && `Released ${fmtDate(e.date)}`,

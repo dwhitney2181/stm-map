@@ -353,7 +353,10 @@ MY_COLS = [
     ("criminals", "criminal(s)"), ("charge", "charge"), ("sentence", "sentence"),
     ("conviction", "conviction"), ("last_meal", "last meal"), ("birds", "birds"),
     ("song", "song"), ("claim", "claim to fame"),
+    ("meth", "meth"), ("jr", "jr"), ("hava", "hava"),
 ]
+SHEET_CSV = os.path.join(ROOT, "data", "case_details.csv")
+SITE = "https://dwhitney2181.github.io/stm-map/"
 
 
 def read_my_log():
@@ -375,8 +378,9 @@ def read_my_log():
         rec = {k: get(k) for k, _ in MY_COLS if k not in ("episode",)}
         rec["title"] = title
         rec["release"] = parse_date(rec["release"])
-        b = rec.pop("birds")
-        rec["birds"] = yes(b) if b else None
+        for k in ("birds", "meth", "jr", "hava"):
+            v = rec.pop(k)
+            rec[k] = yes(v) if v else None
         out[num] = rec
     return out
 
@@ -392,6 +396,29 @@ def read_research():
                 if n:
                     out[n] = {k: clean(v) for k, v in row.items() if k and k != "episode"}
     return out
+
+
+def write_sheet_csv(episodes):
+    """data/case_details.csv: everything on the map, one row per episode, for the
+    live tab in Desmond's sheet (=IMPORTDATA). One line per cell, so it imports cleanly."""
+    flat = lambda v: re.sub(r"\s*\n\s*", " · ", v or "").strip()
+    yn = lambda v: "Yes" if v is True else ("No" if v is False else "")
+    cols = ["Episode", "Title", "City", "State", "Released", "Crime date", "Victim(s)",
+            "Cause of death", "Criminal(s)", "Charge", "Sentence", "Conviction", "Last meal",
+            "Claim to fame (spoiler)", "Birds?", "Meth?", "Jr in the mix?", "Hava Nagila?",
+            "Case link", "Map"]
+    with open(SHEET_CSV, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        for e in sorted(episodes, key=lambda e: e["n"]):
+            c = e.get("case", {})
+            w.writerow([e["n"], e.get("title", ""), e.get("town", ""),
+                        e.get("st") or e.get("region", ""), e.get("date", "")] +
+                       [flat(c.get(k)) for k in ("crime_date", "victims", "cause", "criminals",
+                                                 "charge", "sentence", "conviction",
+                                                 "last_meal", "claim")] +
+                       [yn(e.get("birds")), yn(e.get("meth")), yn(e.get("jr")),
+                        yn(e.get("hava")), c.get("link", ""), f"{SITE}#ep={e['n']}"])
 
 
 def write_worklist(episodes, fan, research):
@@ -636,6 +663,10 @@ def main(argv):
         }
         if m and m["birds"] is not None:
             ep["birds"] = m["birds"]
+        for k in ("meth", "jr", "hava"):  # running bits: your log > fan sheet; shown only when true
+            v = m[k] if m and m.get(k) is not None else (f and f.get(k))
+            if v:
+                ep[k] = True
 
         # location: per-episode override > per-place override > geocoder
         loc = None
@@ -695,6 +726,7 @@ def main(argv):
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     write_worklist(episodes, fan, research)
+    write_sheet_csv(episodes)
     print(json.dumps(out["counts"], indent=1))
     if unmapped:
         print("not on the map yet:", ", ".join(map(str, unmapped[:60])),
