@@ -248,6 +248,7 @@
       </div>
       <div class="row" role="group" aria-label="Filters">
         <button class="chip" data-f="executed" aria-pressed="false">Executed</button>
+        <button class="chip" data-f="unsolved" aria-pressed="false" title="No one was convicted of the killing">Unsolved</button>
         <button class="chip" data-f="birds" aria-pressed="false">🐦 Birds</button>
         <button class="chip" data-f="meth" aria-pressed="false">Meth</button>
         <button class="chip" data-f="express" aria-pressed="false">Express</button>
@@ -385,6 +386,7 @@
   function matches(e) {
     const f = state.filters;
     if (f.has("executed") && !executed(e)) return false;
+    if (f.has("unsolved") && !e.unsolved) return false;
     if (f.has("birds") && !e.birds) return false;
     if (f.has("meth") && !e.meth) return false;
     if (f.has("express") && !e.express) return false;
@@ -457,7 +459,7 @@
   $("#region").addEventListener("change", (ev) => { state.region = ev.target.value; render(true); });
   $("#sort").addEventListener("change", (ev) => { state.sort = ev.target.value; render(false); });
   $("#reset").addEventListener("click", () => {
-    ["executed", "birds", "meth", "express"].forEach((f) => toggleFilter(f, false));
+    ["executed", "unsolved", "birds", "meth", "express"].forEach((f) => toggleFilter(f, false));
     state.q = ""; $("#q").value = ""; state.region = ""; $("#region").value = "";
     render(false); map.flyTo([39.5, -97], HOME_ZOOM, { duration: 0.6 });
   });
@@ -484,6 +486,7 @@
     const tags = [];
     if (e.express) tags.push(`<span class="tag">Express episode</span>`);
     if (executed(e)) tags.push(`<span class="tag">Executed</span>`);
+    if (e.unsolved) tags.push(`<span class="tag">Unsolved</span>`);
     if (e.birds === true) tags.push(`<span class="tag">🐦 Birds mentioned</span>`);
     if (e.birds === false) tags.push(`<span class="tag">No birds</span>`);
     if (e.meth) tags.push(`<span class="tag">Meth involved</span>`);

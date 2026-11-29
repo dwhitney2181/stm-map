@@ -256,6 +256,21 @@ FAN_COLS = [  # (field, header starts with)
 NA = ("n/a", "na", "-", "none")
 
 
+def is_unsolved(criminals, notes=""):
+    """No one convicted of the killing: research notes say "Unsolved as of ...", the
+    criminals cell starts with Unsolved/Unknown/Undetermined, or everyone listed is a
+    suspect or was wrongly convicted."""
+    if re.search(r"\bunsolved as of\b", notes or "", re.I):
+        return True
+    lines = [l.strip() for l in re.split(r"[\n;]", criminals or "") if l.strip()]
+    if not lines:
+        return False
+    if re.match(r"(unsolved|undetermined|unknown)\b", lines[0], re.I):
+        return True
+    return all(re.match(r"wrongly convicted:", l, re.I) or re.search(r"\bsuspects?\)", l, re.I)
+               for l in lines)
+
+
 def substances(v):
     """'Is meth involved? (Or other substances?)' is free text: 'Meth', 'Y',
     'N (but Y on crack)', 'alcohol, drugs'... -> (meth: bool|None, note)."""
@@ -663,6 +678,8 @@ def main(argv):
         }
         if m and m["birds"] is not None:
             ep["birds"] = m["birds"]
+        if is_unsolved(case.get("criminals"), r.get("notes")):
+            ep["unsolved"] = True
         for k in ("meth", "jr", "hava"):  # running bits: your log > fan sheet; shown only when true
             v = m[k] if m and m.get(k) is not None else (f and f.get(k))
             if v:
