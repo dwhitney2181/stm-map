@@ -22,7 +22,7 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 **Current assignments**
 
-- ChatGPT: batches 01–30 (1–750), in order. Batch 01 is merged; fix the items in `data/research/review-notes/batch-01.md` on `chatgpt/batch-01-fixes` first, then continue with batch 02.
+- ChatGPT: batches 01–30 (1–750), in order. Batch 01 and its first fixes are merged; do round 2 of `data/research/review-notes/batch-01.md` on `chatgpt/batch-01-claims`, then continue with batch 02.
 - Batch 30: Claude already researched 727–734, 736 and 738. ChatGPT finishes 726, 735, 737 and 739–750, and fills the missing sentences for 728 and 732. Leave Claude's other rows as they are.
 - Claude: reviews and merges every research pull request, QAs ChatGPT's rows, and maintains the code. Batch 31 (751–756) is done and waiting for ChatGPT's QA.
 - Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
@@ -32,7 +32,7 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 1. Branch from the latest `main`: `chatgpt/batch-NN` (or `claude/batch-NN`).
 2. Add or edit **only** `data/research/batch-NN.csv`. If it doesn't exist, create it with the header below. Don't touch code, `data/episodes.json`, or any other generated file.
-3. Run `python3 tools/validate_research.py` if you can. **If you can't, open the pull request anyway**: the PR check runs it automatically, and a failing check won't be merged (Claude will say what to fix).
+3. Run `python3 tools/validate_research.py` if you can. **If you can't, open the pull request anyway**: the PR check runs it automatically, and a failing check won't be merged (Claude will say what to fix). The check also shows warnings, such as a `claim_to_fame` that reads like court history or a caveat left in a data column. They don't block the merge, but fix them if you can.
 4. Open one pull request per batch, titled `Research batch NN (episodes X–Y)`.
 5. Claude reviews it: the check has to pass, and Claude spot-checks rows against their sources. Claude either merges it or writes what needs fixing in `data/research/review-notes/batch-NN.md` on `main`.
 
@@ -65,7 +65,7 @@ episode,crime_date,victims,cause_of_death,criminals,charge,sentence,conviction,l
 | `sentence` | Sentence and what happened after (released, died in prison, executed) | `Death. Executed by lethal injection Oct 17, 2024` |
 | `conviction` | When and how | `July 1987, jury trial` |
 | `last_meal` | Only if executed and documented | `A seafood platter from a local restaurant` |
-| `claim_to_fame` | One factual sentence, your own words, 220 characters max | |
+| `claim_to_fame` | What the case is known for: the hook or twist a listener would remember, in one sentence of your own words (220 characters max). Not appeal history, unless a ruling is why the case is famous. Shown on the map behind the spoiler blur | `Man hiding in the wrong house to ambush his ex-girlfriend kills the elderly couple who live there` · **not** `The California Supreme Court affirmed the judgment in 2000.` |
 | `case_link` | The single best page on the case (court opinion, Murderpedia, major news). Must also be in `sources` | |
 | `sources` | Every URL the row's facts came from, separated by spaces | |
 | `notes` | Conflicts between sources, anything not found, QA notes | `Victim's age is 16 in 1978 reports, 17 in a 2018 AP story.` |
@@ -80,12 +80,14 @@ Line breaks inside a cell are fine (standard CSV quoting).
 1. **Every fact must appear in a listed source.** No guessing and no filling in from memory. If you can't find something, leave it blank and say so in `notes`.
 2. **Source strength:** court records and opinions (Justia, CourtListener, FindLaw) > government (corrections departments, attorneys general, the National Registry of Exonerations) > established news outlets > Murderpedia and Wikipedia > true-crime blogs and TV recaps.
 3. **When sources disagree**, use the stronger source and record the conflict in `notes`.
-4. **Ages:** use the age at the time of the crime as a source states it. If a source only gives a later age, label it (`31 at trial`). Don't calculate ages.
+4. **Ages:** use the age at the time of the crime as a source states it. If a source only gives a later age, label it (`31 at trial`). Don't calculate ages. If sources give different ages, use the stronger source's and record the others in `notes`; if they're equally strong, leave the age off and note the conflict.
 5. **Names:** full names as in court records; nicknames in quotes (`Patricia Gayle "Pat" Brown`).
 6. **Wrongful convictions:** put the real perpetrator first (if known), then a line starting `Wrongly convicted:`.
 7. **Unsolved cases:** leave `criminals` blank and write `Unsolved as of <year>` in `notes`, with a source.
 8. **Summarize; don't paste paragraphs** from sources.
-9. Images aren't part of this schema.
+9. **Keep caveats out of the data columns.** Everything from `crime_date` to `claim_to_fame` is shown on the map as written, so `(secondary reporting)`, `not verified` and the like go in `notes`. If a fact is too shaky to show, leave the field blank and explain in `notes`.
+10. **Write notes in your own name only.** Only Claude writes `QA (claude):` notes and only ChatGPT writes `QA (chatgpt):` notes. When you fix something a QA note asked for, delete that note; the reviewer confirms in the pull request.
+11. Images aren't part of this schema.
 
 ## How the map uses this
 

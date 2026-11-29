@@ -20,6 +20,12 @@ COLS = ["episode", "crime_date", "victims", "cause_of_death", "criminals", "char
 WHO = {"claude", "chatgpt", "desmond"}
 STATUSES = {"open", "in-progress", "in-review", "merged", "verified"}
 URL = re.compile(r"^https?://\S+$")
+DATA_COLS = COLS[1:10]  # crime_date .. claim_to_fame: shown on the map
+# A claim to fame is the case's hook, not its appeal history (RESEARCH.md).
+COURTSPEAK = re.compile(r"\b(supreme court|court of (criminal )?appeals|appellate|affirmed|"
+                        r"upheld|reversed|appeals?\b|opinion|judgment)", re.I)
+CAVEAT = re.compile(r"\(secondary reporting\)|\bnot (independently )?(verified|confirmed)\b|"
+                    r"\bunverified\b|\breportedly\b", re.I)
 
 
 def main():
@@ -102,6 +108,13 @@ def main():
                         err(f"{where}: no victims or criminals; explain why in notes")
                     else:
                         warn(f"{where}: no victims or criminals ({row['notes'][:60]})")
+                if COURTSPEAK.search(row["claim_to_fame"]):
+                    warn(f"{where}: claim_to_fame reads like court history, not what the "
+                         f"case is known for ('{row['claim_to_fame'][:50]}')")
+                for col in DATA_COLS:
+                    if CAVEAT.search(row[col]):
+                        warn(f"{where}: {col} contains a caveat; move it to notes "
+                             f"('{CAVEAT.search(row[col]).group(0)}')")
                 if len(row["claim_to_fame"]) > 220:
                     err(f"{where}: claim_to_fame is over 220 characters")
                 for col in COLS:
@@ -110,10 +123,11 @@ def main():
                     if re.search(r"\b(TODO|TBD|unknown\?|\?\?\?)", row[col], re.I):
                         warn(f"{where}: {col} looks unfinished ('{row[col][:40]}')")
 
+    gha = os.environ.get("GITHUB_ACTIONS") == "true"
     for w in warnings:
-        print("warning:", w)
+        print(f"::warning title=Research check::{w}" if gha else f"warning: {w}")
     for e in errors:
-        print("ERROR:", e)
+        print(f"::error title=Research check::{e}" if gha else f"ERROR: {e}")
     print(f"{len(seen)} researched episodes checked, {len(errors)} errors, {len(warnings)} warnings")
     return 1 if errors else 0
 

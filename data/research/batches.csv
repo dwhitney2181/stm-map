@@ -1,5 +1,5 @@
 batch,episodes,assigned_to,status,notes
-01,1-25,chatgpt,merged,merged 2026-11-29; see review-notes/batch-01.md for fixes
+01,1-25,chatgpt,merged,fixes merged (PR #1); chatgpt: rewrite claim_to_fame and small fixes on chatgpt/batch-01-claims (review-notes round 2)
 02,26-50,chatgpt,open,pilot rows done by claude: 48
 03,51-75,chatgpt,open,
 04,76-100,chatgpt,open,
