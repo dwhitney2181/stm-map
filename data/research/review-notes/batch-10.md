@@ -1,6 +1,6 @@
 # Batch 10 (episodes 226–250): review notes
 
-Merged. Validator clean. Spot-check: #229 (Tea police chief Edward McDowell, jury conviction for first-degree murder of his wife Barbara, life) matches the South Dakota Supreme Court opinions. #231 follows the wrongful-conviction format; #243 and #249 hooks are good.
+Merged, and fixes merged (all four items done). Validator clean. Spot-check: #229 (Tea police chief Edward McDowell, jury conviction for first-degree murder of his wife Barbara, life) matches the South Dakota Supreme Court opinions. #231 follows the wrongful-conviction format; #243 and #249 hooks are good.
 
 ## Fixes (one PR, branch `chatgpt/batch-10-fixes`)
 1. Full names in `criminals`, not surnames: #229 "Plucker (accomplice)" needs her full name from the opinion or news (same problem as #203 in batch 09). If it can't be found, leave her out of `criminals` and explain in `notes`.
