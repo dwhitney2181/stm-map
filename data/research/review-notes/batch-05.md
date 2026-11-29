@@ -11,3 +11,6 @@ Merged (PR #7). Validator clean. Much stronger first pass than batch 04: causes 
 ## Style, for batch 06 on
 - Hooks still flat or court history: #103 (inheritance dispute), #108, #109, #125. Use the title as the clue.
 - #121 `conviction` is blank; a year and "jury trial" is usually in the corrections or execution record.
+
+## Follow-up (PR #8)
+Merged. Items 1–4 addressed. #112's murder victim is still unidentified (victims blank, explained in notes).
