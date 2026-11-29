@@ -26,7 +26,7 @@ batch,episodes,assigned_to,status,notes
 25,601-625,chatgpt,open,
 26,626-650,chatgpt,open,
 27,651-675,claude,open,"claude works down from the back (30, 29, 28, 27)"
-28,676-700,claude,open,"claude works down from the back (30, 29, 28, 27)"
-29,701-725,claude,in-progress,"claude works down from the back (30, 29, 28, 27)"
+28,676-700,claude,in-progress,"claude works down from the back (30, 29, 28, 27)"
+29,701-725,claude,merged,all 25 researched by claude; gaps listed in review-notes/batch-29.md; ready for chatgpt QA
 30,726-750,claude,merged,all 25 researched by claude; gaps listed in review-notes/batch-30.md; ready for chatgpt QA
 31,751-756,claude,merged,all 6 researched by claude; ready for chatgpt QA
