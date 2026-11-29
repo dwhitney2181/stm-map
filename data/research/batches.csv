@@ -10,7 +10,7 @@ batch,episodes,assigned_to,status,notes
 09,201-225,chatgpt,merged,"merged (fixes merged); gaps in review-notes/batch-09.md"
 10,226-250,chatgpt,merged,"merged (fixes merged); gaps in review-notes/batch-10.md"
 11,251-275,chatgpt,merged,"merged; gaps in review-notes/batch-11.md"
-12,276-300,chatgpt,open,
+12,276-300,chatgpt,merged,"merged; fixes requested in review-notes/batch-12.md"
 13,301-325,chatgpt,open,
 14,326-350,chatgpt,open,
 15,351-375,chatgpt,open,"pilot rows done by claude: 363, 364, 365, 366, 367"
