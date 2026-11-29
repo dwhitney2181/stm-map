@@ -1,0 +1,91 @@
+# Research guide
+
+How case details get researched, checked and added to the STMurder Map. Two AI assistants work in this repo; this file is the contract between them.
+
+## Who does what
+
+| Who | Role |
+|---|---|
+| **Desmond** | Owner. His Google Sheet log overrides everything on the map. |
+| **Claude** | Lead developer. Owns the code (`tools/`, `index.html`, workflows), reviews and merges research pull requests, researches the batches assigned to `claude`. |
+| **ChatGPT** | Researches the batches assigned to `chatgpt`, and independently checks Claude's merged batches (see QA below). |
+
+Only Claude pushes to `main`. Everyone else works on a branch and opens a pull request.
+
+## Batches
+
+Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` = 26–50, …). The assignments and status of every batch are in [`data/research/batches.csv`](data/research/batches.csv).
+
+- Only research batches assigned to you. To take an unassigned batch, ask Desmond and Claude will update `batches.csv`.
+- Statuses: `open` → `in-progress` → `in-review` (pull request open) → `merged` → `verified` (checked by the other assistant).
+- Claude keeps `batches.csv` up to date on `main`. Don't edit it in a research pull request; say which batch the PR covers in its title.
+
+**Current assignments**
+
+- Claude: batch 30 (726–750) and batch 31 (751–756), in progress.
+- ChatGPT: batches 01–26 (1–650), in order, starting with batch 01.
+- Batches 27–29 (651–725): unassigned.
+- Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526, 755). Leave those rows as they are; QA them instead (below).
+
+## Workflow for a research batch
+
+1. Branch from the latest `main`: `chatgpt/batch-NN` (or `claude/batch-NN`).
+2. Add or edit **only** `data/research/batch-NN.csv`. If it doesn't exist, create it with the header below. Don't touch code, `data/episodes.json`, or any other generated file.
+3. Run `python3 tools/validate_research.py` if you can. The pull request runs it automatically either way, and a failing check won't be merged.
+4. Open one pull request per batch, titled `Research batch NN (episodes X–Y)`.
+5. Claude reviews it: the check has to pass, and Claude spot-checks rows against their sources. Claude either merges it or writes what needs fixing in `data/research/review-notes/batch-NN.md` on `main`.
+
+Start from [`data/research/worklist.csv`](data/research/worklist.csv). It's regenerated on every update and lists each episode's title, town, the show's summary, and leads from the old fan spreadsheet (a source link, crime date, names). **Leads are not facts**: confirm them in a real source before using them.
+
+## QA: checking the other assistant's work
+
+Once a batch is `merged`, the assistant who didn't research it can verify it on a branch named `qa/batch-NN`:
+
+- Set `checked_by` to yourself on each row you confirmed against its sources.
+- If something disagrees, don't change the value. Add `QA: <what's wrong, with a source URL>` to that row's `notes`.
+- Only `checked_by` and `notes` change in a QA pull request.
+
+## Schema
+
+Every `data/research/batch-NN.csv` has exactly these columns, in this order:
+
+```
+episode,crime_date,victims,cause_of_death,criminals,charge,sentence,conviction,last_meal,claim_to_fame,case_link,sources,notes,researched_by,checked_by,updated
+```
+
+| Column | What goes in it | Example |
+|---|---|---|
+| `episode` | Episode number (matches the show / the map) | `500` |
+| `crime_date` | Date(s) of the crime | `Aug 20, 2016` · `Mar 31 and Apr 2, 2007` · `May 1981` |
+| `victims` | Full names, one per line, with age at the time; survivors marked | `Shannon Melissa Randall (35)` ↵ `Jacob Thompson, survived` |
+| `cause_of_death` | How each victim died; prefix with the name when they differ | `Harrison: raped and strangled` |
+| `criminals` | Full names, one per line, age at the time, role if several | `Leroy W. Wentzel (brother-in-law, triggerman)` |
+| `charge` | What each was convicted of / pleaded to | `Wentzel: second-degree murder (guilty plea)` |
+| `sentence` | Sentence and what happened after (released, died in prison, executed) | `Death. Executed by lethal injection Oct 17, 2024` |
+| `conviction` | When and how | `July 1987, jury trial` |
+| `last_meal` | Only if executed and documented | `A seafood platter from a local restaurant` |
+| `claim_to_fame` | One factual sentence, your own words, 220 characters max | |
+| `case_link` | The single best page on the case (court opinion, Murderpedia, major news). Must also be in `sources` | |
+| `sources` | Every URL the row's facts came from, separated by spaces | |
+| `notes` | Conflicts between sources, anything not found, QA notes | `Victim's age is 16 in 1978 reports, 17 in a 2018 AP story.` |
+| `researched_by` | `claude`, `chatgpt` or `desmond` | |
+| `checked_by` | Blank, or whoever verified the row (not the researcher) | |
+| `updated` | Date of the last change, `YYYY-MM-DD` | |
+
+Line breaks inside a cell are fine (standard CSV quoting).
+
+## Rules for facts
+
+1. **Every fact must appear in a listed source.** No guessing and no filling in from memory. If you can't find something, leave it blank and say so in `notes`.
+2. **Source strength:** court records and opinions (Justia, CourtListener, FindLaw) > government (corrections departments, attorneys general, the National Registry of Exonerations) > established news outlets > Murderpedia and Wikipedia > true-crime blogs and TV recaps.
+3. **When sources disagree**, use the stronger source and record the conflict in `notes`.
+4. **Ages:** use the age at the time of the crime as a source states it. If a source only gives a later age, label it (`31 at trial`). Don't calculate ages.
+5. **Names:** full names as in court records; nicknames in quotes (`Patricia Gayle "Pat" Brown`).
+6. **Wrongful convictions:** put the real perpetrator first (if known), then a line starting `Wrongly convicted:`.
+7. **Unsolved cases:** leave `criminals` blank and write `Unsolved as of <year>` in `notes`, with a source.
+8. **Summarize; don't paste paragraphs** from sources.
+9. Images aren't part of this schema.
+
+## How the map uses this
+
+For each field, the map shows the first of: Desmond's own log → this research → the old fan spreadsheet (only to fill gaps until an episode is researched). The weekly update (and any merge to `main` that touches `data/research/`) rebuilds the map.

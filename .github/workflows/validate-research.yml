@@ -1,0 +1,27 @@
+name: Check research
+
+# Runs the research validator on every pull request that touches data/research/,
+# so problems show up on the PR before anything is merged.
+on:
+  pull_request:
+    paths:
+      - "data/research/**"
+  push:
+    branches: [main]
+    paths:
+      - "data/research/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate research files
+        run: python3 tools/validate_research.py

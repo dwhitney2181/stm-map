@@ -9,7 +9,7 @@ Not affiliated with the show.
 Each case-file field is taken from the first of these that has it:
 
 1. **My log**, the Google Sheet "Small Town Murder" (tab STM): my own entries always win, and Birds and Song only come from here.
-2. **`data/research.csv`**: researched case details (victims, cause of death, criminals, charge, sentence, conviction, last meal, claim to fame) with a link to the full case and the sources used.
+2. **`data/research/`**: researched case details (victims, cause of death, criminals, charge, sentence, conviction, last meal, claim to fame) with a link to the full case and the sources used. How research is done, split into batches and reviewed is in [RESEARCH.md](RESEARCH.md).
 3. **The fan-made STM spreadsheet**: fills gaps (crime date, victim count, perpetrators) for episodes not yet researched.
 
 The show's podcast feed gives every episode's title, town, release date and "This week…" summary. Town facts come from Wikipedia (`data/towns.json`), and towns are placed with OpenStreetMap's Nominatim (`data/geocache.json`).
@@ -39,5 +39,6 @@ Saving that file starts a rebuild automatically.
 ## Files
 - `index.html` – the page (Leaflet map with clustering, vendored in `vendor/`)
 - `data/episodes.json` – the merged episode data the page reads
+- `data/research/` – researched case details by batch, batch assignments, and the generated worklist (see [RESEARCH.md](RESEARCH.md))
 - `data/raw/` – the downloaded sources
-- `tools/fetch_sources.py`, `tools/build.py`, `tools/town_facts.py` – the update scripts (Python standard library only)
+- `tools/fetch_sources.py`, `tools/build.py`, `tools/town_facts.py`, `tools/validate_research.py` – the update and checking scripts (Python standard library only)

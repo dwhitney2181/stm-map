@@ -12,7 +12,7 @@ on:
     paths:
       - "tools/**"
       - "data/location_overrides.json"
-      - "data/research.csv"
+      - "data/research/batch-*.csv"
       - ".github/workflows/update.yml"
 
 permissions:

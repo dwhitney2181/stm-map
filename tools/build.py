@@ -382,17 +382,34 @@ def read_my_log():
 
 
 def read_research():
-    """data/research.csv: one row per researched episode, Desmond's columns."""
-    path = os.path.join(ROOT, "data", "research.csv")
-    if not os.path.exists(path):
-        return {}
+    """data/research/batch-NN.csv: researched case details (see RESEARCH.md)."""
+    import glob
     out = {}
-    with open(path, newline="", encoding="utf-8-sig") as f:
-        for row in csv.DictReader(f):
-            n = first_int(row.get("episode", ""))
-            if n:
-                out[n] = {k: clean(v) for k, v in row.items() if k != "episode"}
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "research", "batch-*.csv"))):
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            for row in csv.DictReader(f):
+                n = first_int(row.get("episode", ""))
+                if n:
+                    out[n] = {k: clean(v) for k, v in row.items() if k and k != "episode"}
     return out
+
+
+def write_worklist(episodes, fan, research):
+    """data/research/worklist.csv: what each batch still needs, with leads."""
+    path = os.path.join(ROOT, "data", "research", "worklist.csv")
+    cols = ["episode", "batch", "researched", "title", "town", "region", "released",
+            "show_summary", "lead_link", "lead_crime_date", "lead_victims", "lead_criminals"]
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        for e in episodes:
+            n, fm = e["n"], fan.get(e["n"], {})
+            w.writerow([n, f"{(n - 1) // 25 + 1:02d}", "yes" if n in research else "no",
+                        e.get("title", ""), e.get("town", ""), e.get("region", ""),
+                        e.get("date", ""), e.get("summary", ""), fm.get("source_link", ""),
+                        fm.get("crime_date", ""), fm.get("victims", "") or (
+                            f'{fm["victim_count"]} victim(s)' if fm.get("victim_count") else ""),
+                        fm.get("perps", "")])
 
 
 def read_towns():
@@ -677,6 +694,7 @@ def main(argv):
         pass
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    write_worklist(episodes, fan, research)
     print(json.dumps(out["counts"], indent=1))
     if unmapped:
         print("not on the map yet:", ", ".join(map(str, unmapped[:60])),

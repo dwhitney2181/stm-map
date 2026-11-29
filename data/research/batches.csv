@@ -1,0 +1,32 @@
+batch,episodes,assigned_to,status,notes
+01,1-25,chatgpt,open,pilot rows done by claude: 6
+02,26-50,chatgpt,open,pilot rows done by claude: 48
+03,51-75,chatgpt,open,
+04,76-100,chatgpt,open,
+05,101-125,chatgpt,open,
+06,126-150,chatgpt,open,
+07,151-175,chatgpt,open,
+08,176-200,chatgpt,open,
+09,201-225,chatgpt,open,
+10,226-250,chatgpt,open,
+11,251-275,chatgpt,open,
+12,276-300,chatgpt,open,
+13,301-325,chatgpt,open,
+14,326-350,chatgpt,open,
+15,351-375,chatgpt,open,"pilot rows done by claude: 363, 364, 365, 366, 367"
+16,376-400,chatgpt,open,
+17,401-425,chatgpt,open,
+18,426-450,chatgpt,open,
+19,451-475,chatgpt,open,
+20,476-500,chatgpt,open,pilot rows done by claude: 500
+21,501-525,chatgpt,open,
+22,526-550,chatgpt,open,pilot rows done by claude: 526
+23,551-575,chatgpt,open,
+24,576-600,chatgpt,open,
+25,601-625,chatgpt,open,
+26,626-650,chatgpt,open,
+27,651-675,,open,
+28,676-700,,open,
+29,701-725,,open,
+30,726-750,claude,in-progress,
+31,751-756,claude,in-progress,pilot rows done by claude: 755
