@@ -4,8 +4,8 @@ batch,episodes,assigned_to,status,notes
 03,51-75,chatgpt,merged,"merged (PR #4, fixes PR #6); see review-notes/batch-03.md"
 04,76-100,chatgpt,merged,"merged (PR #5); gaps in 85, 88, 89, 93 listed in review-notes/batch-04.md"
 05,101-125,chatgpt,merged,"merged (PR #7, fixes PR #8); #112 murder victim still unidentified"
-06,126-150,chatgpt,merged,"merged (PR #9); notes in review-notes/batch-06.md"
-07,151-175,chatgpt,open,
+06,126-150,chatgpt,merged,"merged (PR #9, fixes PR #10); gaps in review-notes/batch-06.md"
+07,151-175,chatgpt,merged,"merged (PR #11); notes in review-notes/batch-07.md"
 08,176-200,chatgpt,open,
 09,201-225,chatgpt,open,
 10,226-250,chatgpt,open,

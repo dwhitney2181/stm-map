@@ -12,3 +12,6 @@ Merged (PR #9). Validator clean. Spot-check: #147 (jailed ex-wife and her mother
 
 ## Style, for batch 07 on
 - Hooks that are court history or trivia: #133 (lawyer withdrawing), #140 (last meal), #126 and #141 are vague. Use the title as the clue.
+
+## Follow-up (PR #10)
+Merged. #142 hook and #147 age, cause and parole conflict addressed.
