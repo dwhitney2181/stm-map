@@ -9,3 +9,6 @@ Merged (PR #4). Validator clean; spot-checks (#57 names and ages) matched source
    - #54 "...led to prolonged debate over the psychiatric detention..." (procedural, not the hook)
 2. **#68 `victims`:** "(separate death; no conviction)" is a caveat in a shown column. Either drop Barker from `victims` or keep him with a neutral label, and move the explanation to `notes`.
 3. **Notes that say "verify again" or "requires separate verification"** (#56, #57, #64): either verify and drop the note, or say plainly what wasn't found.
+
+## Follow-up (PR #6)
+Merged. All three items addressed. Some rewritten hooks still read as summaries rather than the twist (#53, #58, #60, #61, #62, #71). Not worth another round; keep aiming for the twist from batch 05 on.
