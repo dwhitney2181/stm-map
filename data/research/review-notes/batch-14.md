@@ -10,3 +10,6 @@ Merged. Validator: one warning (#348 hook). Strong hooks: #330 (Walgreens), #336
 
 ## Hooks to rewrite
 These are court history or vague: #326, #328, #329, #331, #334, #337, #339, #342, #348, #350. **#343 is right in the title:** Thornton's defense was a split personality, with a good "Johnny" pleading with a sadistic "John" on videotape. Lead with that.
+
+## After fixes (merged)
+All items addressed; #343's hook is now the Good Johnny / Bad John defense. Cause of death is still blank for #328, #337, #344 and #348.
