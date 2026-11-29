@@ -7,7 +7,7 @@ batch,episodes,assigned_to,status,notes
 06,126-150,chatgpt,merged,"merged (PR #9, fixes PR #10); gaps in review-notes/batch-06.md"
 07,151-175,chatgpt,merged,"merged (PR #11); notes in review-notes/batch-07.md"
 08,176-200,chatgpt,merged,"merged; gaps in review-notes/batch-08.md"
-09,201-225,chatgpt,open,
+09,201-225,chatgpt,merged,"merged; fixes requested in review-notes/batch-09.md"
 10,226-250,chatgpt,open,
 11,251-275,chatgpt,open,
 12,276-300,chatgpt,open,
