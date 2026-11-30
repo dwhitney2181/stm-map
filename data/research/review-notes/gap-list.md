@@ -60,8 +60,8 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #414 Bryant, Arkansas (2003): cause_of_death, charge, sentence, conviction filled (Jul 1, 2005 plea, 60 years)
 - [x] #426 Lyons, Nebraska (1986): sentence filled (May 5, 1994)
 - [x] #429 Manhattan, Montana (1974): charge filled (two murder and two kidnapping counts); died before trial
-- [x] #431 Clayton, Georgia (1997): sentence filled (life without parole on each murder count); trial-type discrepancy noted
-- [ ] #465 Davenport, Iowa (1983): sentence filled (50 years, Dec 21, 1984); later confession describes a head strike, medical cause unconfirmed
+- [x] #431 Clayton, Georgia (1997): sentence filled (life without parole on each murder count); conviction corrected to May 11, 2001 bench trial per Hayes v. State
+- [ ] #465 Davenport, Iowa (1983): sentence filled (50 years, Dec 21, 1984); later confession describes a head strike, medical cause unconfirmed; conviction field says bench trial but the Quad-City Times and Radio Iowa say jury trial and the Iowa Supreme Court opinion doesn't say. Confirm which
 - [x] #472 Milledgeville, Georgia (2019): no perpetrator established; Marcus Lillard was acquitted
 - [x] #474 Hana, Hawaii (2016): no perpetrator established; Alexandria Duval was acquitted
 - [ ] #498 Jackson, New Hampshire (1985): filled Malcolm and Elizabeth's cause of death and Meek's murder warrant; no trial, Page's cause still open
@@ -81,7 +81,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #598 Stowe, Vermont (1991): May 23, 2008 life without parole filled; died in prison in 2013
 - [x] #614 Coldwater, Michigan (1990): gunshot wound and open murder warrant filled; DePue died before trial
 - [x] #628 Olancha, California (1979): gunshot wound and Oct 12, 1982 first-degree murder plea filled
-- [ ] #632 Willard, Ohio (2015): aggravated murder and Oct 13, 2016 sentencing confirmed from Ohio records; verdict or plea details still open
+- [ ] #632 Willard, Ohio (2015): charge and sentence filled from Ohio corrections records (aggravated murder with firearm spec, 20 to life plus 3, Oct 13, 2016); verdict or plea date and method still open
 - [x] #640 Bonners Ferry, Idaho (2020): criminal charge dismissed and dismissal affirmed; civil judgment, no criminal conviction
 - [x] #647 Menomonie, Wisconsin (1987): four causes and insanity dispositions filled; Lundgren's exact ruling date unconfirmed
 - [x] #652 Fredericksburg, Texas (1992): Sep 21, 1995 jury verdict filled
