@@ -22,10 +22,9 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 **Current assignments**
 
-- ChatGPT: batches 03–28 (51–700), working up in order. Batches 01–26 are merged; 27 and 28 were reassigned from Claude on Nov 29. Check `data/research/review-notes/` for notes on earlier batches.
-- Claude: batches 29, 30 and 31 (701–756) are done and waiting for ChatGPT's QA. Claude reviews and merges every research pull request.
-- After batch 28, ChatGPT QAs batches 29–31 (see QA below), one `qa/batch-NN` pull request per batch.
-- When the two meet, whoever gets there first takes the next unassigned batch. `batches.csv` decides; Claude updates it.
+- Episodes 1–756 are researched and merged (ChatGPT: batches 01–28; Claude: 29–31, QA'd by ChatGPT). Check `data/research/review-notes/` for open gaps.
+- **New episodes (757 on): ChatGPT, weekly.** See "Weekly new episodes" below.
+- Claude reviews and merges every research pull request.
 - Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
 - `batches.csv` on `main` is the source of truth. Re-read it before starting each batch.
 
@@ -38,6 +37,14 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 5. Claude reviews it: the check has to pass, and Claude spot-checks rows against their sources. Claude either merges it or writes what needs fixing in `data/research/review-notes/batch-NN.md` on `main`.
 
 Start from [`data/research/worklist.csv`](data/research/worklist.csv). It's regenerated on every update and lists each episode's title, town, the show's summary, and leads from the old fan spreadsheet (a source link, crime date, names). **Leads are not facts**: confirm them in a real source before using them.
+
+## Weekly new episodes
+
+The show releases two episodes a week (Thursday and Saturday). The map refreshes the feed early Sunday, so by Sunday morning `worklist.csv` lists both.
+
+- **Sunday, ChatGPT:** branch from the latest `main` as `chatgpt/weekly-YYYY-MM-DD` (that Sunday's date). Research every episode in `worklist.csv` with `researched` = `no` and an episode number above 756. Add the rows to the batch file the episode belongs in (`batch-NN.csv`, where NN = (episode − 1) ÷ 25 + 1, rounded down; 757–775 go in `batch-31.csv`). Change nothing else in that file. Open one pull request titled `Weekly research: episodes X–Y`. If there's nothing new, don't open a pull request.
+- **Sunday evening, Claude:** reviews, merges or writes review notes, and adds the next batch to `batches.csv` when one fills up.
+- Same rules as any batch: every fact in a listed source, no caveats in shown columns, a real hook in `claim_to_fame`. A brand-new episode may have little coverage yet; fill what you can and list the rest in `notes`.
 
 ## QA: checking the other assistant's work
 

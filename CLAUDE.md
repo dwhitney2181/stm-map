@@ -21,6 +21,13 @@ An interactive map of every Small Town Murder episode, served by GitHub Pages at
 4. Restore `main`'s copy, then either merge (`git merge --no-ff origin/BRANCH`, push; GitHub marks the PR merged) or write `data/research/review-notes/batch-NN.md` with a numbered fix list. Minor style issues: merge and note them for the next batch rather than sending the batch back.
 5. Update the batch's status and notes in `data/research/batches.csv`.
 
+## Weekly review (scheduled, Sunday evenings)
+ChatGPT researches each week's two new episodes on Sunday (`chatgpt/weekly-YYYY-MM-DD`, see RESEARCH.md). The scheduled review follows "Reviewing a ChatGPT pull request" above, with these differences:
+- A weekly PR may add rows only for episodes above 756 that weren't researched before, in their own `batch-NN.csv`. Existing rows must be unchanged.
+- Spot-check every new row (there are only two or so). Merge if the check passes and the spot-checks hold up; minor style issues go in review notes. Otherwise don't merge: write the fix list in `data/research/review-notes/batch-NN.md` and push it.
+- When a batch reaches its 25th episode, add the next batch to `batches.csv` (`NN,X-Y,chatgpt,in-progress,weekly research by chatgpt`) and set the full one to `merged`.
+- Nobody is watching the run. If there's no PR, or a step is refused, stop and report rather than working around it. Don't delete branches.
+
 ## Researching a Claude batch
 - Start from `data/research/worklist.csv` (title, town, the show's summary, any old leads) and `data/research/review-notes/batch-NN.md` if there is one. Episodes after about #550 have no leads, so identify each case from the town plus the summary.
 - Budget about three searches per episode. If one won't resolve, skip it and list it in the batch's review-notes file for later rather than burning searches.
