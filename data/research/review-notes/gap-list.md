@@ -41,7 +41,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #247 Dimmitt, Texas (1977): cause_of_death, criminals — cause_of_death filled; no conviction (acquittal), criminals left blank
 - [x] #248 Jacksonville, Alabama (1978): charge, sentence — filled
 - [ ] #250 Dingess, West Virginia (2002): sentence — no WV coverage on Newspapers.com
-- [ ] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction
+- [x] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction filled (Mager acquitted of murder, convicted of cover-up; Zakarian plea) — Zakarian sentence not found
 - [ ] #253 Daugherty Township, Pennsylvania (1986): sentence
 - [ ] #257 Woodstock, Illinois (1988): sentence
 - [ ] #264 Northport, New York (1984): conviction
