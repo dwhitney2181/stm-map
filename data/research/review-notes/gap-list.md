@@ -59,19 +59,19 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #409 Summerfield, North Carolina (1985): nothing to fill — both adults died before any trial
 - [x] #414 Bryant, Arkansas (2003): cause_of_death, charge, sentence, conviction filled (Jul 1, 2005 plea, 60 years)
 - [x] #426 Lyons, Nebraska (1986): sentence filled (May 5, 1994)
-- [ ] #429 Manhattan, Montana (1974): charge, conviction
-- [ ] #431 Clayton, Georgia (1997): sentence
-- [ ] #465 Davenport, Iowa (1983): cause_of_death, sentence
-- [ ] #472 Milledgeville, Georgia (2019): criminals
-- [ ] #474 Hana, Hawaii (2016): criminals
-- [ ] #498 Jackson, New Hampshire (1985): cause_of_death, criminals, charge, sentence, conviction
-- [ ] #499 Denio, Nevada (1978): cause_of_death, conviction
-- [ ] #502 Walton, New York (2013): cause_of_death, charge, sentence, conviction
-- [ ] #503 Ontario, Oregon (2017): sentence
-- [ ] #506 Lemmon, South Dakota (1990): sentence
-- [ ] #509 Idaho Falls, Idaho (1989): conviction
-- [ ] #516 Woodbury, Minnesota (1989): charge, sentence, conviction
-- [ ] #518 Keithville, Louisiana (2010): sentence
+- [x] #429 Manhattan, Montana (1974): charge filled (two murder and two kidnapping counts); died before trial
+- [x] #431 Clayton, Georgia (1997): sentence filled (life without parole on each murder count); trial-type discrepancy noted
+- [ ] #465 Davenport, Iowa (1983): sentence filled (50 years, Dec 21, 1984); later confession describes a head strike, medical cause unconfirmed
+- [x] #472 Milledgeville, Georgia (2019): no perpetrator established; Marcus Lillard was acquitted
+- [x] #474 Hana, Hawaii (2016): no perpetrator established; Alexandria Duval was acquitted
+- [ ] #498 Jackson, New Hampshire (1985): filled Malcolm and Elizabeth's cause of death and Meek's murder warrant; no trial, Page's cause still open
+- [x] #499 Denio, Nevada (1978): gunshot wounds and Feb 6, 1980 jury verdict on three first-degree murder counts
+- [ ] #502 Walton, New York (2013): both ruled homicides, medical causes undetermined in contemporaneous reporting; no prosecution
+- [x] #503 Ontario, Oregon (2017): sentence filled from Historic Oregon Newspapers (life plus additional terms, Mar 19, 2021)
+- [x] #506 Lemmon, South Dakota (1990): sentences filled (Darlene, life; Jerome, 50 years); Jerome's conspiracy plea documented in notes
+- [x] #509 Idaho Falls, Idaho (1989): conviction filled (Jun 8, 1993 jury verdict)
+- [x] #516 Woodbury, Minnesota (1989): first-degree murder indictment dropped Aug 28, 1995; no conviction or sentence
+- [x] #518 Keithville, Louisiana (2010): sentences filled for Passaniti (life without parole plus 60 years), Crain and Vanmoerkerque (life without parole)
 - [ ] #548 Horseshoe Lake, Arkansas (2020): cause_of_death, conviction
 - [ ] #549 Casa Grande, Arizona (2004): criminals, charge, sentence, conviction
 - [ ] #560 Chicopee, Massachusetts (2011): sentence
