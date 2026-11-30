@@ -22,3 +22,9 @@ Fix list 1–6 are done; merged as PR #45. Leftovers for a later pass:
 
 Done: new hooks for #684, #687, #699; #698 plea is guilty but mentally ill, with the Jan/Feb 2001 date conflict in notes.
 Searched, still open: #679, #680, #688 hooks; #699 Jackson's 2026 resentencing outcome (not reported as of Nov 2026).
+
+## Gap pass by ChatGPT (PR #49, merged Nov 29, 2026)
+
+Done: new hooks for #679, #680, #688.
+Style note for next time: #680's old hook (intellectual disability made him ineligible for execution) arguably fits the title "Brutal Idiocy" better than the new escapee angle.
+Still open: #699 Jackson's 2026 resentencing outcome.

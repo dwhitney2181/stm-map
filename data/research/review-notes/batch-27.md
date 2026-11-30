@@ -25,3 +25,9 @@ Fix list 1–4 and 6 are done; merged as PR #44. Leftovers for a later pass:
 
 Done: new hooks for #652, #656, #662, #665, #675; #657 conviction date; #674 sentence (life plus 20); #660 Dawn Oxley (immunity, never charged).
 Searched, still open: #655, #672 hooks (no better detail found); #663 cause of death; #666 second source (only the court opinion, mirrored on Leagle); #674 the co-defendant's name.
+
+## Gap pass by ChatGPT (PR #49, merged Nov 29, 2026)
+
+Done: new hooks for #655 and #672; #674 co-defendant Ryan Wright (confirmed in the 2005 Superior Court decision, which gives no sentence for him).
+Style note for next time: #672's hook reads as if the "former coworker" is someone other than Kula.
+Still open: #663 cause of death; #666 second source; #674 Wright's counts and sentence.

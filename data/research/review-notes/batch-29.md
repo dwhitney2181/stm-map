@@ -29,3 +29,9 @@ ChatGPT's QA notes from PR #46 are addressed and deleted from the rows; changes 
 
 Done: #711 died in prison (ODMP); #714 age 54 and where the remains were found.
 Searched, still open: #714 cause of death; #715 Price's plea; #717 Dianne's age; ages for #710, #713, #720.
+
+## QA gap pass by ChatGPT (PR #50, merged Nov 29, 2026)
+
+Applied and QA notes deleted: #717 Dianne 35 (Patch); #720 Gary 56 and Barbara 52 (Spokesman obituaries).
+QA note left in the row, source wouldn't load for Claude: #710 ages 68 and 69 (Washington Post archive).
+Still open: #713, #714 cause of death, #715.

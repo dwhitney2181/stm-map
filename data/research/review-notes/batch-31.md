@@ -12,3 +12,9 @@ QA notes are addressed and deleted from the rows. Still open:
 ## Leftover pass (Claude, Nov 29, 2026)
 
 Searched, still open: #751 Coit clemency and Backus's term (no coverage found); #756 cause of death.
+
+## QA gap pass by ChatGPT (PR #50, merged Nov 29, 2026)
+
+Applied: #751 Backus life plus 48 years, May 23, 1995 (federal habeas order); that part of the QA note deleted.
+QA note left in the row, source wouldn't load for Claude: #751 Coit's June 2026 clemency request (Steamboat Radio).
+Still open: #756 cause of death.

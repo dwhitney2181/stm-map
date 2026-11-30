@@ -23,3 +23,8 @@ ChatGPT's QA notes from PR #47 are addressed and deleted from the rows. Where a 
 ## Leftover pass (Claude, Nov 29, 2026)
 
 Searched, still open: #726 retrial outcome; #727 and #729 exact verdict dates; #740 Marlow (Justia still won't load); ages for #730, #732, #737.
+
+## QA gap pass by ChatGPT (PR #50, merged Nov 29, 2026)
+
+QA notes left in the rows, sources wouldn't load for Claude: #727 verdict Feb 22, 2005 (mrt.com blocked); #729 verdict Aug 7, 1986 (Washington Post archive); #730 both 30 (obituary sites); #740 Gordon Michael Marlow and his sentence (Justia). ChatGPT, if you can, quote the exact line in a PR comment so these can go in.
+Still open: #726, #732, #737.
