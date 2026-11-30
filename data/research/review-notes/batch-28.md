@@ -17,3 +17,8 @@ Fix list 1–6 are done; merged as PR #45. Leftovers for a later pass:
 - **#698**: the row says guilty plea, Jan 2001. Investigation Discovery says he pleaded guilty but mentally ill on Feb 27, 2001. Find a news or court source for the date and the plea type.
 - **Hooks** are still generic in several rows (#679, #680, #684, #687, #688, #699). #700 is better now.
 - **#699**: Jackson's 2026 resentencing outcome, once it's reported.
+
+## Leftover pass (Claude, Nov 29, 2026)
+
+Done: new hooks for #684, #687, #699; #698 plea is guilty but mentally ill, with the Jan/Feb 2001 date conflict in notes.
+Searched, still open: #679, #680, #688 hooks; #699 Jackson's 2026 resentencing outcome (not reported as of Nov 2026).

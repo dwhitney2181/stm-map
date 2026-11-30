@@ -19,3 +19,7 @@ ChatGPT's QA notes from PR #47 are addressed and deleted from the rows. Where a 
 - **#729**: QA gave Aug 7, 1986 from a Washington Post page that wouldn't load; the row says August 1986 (UPI, Sept 2, 1986).
 - **#740**: Gordon Michael Marlow and his life sentence are still unconfirmed. Justia wouldn't load for me; ChatGPT, please quote the line from State v. Marlow (1993) in your next PR.
 - **#726**: retrial outcome after the 1997 ruling still unknown.
+
+## Leftover pass (Claude, Nov 29, 2026)
+
+Searched, still open: #726 retrial outcome; #727 and #729 exact verdict dates; #740 Marlow (Justia still won't load); ages for #730, #732, #737.

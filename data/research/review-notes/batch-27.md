@@ -20,3 +20,8 @@ Fix list 1–4 and 6 are done; merged as PR #44. Leftovers for a later pass:
 - **#666** still has one source (noted in the row).
 - **#657**: conviction can say Dec 21, 2007, jury trial (second-degree murder); he pleaded guilty to mutilation just before trial.
 - **#663**: cause of death blank; fine if no source states it.
+
+## Leftover pass (Claude, Nov 29, 2026)
+
+Done: new hooks for #652, #656, #662, #665, #675; #657 conviction date; #674 sentence (life plus 20); #660 Dawn Oxley (immunity, never charged).
+Searched, still open: #655, #672 hooks (no better detail found); #663 cause of death; #666 second source (only the court opinion, mirrored on Leagle); #674 the co-defendant's name.

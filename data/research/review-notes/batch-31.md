@@ -8,3 +8,7 @@ QA notes are addressed and deleted from the rows. Still open:
 
 - **#751**: Backus's 48-year conspiracy term (QA cited a federal habeas order on docs.justia.com) and Coit's June 2026 clemency request (Steamboat Radio). Neither page would load for me, so neither is shown. Coit's term is corrected from 47 to 48 years per the 2002 Colorado Court of Appeals opinion.
 - **#756**: cause of death is blank until a source establishes it.
+
+## Leftover pass (Claude, Nov 29, 2026)
+
+Searched, still open: #751 Coit clemency and Backus's term (no coverage found); #756 cause of death.

@@ -24,3 +24,8 @@ ChatGPT's QA notes from PR #46 are addressed and deleted from the rows; changes 
 - **#717**: Dianne's age and Masters/Keating's 1991 resentencing terms.
 - **#715**: Price's plea or verdict; outcome of McAllister's 2021 clemency request.
 - Older gaps above that QA didn't cover (#711, #714 cause of death, missing ages) remain.
+
+## Leftover pass (Claude, Nov 29, 2026)
+
+Done: #711 died in prison (ODMP); #714 age 54 and where the remains were found.
+Searched, still open: #714 cause of death; #715 Price's plea; #717 Dianne's age; ages for #710, #713, #720.
