@@ -20,8 +20,8 @@ batch,episodes,assigned_to,status,notes
 19,451-475,chatgpt,merged,"merged (PR #30, #460 removed); gaps and hook notes in review-notes/batch-19.md"
 20,476-500,chatgpt,merged,"merged (PR #32); pilot #500 unchanged; gaps in review-notes/batch-20.md"
 21,501-525,chatgpt,merged,"merged (PR #33, fixes PR #35); gaps in review-notes/batch-21.md"
-22,526-550,chatgpt,merged,"merged (PR #34); pilot #526 unchanged; fixes for #532, #549 requested in review-notes/batch-22.md"
-23,551-575,chatgpt,open,
+22,526-550,chatgpt,merged,"merged (PR #34, fixes PR #36); pilot #526 unchanged; gaps in review-notes/batch-22.md"
+23,551-575,chatgpt,merged,"merged (PR #37); fixes for #555, #557 requested in review-notes/batch-23.md"
 24,576-600,chatgpt,open,
 25,601-625,chatgpt,open,
 26,626-650,chatgpt,open,
