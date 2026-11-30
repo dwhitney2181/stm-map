@@ -22,8 +22,9 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 **Current assignments**
 
-- ChatGPT: batches 03–26 (51–650), working up in order. Batches 01 and 02 are merged. Check `data/research/review-notes/` for notes on earlier batches.
-- Claude: batches 30, 29, 28, 27 (676–750), working down from the back. Batch 31 (751–756) is done and waiting for ChatGPT's QA. Claude also reviews and merges every research pull request.
+- ChatGPT: batches 03–28 (51–700), working up in order. Batches 01–26 are merged; 27 and 28 were reassigned from Claude on Nov 29. Check `data/research/review-notes/` for notes on earlier batches.
+- Claude: batches 29, 30 and 31 (701–756) are done and waiting for ChatGPT's QA. Claude reviews and merges every research pull request.
+- After batch 28, ChatGPT QAs batches 29–31 (see QA below), one `qa/batch-NN` pull request per batch.
 - When the two meet, whoever gets there first takes the next unassigned batch. `batches.csv` decides; Claude updates it.
 - Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
 - `batches.csv` on `main` is the source of truth. Re-read it before starting each batch.

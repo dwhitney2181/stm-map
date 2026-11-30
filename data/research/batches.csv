@@ -25,8 +25,8 @@ batch,episodes,assigned_to,status,notes
 24,576-600,chatgpt,merged,"merged (PR #39, fixes PR #40); gaps in review-notes/batch-24.md"
 25,601-625,chatgpt,merged,"merged (PR #41); no fixes needed; gaps in review-notes/batch-25.md"
 26,626-650,chatgpt,merged,"merged (PR #42); fix for #636 requested in review-notes/batch-26.md"
-27,651-675,claude,open,"claude works down from the back (30, 29, 28, 27)"
-28,676-700,claude,in-progress,"claude works down from the back (30, 29, 28, 27)"
+27,651-675,chatgpt,open,"reassigned from claude by Desmond (Nov 29); do after batch 26 fixes"
+28,676-700,chatgpt,open,"reassigned from claude by Desmond (Nov 29); no claude rows exist; do after batch 27"
 29,701-725,claude,merged,all 25 researched by claude; gaps listed in review-notes/batch-29.md; ready for chatgpt QA
 30,726-750,claude,merged,all 25 researched by claude; gaps listed in review-notes/batch-30.md; ready for chatgpt QA
 31,751-756,claude,merged,all 6 researched by claude; ready for chatgpt QA
