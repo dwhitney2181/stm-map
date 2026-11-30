@@ -40,10 +40,10 @@ Start from [`data/research/worklist.csv`](data/research/worklist.csv). It's rege
 
 ## Weekly new episodes
 
-The show releases two episodes a week (Thursday and Saturday). The map refreshes the feed early Sunday, so by Sunday morning `worklist.csv` lists both.
+The show releases two episodes a week (Thursday and Saturday). The map refreshes the feed around 2 am Sunday (Utah time), so by 4 am `worklist.csv` lists both.
 
-- **Sunday, ChatGPT:** branch from the latest `main` as `chatgpt/weekly-YYYY-MM-DD` (that Sunday's date). Research every episode in `worklist.csv` with `researched` = `no` and an episode number above 756. Add the rows to the batch file the episode belongs in (`batch-NN.csv`, where NN = (episode − 1) ÷ 25 + 1, rounded down; 757–775 go in `batch-31.csv`). Change nothing else in that file. Open one pull request titled `Weekly research: episodes X–Y`. If there's nothing new, don't open a pull request.
-- **Sunday evening, Claude:** reviews, merges or writes review notes, and adds the next batch to `batches.csv` when one fills up.
+- **Sunday 4 am, ChatGPT:** branch from the latest `main` as `chatgpt/weekly-YYYY-MM-DD` (that Sunday's date). Research every episode in `worklist.csv` with `researched` = `no` and an episode number above 756. Add the rows to the batch file the episode belongs in (`batch-NN.csv`, where NN = (episode − 1) ÷ 25 + 1, rounded down; 757–775 go in `batch-31.csv`). Change nothing else in that file. Open one pull request titled `Weekly research: episodes X–Y`. If there's nothing new, don't open a pull request.
+- **Sunday 6 am, Claude:** reviews, merges or writes review notes, and adds the next batch to `batches.csv` when one fills up.
 - Same rules as any batch: every fact in a listed source, no caveats in shown columns, a real hook in `claim_to_fame`. A brand-new episode may have little coverage yet; fill what you can and list the rest in `notes`.
 
 ## QA: checking the other assistant's work
