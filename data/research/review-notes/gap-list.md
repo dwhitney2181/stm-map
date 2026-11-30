@@ -53,10 +53,10 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #348 Cortez, Colorado (1982): cause_of_death (Robinsons), criminals, charge, sentence, conviction year filled; John Fish cause and verdict date not found
 - [x] #350 Collinsville, Virginia (2006): sentence filled (life, Jul 25, 2007)
 - [x] #362 Greenfield, Massachusetts (1988): nothing to fill — suspect died before trial
-- [ ] #365 Van Buren, Arkansas (1981): charge, sentence, conviction
-- [ ] #387 Clarksburg, West Virginia (2009): conviction
-- [ ] #389 Mount Horeb, Wisconsin (1981): sentence
-- [ ] #409 Summerfield, North Carolina (1985): charge, conviction
+- [x] #365 Van Buren, Arkansas (1981): charge, sentence, conviction filled (Sep 21, 1984 plea, 20 years)
+- [x] #387 Clarksburg, West Virginia (2009): nothing to fill — suspect died before trial
+- [x] #389 Mount Horeb, Wisconsin (1981): sentence filled (life, Jul 27, 1982)
+- [x] #409 Summerfield, North Carolina (1985): nothing to fill — both adults died before any trial
 - [ ] #414 Bryant, Arkansas (2003): cause_of_death, sentence, conviction
 - [ ] #426 Lyons, Nebraska (1986): sentence
 - [ ] #429 Manhattan, Montana (1974): charge, conviction
