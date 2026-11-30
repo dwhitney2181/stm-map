@@ -13,13 +13,13 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #36 Iowa, Louisiana (1991): cause_of_death, conviction
 - [x] #37 Wolsey, South Dakota (1999): sentence, conviction
 - [x] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
-- [ ] #45 Sitka, Alaska (1988): conviction
-- [ ] #54 Strathroy, Ontario, Canada (1976): cause_of_death, conviction
-- [ ] #69 Waynesville, Ohio (2003): cause_of_death, conviction
-- [ ] #71 Kittery, Maine (1987): cause_of_death, conviction
-- [ ] #85 Gainesboro, Tennessee (?): crime_date, criminals, charge, sentence, conviction
-- [ ] #87 Nitro, West Virginia (1966): sentence
-- [ ] #88 Webster Township, Michigan (1990): criminals, charge, sentence, conviction
+- [x] #45 Sitka, Alaska (1988): conviction filled
+- [x] #54 Strathroy, Ontario, Canada (1976): cause_of_death (Scholes only), conviction filled; Barksey/Jenner cause not found
+- [x] #69 Waynesville, Ohio (2003): cause_of_death, conviction filled
+- [x] #71 Kittery, Maine (1987): cause_of_death filled; conviction for Ward only (Maryland conviction date not found)
+- [x] #85 Gainesboro, Tennessee (?): cause_of_death, criminals, charge, sentence filled; crime_date and retrial outcome after 2000 not found
+- [x] #87 Nitro, West Virginia (1966): conviction year filled; sentence not found on Newspapers.com
+- [x] #88 Webster Township, Michigan (1990): criminals, charge, sentence, conviction filled (no-contest plea 2000)
 - [ ] #89 Cave Junction, Oregon (?): crime_date, victims, sentence
 - [ ] #112 Dunbar, West Virginia (?): crime_date, victims, cause_of_death
 - [ ] #121 Magnolia, Texas (2001): conviction
