@@ -94,58 +94,58 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 
 Lower priority; often never published. Fill when a source turns up.
 
-- [ ] #2 Raynham, Massachusetts (1978): cause_of_death
-- [ ] #3 Raynham, Massachusetts (1978): cause_of_death
-- [ ] #4 Manistique, Michigan (2015): cause_of_death
-- [ ] #5 Eaton, Ohio (2007): cause_of_death
-- [ ] #9 Burlingame, Kansas (2009): cause_of_death
-- [ ] #14 Ovando, Montana (1991): cause_of_death
-- [ ] #16 Lino Lakes, Minnesota (2000): cause_of_death
-- [ ] #17 Great Linford, UK (2003): cause_of_death
-- [ ] #18 Golden, Colorado (1998): cause_of_death
-- [ ] #19 Eldorado, Illinois (1984): cause_of_death
-- [ ] #21 Anniston, Alabama (1986): cause_of_death
-- [ ] #22 Chimayo, New Mexico (1991): cause_of_death
-- [ ] #23 Ocean Grove, New Jersey (1983): cause_of_death
-- [ ] #26 Maynardville, Tennessee (1986): cause_of_death
-- [ ] #28 Kendrick, Idaho (1999): cause_of_death
-- [ ] #29 Santa Claus, Georgia (1997): cause_of_death
-- [ ] #32 Baraboo, Wisconsin (1995): cause_of_death
-- [ ] #33 Collegeville, Pennsylvania (1995): cause_of_death
-- [ ] #38 Fleming-Neon, Kentucky (1985): cause_of_death
-- [ ] #39 Epping, New Hampshire (2006): cause_of_death
-- [ ] #43 Scottsbluff, Nebraska (1999): cause_of_death
-- [ ] #44 Kenton, Delaware (1986): cause_of_death
-- [ ] #46 Gatesville, North Carolina (1990): cause_of_death
-- [ ] #49 Canton, Missouri (1997): cause_of_death
-- [ ] #50 Easley, South Carolina (2008): cause_of_death
-- [ ] #51 Newport, Oregon (1990): cause_of_death
-- [ ] #52 Webster Springs, West Virginia (2009): cause_of_death
-- [ ] #53 Wheatland, Wyoming (2011): cause_of_death
-- [ ] #55 South Kingstown, Rhode Island (1975): cause_of_death
-- [ ] #56 Haiku, Hawaii (2014): cause_of_death
-- [ ] #57 Amherst, Virginia (1987): cause_of_death
-- [ ] #58 Northampton, Massachusetts (1996): cause_of_death
-- [ ] #59 Raymond, Washington (2003): cause_of_death
-- [ ] #60 Phillips, Oklahoma (1991): cause_of_death
-- [ ] #61 Elkridge, Maryland (1989): cause_of_death
-- [ ] #62 Three Points, Arizona (1998): cause_of_death
-- [ ] #63 Edgewood, Kentucky (2000): cause_of_death
-- [ ] #64 Mineral Point, Wisconsin (1983): cause_of_death
-- [ ] #65 Sunbury, Pennsylvania (2013): cause_of_death
-- [ ] #66 Mooresville, Missouri (1989): cause_of_death
-- [ ] #67 Bellevue, Idaho (2003): cause_of_death
-- [ ] #68 Gun Barrel City, Texas (1983): cause_of_death
-- [ ] #70 Canyon Lake, California (1994): cause_of_death
-- [ ] #72 Canistota, South Dakota (1996): cause_of_death
-- [ ] #73 Irvington, Alabama (1992): cause_of_death
-- [ ] #74 Rulo, Nebraska (1985): cause_of_death
-- [ ] #75 Warren, Rhode Island (2008): cause_of_death
-- [ ] #76 Cincinnati, Arkansas (2007): cause_of_death
-- [ ] #86 Stanford, Montana (1996): cause_of_death
-- [ ] #91 Kiowa, Colorado (1978): cause_of_death
-- [ ] #93 Middle Township, New Jersey (1980): cause_of_death
-- [ ] #97 Belmont, New Hampshire (2006): cause_of_death
+- [x] #2 Raynham, Massachusetts (1978): cause of death filled (Ligature strangulation or positional asphyxia).
+- [x] #3 Raynham, Massachusetts (1978): cause of death filled (Ligature strangulation or positional asphyxia).
+- [ ] #4 Manistique, Michigan (2015): cause of death still open. See the research row for sources checked.
+- [ ] #5 Eaton, Ohio (2007): cause of death still open. See the research row for sources checked.
+- [x] #9 Burlingame, Kansas (2009): cause of death filled (Gunshot wounds (all four victims)).
+- [x] #14 Ovando, Montana (1991): cause of death filled (Edward Blackwood: gunshot wound to the head; Celene Blackwood: gunshot wound to the head and incised wound to the neck).
+- [x] #16 Lino Lakes, Minnesota (2000): cause of death filled (Blunt-force trauma (all five victims)).
+- [x] #17 Great Linford, UK (2003): cause of death filled (Dorothy Rogers: stab wounds and blunt-force injuries; Michael Rogers: stab wounds).
+- [x] #18 Golden, Colorado (1998): cause of death filled (Blunt-force head trauma (all three victims)).
+- [x] #19 Eldorado, Illinois (1984): cause of death filled (Two gunshot wounds to the head).
+- [x] #21 Anniston, Alabama (1986): cause of death filled (Fred Blackmon: gunshot wounds to the chest and neck; Evelyn Blackmon: gunshot wounds to the neck and back).
+- [x] #22 Chimayo, New Mexico (1991): cause of death filled (Gunshot wounds (all seven fatalities)).
+- [x] #23 Ocean Grove, New Jersey (1983): cause of death filled (Cheryl Alston: asphyxia due to strangulation; Carol Peniston: ligature strangulation).
+- [x] #26 Maynardville, Tennessee (1986): cause of death filled (Wanda Romines: hemorrhage from a stab wound; Sheila Romines: stab wounds to the heart).
+- [x] #28 Kendrick, Idaho (1999): cause of death filled (Donna Fontaine: gunshot wound to the neck; Fred Palahniuk: gunshot wound to the chest).
+- [x] #29 Santa Claus, Georgia (1997): cause of death filled (Gunshot wounds (all four victims)).
+- [ ] #32 Baraboo, Wisconsin (1995): cause of death still open. See the research row for sources checked.
+- [x] #33 Collegeville, Pennsylvania (1995): cause of death filled (Strangulation (both victims)).
+- [x] #38 Fleming-Neon, Kentucky (1985): cause of death filled (Tammy Acker: hemorrhage from stab wounds; Bessie Morris: gunshot wounds to the back; Edwin Morris: gunshot wound to the head).
+- [ ] #39 Epping, New Hampshire (2006): cause of death still open. See the research row for sources checked.
+- [ ] #43 Scottsbluff, Nebraska (1999): cause of death still open. See the research row for sources checked.
+- [x] #44 Kenton, Delaware (1986): cause of death filled (Cardiac tamponade from stab wounds to the chest).
+- [x] #46 Gatesville, North Carolina (1990): cause of death filled (Minh Linda Luong Rogers: gunshot wound to the head; Linda Minh Rogers: gunshot wound to the chin and neck).
+- [x] #49 Canton, Missouri (1997): cause of death filled (Multiple stab and cut wounds (both victims)).
+- [x] #50 Easley, South Carolina (2008): cause of death filled (Gunshot wounds (all four victims)).
+- [ ] #51 Newport, Oregon (1990): cause of death still open. See the research row for sources checked.
+- [x] #52 Webster Springs, West Virginia (2009): cause of death filled (Three gunshot wounds to the head).
+- [x] #53 Wheatland, Wyoming (2011): cause of death filled (Gunshot wounds (all four fatalities)).
+- [x] #55 South Kingstown, Rhode Island (1975): cause of death filled (Stab wound to the chest).
+- [ ] #56 Haiku, Hawaii (2014): cause of death still open. See the research row for sources checked.
+- [x] #57 Amherst, Virginia (1987): cause of death filled (Douglas Buchanan Sr., Joel Buchanan and Christopher Buchanan: gunshot wounds; Geraldine Buchanan: gunshot and stab wounds).
+- [x] #58 Northampton, Massachusetts (1996): cause of death filled (Lethal epinephrine injections (all four victims)).
+- [ ] #59 Raymond, Washington (2003): cause of death still open. See the research row for sources checked.
+- [ ] #60 Phillips, Oklahoma (1991): cause of death still open. See the research row for sources checked.
+- [x] #61 Elkridge, Maryland (1989): cause of death filled (Rebecca Davis: stab wounds; Evelyn Dietrich: blunt-force injuries; Iva Myrtle Watson: multiple head injuries; Kathleen Gouldin: gunshot injury).
+- [x] #62 Three Points, Arizona (1998): cause of death filled (Gunshot wounds (both victims)).
+- [x] #63 Edgewood, Kentucky (2000): cause of death filled (Gunshot wounds to the head).
+- [x] #64 Mineral Point, Wisconsin (1983): cause of death filled (Hans Zimmer: gunshot wounds; Sally Zimmer and Perry Zimmer: stab wounds).
+- [x] #65 Sunbury, Pennsylvania (2013): cause of death filled (Stab wounds).
+- [x] #66 Mooresville, Missouri (1989): cause of death filled (Gunshot wounds to the head (all five victims)).
+- [x] #67 Bellevue, Idaho (2003): cause of death filled (Alan Johnson: blood loss from a gunshot wound to the chest; Diane Johnson: gunshot wound to the head).
+- [x] #68 Gun Barrel City, Texas (1983): cause of death filled (Gunshot wounds).
+- [x] #70 Canyon Lake, California (1994): cause of death filled (June Roberts and Dora Beebe: ligature strangulation and blunt-force injuries).
+- [ ] #72 Canistota, South Dakota (1996): cause of death still open. See the research row for sources checked.
+- [x] #73 Irvington, Alabama (1992): cause of death filled (Gerald Paravicini: gunshot wound to the chest; Freddie, Linda and Bryan Barber: gunshot wounds to the head).
+- [x] #74 Rulo, Nebraska (1985): cause of death filled (James Thimm: multiple traumatic injuries; Luke Stice: blunt-force head trauma).
+- [x] #75 Warren, Rhode Island (2008): cause of death filled (Blunt-force trauma (both victims)).
+- [ ] #76 Cincinnati, Arkansas (2007): cause of death still open. See the research row for sources checked.
+- [x] #86 Stanford, Montana (1996): cause of death filled (Carbon monoxide poisoning from smoke inhalation).
+- [x] #91 Kiowa, Colorado (1978): cause of death filled (Multiple sharp-force wounds).
+- [ ] #93 Middle Township, New Jersey (1980): cause of death still open. See the research row for sources checked.
+- [x] #97 Belmont, New Hampshire (2006): cause of death filled (Jeremy Huard: multiple stab wounds with contributing gunshot wounds; Jennifer Huard: gunshot wound to the chest).
 - [ ] #141 Springfield, Oregon (1988): cause_of_death
 - [ ] #142 Dickson, Tennessee (1995): cause_of_death
 - [ ] #164 Greenwood, Florida (1989): cause_of_death
