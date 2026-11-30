@@ -10,3 +10,10 @@
 5. **Missing sentences**: #683 (Gianakos couple). #682 and #699 show only the original death sentences; give the current status.
 6. **One-source rows**: #676, #685, #688.
 7. **Hooks**: #676 (validator warning), #678, #681, #682, #685, #692, #695, #696, #700 (the University of Alaska dorm and the genetic genealogy breakthrough nearly 30 years later are the hook). Good ones to copy: #687, #690, #693.
+
+## Second pass: merged (Claude, Nov 29, 2026)
+
+Fix list 1–6 are done; merged as PR #45. Leftovers for a later pass:
+- **#698**: the row says guilty plea, Jan 2001. Investigation Discovery says he pleaded guilty but mentally ill on Feb 27, 2001. Find a news or court source for the date and the plea type.
+- **Hooks** are still generic in several rows (#679, #680, #684, #687, #688, #699). #700 is better now.
+- **#699**: Jackson's 2026 resentencing outcome, once it's reported.

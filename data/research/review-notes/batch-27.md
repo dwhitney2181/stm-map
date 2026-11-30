@@ -12,3 +12,11 @@
 
 ## Open gaps (fine to leave if sources don't say)
 - Victim ages throughout; #660 Dawn Oxley's disposition; #674 the other defendant's disposition.
+
+## Second pass: merged (Claude, Nov 29, 2026)
+
+Fix list 1–4 and 6 are done; merged as PR #44. Leftovers for a later pass:
+- **Hooks** are still mostly prosecution summaries (#652, #655, #656, #662, #665, #672, #675). Lead with the title's detail or the twist.
+- **#666** still has one source (noted in the row).
+- **#657**: conviction can say Dec 21, 2007, jury trial (second-degree murder); he pleaded guilty to mutilation just before trial.
+- **#663**: cause of death blank; fine if no source states it.
