@@ -50,9 +50,9 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #305 Dickinson, North Dakota (1981): cause_of_death filled; no charge/conviction (suspect died before trial)
 - [ ] #327 Albia, Iowa (1983): sentence — no Newspapers.com coverage of Jespersen/Woollums found (1983–85)
 - [x] #346 Atchison, Kansas (1992): victims filled (Trina Smith, 23)
-- [ ] #348 Cortez, Colorado (1982): cause_of_death, criminals, sentence, conviction
-- [ ] #350 Collinsville, Virginia (2006): sentence
-- [ ] #362 Greenfield, Massachusetts (1988): conviction
+- [x] #348 Cortez, Colorado (1982): cause_of_death (Robinsons), criminals, charge, sentence, conviction year filled; John Fish cause and verdict date not found
+- [x] #350 Collinsville, Virginia (2006): sentence filled (life, Jul 25, 2007)
+- [x] #362 Greenfield, Massachusetts (1988): nothing to fill — suspect died before trial
 - [ ] #365 Van Buren, Arkansas (1981): charge, sentence, conviction
 - [ ] #387 Clarksburg, West Virginia (2009): conviction
 - [ ] #389 Mount Horeb, Wisconsin (1981): sentence
