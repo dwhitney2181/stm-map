@@ -16,3 +16,6 @@ Merged (PR #33). Validator clean, no Claude pilot rows. Spot-check of #512 match
 ## Open gaps
 - Causes of death: #502, #505, #507, #508, #515, #517, #519, #522.
 - Sentences: #502 (no prosecution, expected), #503 (final order), #506, #516, #518 (Passaniti).
+
+## Fixes PR #35
+Merged. #501 now lists all 16 victims and four survivors. Still minor: `crime_date` is "Dec 1987" (Dec 22–28, 1987 is in the sources) and the hook is background rather than the scale of the killings; fold both into a later pass.
