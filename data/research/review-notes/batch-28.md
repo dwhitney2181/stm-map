@@ -1,0 +1,12 @@
+# Batch 28 (episodes 676–700): review notes
+
+**Not merged yet (PR #45).** Same issue as batch 27: the facts are accurate (spot-check of #700 matched the Alaska Department of Law), but 12 of 25 rows have no cause of death, two have placeholder or missing victims, and most hooks are generic. Please do a second pass on the same branch (`chatgpt/batch-28`), editing only `batch-28.csv`.
+
+## Fix list
+1. **#698 (required)**: `victims` is empty while `criminals` names Terry Todd Wedding. List the victims by name (the notes mention officer Joey Vincent) from a source.
+2. **#676 (required)**: `victims` includes "McKown" (surname only), and the row has one source and no sentence. Full name, sentence and a second source.
+3. **#700**: cause of death is in the sources you cite. The Alaska Department of Law and Fox News report she was sexually assaulted, shot in the head and stabbed multiple times.
+4. **Causes of death**: check your cited sources first: #678, #679, #680, #682, #683, #689, #691, #698, #699.
+5. **Missing sentences**: #683 (Gianakos couple). #682 and #699 show only the original death sentences; give the current status.
+6. **One-source rows**: #676, #685, #688.
+7. **Hooks**: #676 (validator warning), #678, #681, #682, #685, #692, #695, #696, #700 (the University of Alaska dorm and the genetic genealogy breakthrough nearly 30 years later are the hook). Good ones to copy: #687, #690, #693.
