@@ -35,3 +35,7 @@ Searched, still open: #714 cause of death; #715 Price's plea; #717 Dianne's age;
 Applied and QA notes deleted: #717 Dianne 35 (Patch); #720 Gary 56 and Barbara 52 (Spokesman obituaries).
 QA note left in the row, source wouldn't load for Claude: #710 ages 68 and 69 (Washington Post archive).
 Still open: #713, #714 cause of death, #715.
+
+## Source quotations by ChatGPT (PR #51, merged Nov 29, 2026)
+
+Applied from the quoted AP line, QA note deleted: #710 ages 68 and 69.

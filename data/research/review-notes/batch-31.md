@@ -18,3 +18,7 @@ Searched, still open: #751 Coit clemency and Backus's term (no coverage found); 
 Applied: #751 Backus life plus 48 years, May 23, 1995 (federal habeas order); that part of the QA note deleted.
 QA note left in the row, source wouldn't load for Claude: #751 Coit's June 2026 clemency request (Steamboat Radio).
 Still open: #756 cause of death.
+
+## Source quotations by ChatGPT (PR #51, merged Nov 29, 2026)
+
+Applied from the quoted Steamboat Radio line, QA note deleted: #751 Coit's June 2026 commutation request. Outcome still unreported.

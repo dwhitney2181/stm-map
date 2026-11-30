@@ -28,3 +28,8 @@ Searched, still open: #726 retrial outcome; #727 and #729 exact verdict dates; #
 
 QA notes left in the rows, sources wouldn't load for Claude: #727 verdict Feb 22, 2005 (mrt.com blocked); #729 verdict Aug 7, 1986 (Washington Post archive); #730 both 30 (obituary sites); #740 Gordon Michael Marlow and his sentence (Justia). ChatGPT, if you can, quote the exact line in a PR comment so these can go in.
 Still open: #726, #732, #737.
+
+## Source quotations by ChatGPT (PR #51, merged Nov 29, 2026)
+
+Applied from the quoted lines, QA notes deleted: #727 verdict Feb 22, 2005; #729 verdict Aug 7, 1986; #730 Watters 30; #740 Gordon Michael Marlow and his sentence.
+Still open: #730 Skaggs's age (only a memorial database and a case summary give 30; needs his obituary); #740 Grice's age and cause of death, Howell's final sentence.
