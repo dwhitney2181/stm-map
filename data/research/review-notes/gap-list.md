@@ -8,8 +8,8 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #13 Old Orchard Beach, Maine (2008): conviction
 - [x] #25 Gander, Newfoundland, Canada (2002): no gap — conviction overturned, charges withdrawn 2014
 - [x] #30 Kensett, Arkansas (1989): cause_of_death, conviction
-- [ ] #31 Woodside, South Australia (1977): cause_of_death, conviction — no Australian coverage on Newspapers.com; try Trove
-- [ ] #34 Marydel, Maryland (1991): criminals, charge, sentence, conviction — retrial outcome after 2004 not found on Newspapers.com
+- [x] #31 Woodside, South Australia (1977): all three causes of death and Mar 16, 1978 jury conviction for Craig Holland's murder filled from the South Australian Supreme Court and ABC News.
+- [ ] #34 Marydel, Maryland (1991): retrial outcome after 2004 still open. Newspapers.com name variants and Marydel searches (2004–13), including the Denton Times-Record and Easton Star-Democrat, yielded no follow-up.
 - [x] #36 Iowa, Louisiana (1991): cause_of_death, conviction
 - [x] #37 Wolsey, South Dakota (1999): sentence, conviction
 - [x] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
@@ -27,7 +27,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction filled (manslaughter plea 1993)
 - [x] #145 Fremont, New Hampshire (1992): sentence filled
 - [x] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction — not guilty by reason of insanity at 1984 retrial; filled
-- [ ] #158 Tiline, Kentucky (2004): criminals, charge, sentence, conviction — retrial outcome not found on Newspapers.com (Paducah Sun 2006–14)
+- [ ] #158 Tiline, Kentucky (2004): retrial outcome still open. Kentucky Court of Appeals minutes record denial of a belated appeal on May 18, 2011 (2011-CA-000352-MR), with no details of the underlying judgment.
 - [x] #161 Nashville, Michigan (1985): sentence — filled (Jun 1986 sentences)
 - [x] #181 Enosburgh, Vermont (1976): criminals, charge, sentence, conviction — filled (Dec 1994 no contest plea, 20–50 years)
 - [x] #186 Libertyville, Iowa (1991): criminals, charge, sentence, conviction — acquittal recorded; filled
@@ -35,12 +35,12 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #198 Needham, Massachusetts (1988): victims — victim filled
 - [x] #200 Brownstown Township, Michigan (?): crime_date, victims, sentence — victims, crime year, sentence filled; exact date not found
 - [x] #221 Oakley, Kansas (1988): sentence — filled
-- [ ] #232 Laurel, Delaware (1977): cause_of_death, sentence — verdict/sentence stories not found on Newspapers.com; cause not found
+- [ ] #232 Laurel, Delaware (1977): Waller and Gray's life terms without probation or parole filled from The Morning News. Exact cause of death remains open; the medical examiner could not state it with medical certainty.
 - [x] #233 Hastings, Michigan (1986): cause_of_death, sentence — sentence (mandatory life) and conviction date filled; cause not found
 - [x] #235 Shenandoah, Iowa (1988): sentence — filled
 - [x] #247 Dimmitt, Texas (1977): cause_of_death, criminals — cause_of_death filled; no conviction (acquittal), criminals left blank
 - [x] #248 Jacksonville, Alabama (1978): charge, sentence — filled
-- [ ] #250 Dingess, West Virginia (2002): sentence — no WV coverage on Newspapers.com
+- [ ] #250 Dingess, West Virginia (2002): Aaron and Clinty Nelson's sentences and Dingess's parole eligibility filled. Bryant's exact sentence, David Nelson's post-reversal judgment and sentence, and Dingess's full judgment remain open.
 - [x] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction filled (Mager acquitted of murder, convicted of cover-up; Zakarian plea) — Zakarian sentence not found
 - [x] #253 Daugherty Township, Pennsylvania (1986): sentence filled from the 1994 PA Supreme Court opinion (Mayhue death → life; Hardin life); McCarthy outcome not stated
 - [x] #257 Woodstock, Illinois (1988): sentence filled (Jul 23, 1992 plea, life without parole)
@@ -48,7 +48,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #271 North Adams, Massachusetts (1979): victims filled (Marilyn Schnopps, 34)
 - [x] #287 Ham Lake, Minnesota (1978): sentence filled (40/25/10 years concurrent, Nov 1980)
 - [x] #305 Dickinson, North Dakota (1981): cause_of_death filled; no charge/conviction (suspect died before trial)
-- [ ] #327 Albia, Iowa (1983): sentence — no Newspapers.com coverage of Jespersen/Woollums found (1983–85)
+- [x] #327 Albia, Iowa (1983): mandatory life sentence filled from contemporary reporting and Iowa law. Verdict date and ages recorded in notes; actual sentencing date unconfirmed.
 - [x] #346 Atchison, Kansas (1992): victims filled (Trina Smith, 23)
 - [x] #348 Cortez, Colorado (1982): cause_of_death (Robinsons), criminals, charge, sentence, conviction year filled; John Fish cause and verdict date not found
 - [x] #350 Collinsville, Virginia (2006): sentence filled (life, Jul 25, 2007)
@@ -61,18 +61,18 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #426 Lyons, Nebraska (1986): sentence filled (May 5, 1994)
 - [x] #429 Manhattan, Montana (1974): charge filled (two murder and two kidnapping counts); died before trial
 - [x] #431 Clayton, Georgia (1997): sentence filled (life without parole on each murder count); conviction corrected to May 11, 2001 bench trial per Hayes v. State
-- [ ] #465 Davenport, Iowa (1983): sentence filled (50 years, Dec 21, 1984); later confession describes a head strike, medical cause unconfirmed; conviction field says bench trial but the Quad-City Times and Radio Iowa say jury trial and the Iowa Supreme Court opinion doesn't say. Confirm which
+- [ ] #465 Davenport, Iowa (1983): the Nov 20, 1984 Sioux City Journal and the 1996 Iowa Supreme Court opinion confirm a jury trial, in conflict with the existing bench-trial field. Medical cause still unconfirmed.
 - [x] #472 Milledgeville, Georgia (2019): no perpetrator established; Marcus Lillard was acquitted
 - [x] #474 Hana, Hawaii (2016): no perpetrator established; Alexandria Duval was acquitted
-- [ ] #498 Jackson, New Hampshire (1985): filled Malcolm and Elizabeth's cause of death and Meek's murder warrant; no trial, Page's cause still open
+- [ ] #498 Jackson, New Hampshire (1985): The Tampa Tribune's Sep 28, 1987 follow-up documents the continuing interstate disagreement over Page Jennings's identification. Her medical cause remains open.
 - [x] #499 Denio, Nevada (1978): gunshot wounds and Feb 6, 1980 jury verdict on three first-degree murder counts
-- [ ] #502 Walton, New York (2013): both ruled homicides, medical causes undetermined in contemporaneous reporting; no prosecution
+- [ ] #502 Walton, New York (2013): both deaths ruled homicides. A Newspapers.com follow-up search through 2016 found the 2013 coverage, which left the medical causes undetermined. No prosecution followed.
 - [x] #503 Ontario, Oregon (2017): sentence filled from Historic Oregon Newspapers (life plus additional terms, Mar 19, 2021)
 - [x] #506 Lemmon, South Dakota (1990): sentences filled (Darlene, life; Jerome, 50 years); Jerome's conspiracy plea documented in notes
 - [x] #509 Idaho Falls, Idaho (1989): conviction filled (Jun 8, 1993 jury verdict)
 - [x] #516 Woodbury, Minnesota (1989): first-degree murder indictment dropped Aug 28, 1995; no conviction or sentence
 - [x] #518 Keithville, Louisiana (2010): sentences filled for Passaniti (life without parole plus 60 years), Crain and Vanmoerkerque (life without parole)
-- [ ] #548 Horseshoe Lake, Arkansas (2020): 1996 gunshot deaths and Apr 7, 1998 plea filled; Martha's medical cause remains open
+- [ ] #548 Horseshoe Lake, Arkansas (2020): The Commercial Appeal continuation attributes the stabbing account to neighbors relaying deputies' comments. The medical examiner's finding remains open.
 - [x] #549 Casa Grande, Arizona (2004): Benderly died before charges were filed; case had no trial or sentence
 - [x] #560 Chicopee, Massachusetts (2011): Jul 12, 2016 life sentence filled, plus subsequent parole eligibility
 - [x] #565 Princeton, West Virginia (1980): life with parole eligibility after 10 years after 1984 retrial
@@ -81,7 +81,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #598 Stowe, Vermont (1991): May 23, 2008 life without parole filled; died in prison in 2013
 - [x] #614 Coldwater, Michigan (1990): gunshot wound and open murder warrant filled; DePue died before trial
 - [x] #628 Olancha, California (1979): gunshot wound and Oct 12, 1982 first-degree murder plea filled
-- [ ] #632 Willard, Ohio (2015): charge and sentence filled from Ohio corrections records (aggravated murder with firearm spec, 20 to life plus 3, Oct 13, 2016); verdict or plea date and method still open
+- [ ] #632 Willard, Ohio (2015): conviction method and date remain open. Newspapers.com turned up the 2015 arrest coverage. The Huron County public search did not return the docket for case CRI20150535.
 - [x] #640 Bonners Ferry, Idaho (2020): criminal charge dismissed and dismissal affirmed; civil judgment, no criminal conviction
 - [x] #647 Menomonie, Wisconsin (1987): four causes and insanity dispositions filled; Lundgren's exact ruling date unconfirmed
 - [x] #652 Fredericksburg, Texas (1992): Sep 21, 1995 jury verdict filled
