@@ -33,5 +33,12 @@ ChatGPT researches each week's two new episodes at 4 am Sunday (`chatgpt/weekly-
 - Budget about three searches per episode. If one won't resolve, skip it and list it in the batch's review-notes file for later rather than burning searches.
 - Write rows to `data/research/batch-NN.csv` with `researched_by` = `claude`, validate, commit and push one batch at a time.
 
+## Filling gaps with Newspapers.com (Desmond's subscription, via his Chrome)
+- Work from `data/research/review-notes/gap-list.md`, priority section first. Tick items as they're done.
+- Only when Desmond's Chrome is connected (Claude in Chrome tools). Search: `https://www.newspapers.com/search/results/?keyword="Surname"+"Other name"+Town&date-start=YYYY&date-end=YYYY&sort=paper-date-asc`, then `get_page_text` for the hit list. Prefer the local paper; sentencing stories usually run 3–18 months after the crime.
+- Pages are images: open `https://www.newspapers.com/image/ID/?terms=Surname`, wait ~5 s, screenshot at scale 0.6 and read the highlighted story (zoom if needed). `get_page_text` and `/newspage/` don't give the article text.
+- Cite the page as `https://www.newspapers.com/image/ID/` in `sources`, name paper and date in `notes`, keep a public page as `case_link` when there is one. Same fact rules as any research.
+- Budget ~6 browser calls per episode; skip and note anything that won't resolve. The Times Herald-Record (recordonline.com) is also subscribed and its articles read as text.
+
 ## Keeping usage down
 Desmond's usage is limited. Keep replies short. Don't re-read big files (`episodes.json` is large), and don't spawn subagents. When a chat gets long, finish the current batch and suggest starting a fresh chat; everything needed is in this repo.

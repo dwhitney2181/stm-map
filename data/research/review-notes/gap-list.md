@@ -1,0 +1,247 @@
+# Gap list (blank shown fields)
+
+Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows marked unsolved don't count criminals/charge/sentence/conviction as gaps.
+
+## Priority: missing people or outcome (85)
+
+- [ ] #7 St. Johns, Arizona (2009): cause_of_death, charge, sentence
+- [ ] #13 Old Orchard Beach, Maine (2008): conviction
+- [ ] #25 Gander, Newfoundland, Canada (2002): criminals, charge, sentence, conviction
+- [ ] #30 Kensett, Arkansas (1989): cause_of_death, conviction
+- [ ] #31 Woodside, South Australia (1977): cause_of_death, conviction
+- [ ] #34 Marydel, Maryland (1991): criminals, charge, sentence, conviction
+- [ ] #36 Iowa, Louisiana (1991): cause_of_death, conviction
+- [ ] #37 Wolsey, South Dakota (1999): sentence, conviction
+- [ ] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
+- [ ] #45 Sitka, Alaska (1988): conviction
+- [ ] #54 Strathroy, Ontario, Canada (1976): cause_of_death, conviction
+- [ ] #69 Waynesville, Ohio (2003): cause_of_death, conviction
+- [ ] #71 Kittery, Maine (1987): cause_of_death, conviction
+- [ ] #85 Gainesboro, Tennessee (?): crime_date, criminals, charge, sentence, conviction
+- [ ] #87 Nitro, West Virginia (1966): sentence
+- [ ] #88 Webster Township, Michigan (1990): criminals, charge, sentence, conviction
+- [ ] #89 Cave Junction, Oregon (?): crime_date, victims, sentence
+- [ ] #112 Dunbar, West Virginia (?): crime_date, victims, cause_of_death
+- [ ] #121 Magnolia, Texas (2001): conviction
+- [ ] #143 Pitman, New Jersey (1984): cause_of_death, sentence, conviction
+- [ ] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction
+- [ ] #145 Fremont, New Hampshire (1992): sentence
+- [ ] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction
+- [ ] #158 Tiline, Kentucky (2004): criminals, charge, sentence, conviction
+- [ ] #161 Nashville, Michigan (1985): sentence
+- [ ] #181 Enosburgh, Vermont (1976): criminals, charge, sentence, conviction
+- [ ] #186 Libertyville, Iowa (1991): criminals, charge, sentence, conviction
+- [ ] #191 Fairfield, Ohio (1987): cause_of_death, sentence
+- [ ] #198 Needham, Massachusetts (1988): victims
+- [ ] #200 Brownstown Township, Michigan (?): crime_date, victims, sentence
+- [ ] #221 Oakley, Kansas (1988): sentence
+- [ ] #232 Laurel, Delaware (1977): cause_of_death, sentence
+- [ ] #233 Hastings, Michigan (1986): cause_of_death, sentence
+- [ ] #235 Shenandoah, Iowa (1988): sentence
+- [ ] #247 Dimmitt, Texas (1977): cause_of_death, criminals
+- [ ] #248 Jacksonville, Alabama (1978): charge, sentence
+- [ ] #250 Dingess, West Virginia (2002): sentence
+- [ ] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction
+- [ ] #253 Daugherty Township, Pennsylvania (1986): sentence
+- [ ] #257 Woodstock, Illinois (1988): sentence
+- [ ] #264 Northport, New York (1984): conviction
+- [ ] #271 North Adams, Massachusetts (1979): victims
+- [ ] #287 Ham Lake, Minnesota (1978): sentence
+- [ ] #305 Dickinson, North Dakota (1981): cause_of_death, charge, conviction
+- [ ] #327 Albia, Iowa (1983): sentence
+- [ ] #346 Atchison, Kansas (1992): victims
+- [ ] #348 Cortez, Colorado (1982): cause_of_death, criminals, sentence, conviction
+- [ ] #350 Collinsville, Virginia (2006): sentence
+- [ ] #362 Greenfield, Massachusetts (1988): conviction
+- [ ] #365 Van Buren, Arkansas (1981): charge, sentence, conviction
+- [ ] #387 Clarksburg, West Virginia (2009): conviction
+- [ ] #389 Mount Horeb, Wisconsin (1981): sentence
+- [ ] #409 Summerfield, North Carolina (1985): charge, conviction
+- [ ] #414 Bryant, Arkansas (2003): cause_of_death, sentence, conviction
+- [ ] #426 Lyons, Nebraska (1986): sentence
+- [ ] #429 Manhattan, Montana (1974): charge, conviction
+- [ ] #431 Clayton, Georgia (1997): sentence
+- [ ] #465 Davenport, Iowa (1983): cause_of_death, sentence
+- [ ] #472 Milledgeville, Georgia (2019): criminals
+- [ ] #474 Hana, Hawaii (2016): criminals
+- [ ] #498 Jackson, New Hampshire (1985): cause_of_death, criminals, charge, sentence, conviction
+- [ ] #499 Denio, Nevada (1978): cause_of_death, conviction
+- [ ] #502 Walton, New York (2013): cause_of_death, charge, sentence, conviction
+- [ ] #503 Ontario, Oregon (2017): sentence
+- [ ] #506 Lemmon, South Dakota (1990): sentence
+- [ ] #509 Idaho Falls, Idaho (1989): conviction
+- [ ] #516 Woodbury, Minnesota (1989): charge, sentence, conviction
+- [ ] #518 Keithville, Louisiana (2010): sentence
+- [ ] #548 Horseshoe Lake, Arkansas (2020): cause_of_death, conviction
+- [ ] #549 Casa Grande, Arizona (2004): criminals, charge, sentence, conviction
+- [ ] #560 Chicopee, Massachusetts (2011): sentence
+- [ ] #565 Princeton, West Virginia (1980): sentence
+- [ ] #566 Springfield, Tennessee (2014): cause_of_death, criminals, charge, sentence, conviction
+- [ ] #594 Chugiak, Alaska (1991): cause_of_death, sentence, conviction
+- [ ] #598 Stowe, Vermont (1991): sentence
+- [ ] #614 Coldwater, Michigan (1990): cause_of_death, criminals, charge, sentence, conviction
+- [ ] #628 Olancha, California (1979): cause_of_death, conviction
+- [ ] #632 Willard, Ohio (2015): conviction
+- [ ] #640 Bonners Ferry, Idaho (2020): criminals, conviction
+- [ ] #647 Menomonie, Wisconsin (1987): cause_of_death, conviction
+- [ ] #652 Fredericksburg, Texas (1992): conviction
+- [ ] #658 Bellaire, Ohio (1995): conviction
+- [ ] #667 Springville, California (1973): conviction
+- [ ] #678 Oro Valley, Arizona (2008): conviction
+- [ ] #683 Moorhead, Minnesota (1997): conviction
+
+## Cause of death only (151)
+
+Lower priority; often never published. Fill when a source turns up.
+
+- [ ] #2 Raynham, Massachusetts (1978): cause_of_death
+- [ ] #3 Raynham, Massachusetts (1978): cause_of_death
+- [ ] #4 Manistique, Michigan (2015): cause_of_death
+- [ ] #5 Eaton, Ohio (2007): cause_of_death
+- [ ] #9 Burlingame, Kansas (2009): cause_of_death
+- [ ] #14 Ovando, Montana (1991): cause_of_death
+- [ ] #16 Lino Lakes, Minnesota (2000): cause_of_death
+- [ ] #17 Great Linford, UK (2003): cause_of_death
+- [ ] #18 Golden, Colorado (1998): cause_of_death
+- [ ] #19 Eldorado, Illinois (1984): cause_of_death
+- [ ] #21 Anniston, Alabama (1986): cause_of_death
+- [ ] #22 Chimayo, New Mexico (1991): cause_of_death
+- [ ] #23 Ocean Grove, New Jersey (1983): cause_of_death
+- [ ] #26 Maynardville, Tennessee (1986): cause_of_death
+- [ ] #28 Kendrick, Idaho (1999): cause_of_death
+- [ ] #29 Santa Claus, Georgia (1997): cause_of_death
+- [ ] #32 Baraboo, Wisconsin (1995): cause_of_death
+- [ ] #33 Collegeville, Pennsylvania (1995): cause_of_death
+- [ ] #38 Fleming-Neon, Kentucky (1985): cause_of_death
+- [ ] #39 Epping, New Hampshire (2006): cause_of_death
+- [ ] #43 Scottsbluff, Nebraska (1999): cause_of_death
+- [ ] #44 Kenton, Delaware (1986): cause_of_death
+- [ ] #46 Gatesville, North Carolina (1990): cause_of_death
+- [ ] #49 Canton, Missouri (1997): cause_of_death
+- [ ] #50 Easley, South Carolina (2008): cause_of_death
+- [ ] #51 Newport, Oregon (1990): cause_of_death
+- [ ] #52 Webster Springs, West Virginia (2009): cause_of_death
+- [ ] #53 Wheatland, Wyoming (2011): cause_of_death
+- [ ] #55 South Kingstown, Rhode Island (1975): cause_of_death
+- [ ] #56 Haiku, Hawaii (2014): cause_of_death
+- [ ] #57 Amherst, Virginia (1987): cause_of_death
+- [ ] #58 Northampton, Massachusetts (1996): cause_of_death
+- [ ] #59 Raymond, Washington (2003): cause_of_death
+- [ ] #60 Phillips, Oklahoma (1991): cause_of_death
+- [ ] #61 Elkridge, Maryland (1989): cause_of_death
+- [ ] #62 Three Points, Arizona (1998): cause_of_death
+- [ ] #63 Edgewood, Kentucky (2000): cause_of_death
+- [ ] #64 Mineral Point, Wisconsin (1983): cause_of_death
+- [ ] #65 Sunbury, Pennsylvania (2013): cause_of_death
+- [ ] #66 Mooresville, Missouri (1989): cause_of_death
+- [ ] #67 Bellevue, Idaho (2003): cause_of_death
+- [ ] #68 Gun Barrel City, Texas (1983): cause_of_death
+- [ ] #70 Canyon Lake, California (1994): cause_of_death
+- [ ] #72 Canistota, South Dakota (1996): cause_of_death
+- [ ] #73 Irvington, Alabama (1992): cause_of_death
+- [ ] #74 Rulo, Nebraska (1985): cause_of_death
+- [ ] #75 Warren, Rhode Island (2008): cause_of_death
+- [ ] #76 Cincinnati, Arkansas (2007): cause_of_death
+- [ ] #86 Stanford, Montana (1996): cause_of_death
+- [ ] #91 Kiowa, Colorado (1978): cause_of_death
+- [ ] #93 Middle Township, New Jersey (1980): cause_of_death
+- [ ] #97 Belmont, New Hampshire (2006): cause_of_death
+- [ ] #141 Springfield, Oregon (1988): cause_of_death
+- [ ] #142 Dickson, Tennessee (1995): cause_of_death
+- [ ] #164 Greenwood, Florida (1989): cause_of_death
+- [ ] #170 St. Cloud, Minnesota (1988): cause_of_death
+- [ ] #185 Middletown, Connecticut (1993): cause_of_death
+- [ ] #190 Vinton, Virginia (1994): cause_of_death
+- [ ] #192 Colby, Wisconsin (1990): cause_of_death
+- [ ] #197 Golden Valley, Arizona (1996): cause_of_death
+- [ ] #201 Gormania, West Virginia (1988): cause_of_death
+- [ ] #219 Stafford, Connecticut (2007): cause_of_death
+- [ ] #220 Elizabethtown, Kentucky (2004): cause_of_death
+- [ ] #228 Modoc, South Carolina (1994): cause_of_death
+- [ ] #236 Bristol, Florida (1976): cause_of_death
+- [ ] #238 Malvern, Arkansas (1993): cause_of_death
+- [ ] #240 Gresham, Oregon (1989): cause_of_death
+- [ ] #241 Rutland, Vermont (1971): cause_of_death
+- [ ] #242 Carr, Colorado (1971): cause_of_death
+- [ ] #244 Marion, Virginia (1983): cause_of_death
+- [ ] #258 Mount Airy, North Carolina (1978): cause_of_death
+- [ ] #259 Raymond, Wisconsin (1990): cause_of_death
+- [ ] #262 Kihei, Hawaii (1993): cause_of_death
+- [ ] #265 Tellico Plains, Tennessee (1978): cause_of_death
+- [ ] #266 McCook, Nebraska (1973): cause_of_death
+- [ ] #268 Machiasport, Maine (1989): cause_of_death
+- [ ] #269 Magnolia, Arkansas (1977): cause_of_death
+- [ ] #272 Elizabeth, West Virginia (1980): cause_of_death
+- [ ] #274 Hill City, South Dakota (1993): cause_of_death
+- [ ] #290 Wellington, Kansas (1992): cause_of_death
+- [ ] #291 Hillsdale, Wyoming (1985): cause_of_death
+- [ ] #316 Cochranton, Pennsylvania (2012): cause_of_death
+- [ ] #318 Tillamook, Oregon (2002): cause_of_death
+- [ ] #328 Barkhamsted, Connecticut (1965): cause_of_death
+- [ ] #337 Cynthiana, Indiana (2000): cause_of_death
+- [ ] #344 Oconomowoc, Wisconsin (1982): cause_of_death
+- [ ] #413 Pittsfield, Massachusetts (2011): cause_of_death
+- [ ] #416 North Canton, Ohio (2008): cause_of_death
+- [ ] #417 Hazelton, Idaho (1998): cause_of_death
+- [ ] #421 Starke, Florida (1985): cause_of_death
+- [ ] #440 Airdrie, Alberta, Canada (2014): cause_of_death
+- [ ] #441 Fillmore, Utah (1985): cause_of_death
+- [ ] #443 Lempster, New Hampshire (2005): cause_of_death
+- [ ] #445 Socastee, South Carolina (2013): cause_of_death
+- [ ] #459 Coushatta, Louisiana (1991): cause_of_death
+- [ ] #466 Fort Sumner, New Mexico (2020): cause_of_death
+- [ ] #475 Wilmington, Delaware (1996): cause_of_death
+- [ ] #478 Baileyton, Tennessee (1997): cause_of_death
+- [ ] #480 Newtown, Connecticut (1986): cause_of_death
+- [ ] #482 Woodward, Oklahoma (1974): cause_of_death
+- [ ] #483 Phillips, Wisconsin (1988): cause_of_death
+- [ ] #486 Long Branch, New Jersey (1982): cause_of_death
+- [ ] #487 Radford, Virginia (1980): cause_of_death
+- [ ] #491 Kalamazoo Township, Michigan (1972): cause_of_death
+- [ ] #497 Bridgeport, Pennsylvania (2005): cause_of_death
+- [ ] #505 Libertyville, Illinois (1980): cause_of_death
+- [ ] #507 Chuluota, Florida (2019): cause_of_death
+- [ ] #508 East Providence, Rhode Island (1963): cause_of_death
+- [ ] #515 Stephenville, Texas (1987): cause_of_death
+- [ ] #517 Hondo, New Mexico (2004): cause_of_death
+- [ ] #519 Ord, Nebraska (1989): cause_of_death
+- [ ] #522 Old Town, Maine (2013): cause_of_death
+- [ ] #529 Neptune City, New Jersey (2016): cause_of_death
+- [ ] #530 Tomah, Wisconsin (1986): cause_of_death
+- [ ] #535 Seiling, Oklahoma (1990): cause_of_death
+- [ ] #536 Lomita, California (2009): cause_of_death
+- [ ] #542 Wiggins, Mississippi (2018): cause_of_death
+- [ ] #544 Washington Boro, Pennsylvania (1979): cause_of_death
+- [ ] #546 Newfane, Vermont (1992): cause_of_death
+- [ ] #550 Dover, New Hampshire (2012): cause_of_death
+- [ ] #551 Yankton, South Dakota (2019): cause_of_death
+- [ ] #555 Pearisburg, Virginia (2008): cause_of_death
+- [ ] #562 Incline Village, Nevada (1998): cause_of_death
+- [ ] #563 Pembroke, Kentucky (2015): cause_of_death
+- [ ] #564 San Saba, Texas (2012): cause_of_death
+- [ ] #573 Bethesda, Maryland (1992): cause_of_death
+- [ ] #575 Arcadia Township, Michigan (2003): cause_of_death
+- [ ] #577 Lenexa, Kansas (2000): cause_of_death
+- [ ] #580 Roebuck, South Carolina (1995): cause_of_death
+- [ ] #582 Elkland, Missouri (1987): cause_of_death
+- [ ] #586 Clanton, Alabama (2010): cause_of_death
+- [ ] #587 Gastonia, North Carolina (2009): cause_of_death
+- [ ] #588 Falkner, Mississippi (1981): cause_of_death
+- [ ] #596 Belle Fourche, South Dakota (2004): cause_of_death
+- [ ] #599 Summerville, Georgia (2000): cause_of_death
+- [ ] #605 Parkersburg, West Virginia (1982): cause_of_death
+- [ ] #613 New Britain, Connecticut (2003): cause_of_death
+- [ ] #615 Jeffersonville, Indiana (2014): cause_of_death
+- [ ] #622 Yutan, Nebraska (1999): cause_of_death
+- [ ] #627 Talladega, Alabama (1986): cause_of_death
+- [ ] #631 Oak Grove, Oregon (1987): cause_of_death
+- [ ] #636 Grasshopper Junction, Arizona (1991): cause_of_death
+- [ ] #639 Riceboro, Georgia (2022): cause_of_death
+- [ ] #641 Poteau, Oklahoma (1984): cause_of_death
+- [ ] #645 Mason City, Iowa (1993): cause_of_death
+- [ ] #646 Ville Platte, Louisiana (2003): cause_of_death
+- [ ] #663 Greeley, Colorado (1995): cause_of_death
+- [ ] #714 Coward, South Carolina (?): cause_of_death
+- [ ] #740 Selma, North Carolina (1989): cause_of_death
+- [ ] #747 Belgrade, Montana (1990): cause_of_death
+- [ ] #756 Camp Sherman, Oregon (1978): cause_of_death
