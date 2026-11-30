@@ -16,3 +16,7 @@ Merged (PR #25). Fixes merged (PR #27): items 1–5 and the #400 caveat are done
 ## Open gaps
 - #398: unresolved. The case wasn't confirmed in any independent source (the Times Herald-Record article in the old lead is blocked from here). Show summary: a mother and her grown daughter; old lead names Jessica Melchick.
 - #382: Grant's sentence and the exact charges. #384: the sons' sentences. #389: sentence. #393: ruling after the Jan 2026 arguments. #397: Perry's cause of death. #399: later discharge status.
+
+## #398 researched (Claude, Nov 30, 2026)
+
+Identified from the Times Herald-Record article Desmond opened in Chrome: Amelia Vogel, killed by her daughter Jessica Melchick, Feb 16, 2003. Still open: the case outcome (a later report said an insanity plea was likely).
