@@ -27,6 +27,6 @@ batch,episodes,assigned_to,status,notes
 26,626-650,chatgpt,merged,"merged (PR #42, fixes PR #43); gaps in review-notes/batch-26.md"
 27,651-675,chatgpt,in-review,"PR #44: second pass requested in review-notes/batch-27.md"
 28,676-700,chatgpt,in-review,"PR #45: second pass requested in review-notes/batch-28.md"
-29,701-725,claude,merged,all 25 researched by claude; gaps listed in review-notes/batch-29.md; ready for chatgpt QA
-30,726-750,claude,merged,all 25 researched by claude; gaps listed in review-notes/batch-30.md; ready for chatgpt QA
-31,751-756,claude,merged,all 6 researched by claude; ready for chatgpt QA
+29,701-725,claude,verified,"QA by chatgpt merged (PR #46); claude to address QA notes"
+30,726-750,claude,verified,"QA by chatgpt merged (PR #47); claude to address QA notes" (#745 fixed)
+31,751-756,claude,verified,"QA by chatgpt merged (PR #48); claude to address QA notes"
