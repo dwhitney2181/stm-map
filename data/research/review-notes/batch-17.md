@@ -14,3 +14,7 @@ Merged (PR #26). Fixes merged (PR #29): items 1–4 done. Validator passes with 
 
 ## Open gaps
 - #411: James Olive's cause and Marlene's juvenile disposition. #414: Amy Williams's final disposition. #422: the other three defendants' sentences. #425: Guidry's current status.
+
+## Hook rewrites by ChatGPT (PR #52, merged Nov 29, 2026)
+
+New claim_to_fame for the episodes the validator flagged; all sources already in the rows. Spot-checked #575 against People v. Unger (2008).

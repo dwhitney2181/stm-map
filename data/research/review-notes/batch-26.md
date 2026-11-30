@@ -14,3 +14,7 @@ Merged (PR #42). Validator clean (one hook warning, #640), no Claude pilot rows.
 ## Open gaps
 - Causes of death: #627, #628, #631, #636, #639, #641, #645, #646, #647.
 - #628: victim's full name. #642: Perez's sentence. #637: final sentences from a primary source.
+
+## Hook rewrites by ChatGPT (PR #52, merged Nov 29, 2026)
+
+New claim_to_fame for the episodes the validator flagged; all sources already in the rows. Spot-checked #575 against People v. Unger (2008).

@@ -14,3 +14,7 @@ Merged (PR #37). Validator clean (two hook warnings, below), no Claude pilot row
 ## Open gaps
 - Causes of death: #551, #555, #562 (coroner undetermined, expected), #563, #564, #566, #573, #575.
 - Sentences: #560, #565 (Guthrie after appeal; Naomi Cloud and Corprew). #570: Milledge's disposition.
+
+## Hook rewrites by ChatGPT (PR #52, merged Nov 29, 2026)
+
+New claim_to_fame for the episodes the validator flagged; all sources already in the rows. Spot-checked #575 against People v. Unger (2008).
