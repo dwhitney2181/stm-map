@@ -146,31 +146,31 @@ Lower priority; often never published. Fill when a source turns up.
 - [x] #91 Kiowa, Colorado (1978): cause of death filled (Multiple sharp-force wounds).
 - [ ] #93 Middle Township, New Jersey (1980): cause of death still open. See the research row for sources checked.
 - [x] #97 Belmont, New Hampshire (2006): cause of death filled (Jeremy Huard: multiple stab wounds with contributing gunshot wounds; Jennifer Huard: gunshot wound to the chest).
-- [ ] #141 Springfield, Oregon (1988): cause_of_death
-- [ ] #142 Dickson, Tennessee (1995): cause_of_death
-- [ ] #164 Greenwood, Florida (1989): cause_of_death
-- [ ] #170 St. Cloud, Minnesota (1988): cause_of_death
-- [ ] #185 Middletown, Connecticut (1993): cause_of_death
-- [ ] #190 Vinton, Virginia (1994): cause_of_death
-- [ ] #192 Colby, Wisconsin (1990): cause_of_death
-- [ ] #197 Golden Valley, Arizona (1996): cause_of_death
-- [ ] #201 Gormania, West Virginia (1988): cause_of_death
-- [ ] #219 Stafford, Connecticut (2007): cause_of_death
-- [ ] #220 Elizabethtown, Kentucky (2004): cause_of_death
-- [ ] #228 Modoc, South Carolina (1994): cause_of_death
-- [ ] #236 Bristol, Florida (1976): cause_of_death
-- [ ] #238 Malvern, Arkansas (1993): cause_of_death
-- [ ] #240 Gresham, Oregon (1989): cause_of_death
-- [ ] #241 Rutland, Vermont (1971): cause_of_death
-- [ ] #242 Carr, Colorado (1971): cause_of_death
-- [ ] #244 Marion, Virginia (1983): cause_of_death
-- [ ] #258 Mount Airy, North Carolina (1978): cause_of_death
-- [ ] #259 Raymond, Wisconsin (1990): cause_of_death
-- [ ] #262 Kihei, Hawaii (1993): cause_of_death
-- [ ] #265 Tellico Plains, Tennessee (1978): cause_of_death
-- [ ] #266 McCook, Nebraska (1973): cause_of_death
-- [ ] #268 Machiasport, Maine (1989): cause_of_death
-- [ ] #269 Magnolia, Arkansas (1977): cause_of_death
+- [x] #141 Springfield, Oregon (1988): cause_of_death filled from court/news sources
+- [ ] #142 Dickson, Tennessee (1995): cause of death still open (not determinable (head never recovered)). Checked Nov 30, 2026
+- [ ] #164 Greenwood, Florida (1989): cause of death still open (not found in public sources). Checked Nov 30, 2026
+- [x] #170 St. Cloud, Minnesota (1988): cause_of_death filled from court/news sources
+- [x] #185 Middletown, Connecticut (1993): cause_of_death filled from court/news sources
+- [x] #190 Vinton, Virginia (1994): cause_of_death filled from court/news sources
+- [ ] #192 Colby, Wisconsin (1990): cause of death still open (not found in public sources). Checked Nov 30, 2026
+- [x] #197 Golden Valley, Arizona (1996): cause_of_death filled from court/news sources
+- [ ] #201 Gormania, West Virginia (1988): cause of death still open (body never recovered). Checked Nov 30, 2026
+- [ ] #219 Stafford, Connecticut (2007): cause of death still open (not confirmed from remains). Checked Nov 30, 2026
+- [x] #220 Elizabethtown, Kentucky (2004): cause_of_death filled from court/news sources
+- [x] #228 Modoc, South Carolina (1994): cause_of_death filled from court/news sources
+- [x] #236 Bristol, Florida (1976): cause_of_death filled from court/news sources
+- [ ] #238 Malvern, Arkansas (1993): cause of death still open (sources conflict; see row notes). Checked Nov 30, 2026
+- [x] #240 Gresham, Oregon (1989): cause_of_death filled from court/news sources
+- [ ] #241 Rutland, Vermont (1971): cause of death still open (no autopsy finding in the opinions). Checked Nov 30, 2026
+- [ ] #242 Carr, Colorado (1971): cause of death still open (Justia opinion unreachable; not found). Checked Nov 30, 2026
+- [x] #244 Marion, Virginia (1983): cause_of_death filled from court/news sources
+- [x] #258 Mount Airy, North Carolina (1978): cause_of_death filled from court/news sources
+- [ ] #259 Raymond, Wisconsin (1990): cause of death still open (not found in public sources). Checked Nov 30, 2026
+- [ ] #262 Kihei, Hawaii (1993): cause of death still open (no specific cause in the opinion). Checked Nov 30, 2026
+- [ ] #265 Tellico Plains, Tennessee (1978): cause of death still open (not in the cited opinions). Checked Nov 30, 2026
+- [x] #266 McCook, Nebraska (1973): cause_of_death filled from court/news sources
+- [x] #268 Machiasport, Maine (1989): cause_of_death filled from court/news sources
+- [x] #269 Magnolia, Arkansas (1977): cause_of_death filled from court/news sources
 - [ ] #272 Elizabeth, West Virginia (1980): cause_of_death
 - [ ] #274 Hill City, South Dakota (1993): cause_of_death
 - [ ] #290 Wellington, Kansas (1992): cause_of_death
