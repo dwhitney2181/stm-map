@@ -19,4 +19,4 @@ Merged (PR #25). Fixes merged (PR #27): items 1–5 and the #400 caveat are done
 
 ## #398 researched (Claude, Nov 30, 2026)
 
-Identified from the Times Herald-Record article Desmond opened in Chrome: Amelia Vogel, killed by her daughter Jessica Melchick, Feb 16, 2003. Still open: the case outcome (a later report said an insanity plea was likely).
+Identified from the Times Herald-Record article Desmond opened in Chrome: Amelia Vogel, killed by her daughter Jessica Melchick, Feb 16, 2003. Updated from three more Record stories Desmond found: second-degree murder charge, found unfit Sept 2003, insanity plea June 10, 2004. Still open: the judge's final ruling on the plea and commitment.
