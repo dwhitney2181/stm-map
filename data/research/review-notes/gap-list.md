@@ -4,15 +4,15 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 
 ## Priority: missing people or outcome (85)
 
-- [ ] #7 St. Johns, Arizona (2009): cause_of_death, charge, sentence
-- [ ] #13 Old Orchard Beach, Maine (2008): conviction
-- [ ] #25 Gander, Newfoundland, Canada (2002): criminals, charge, sentence, conviction
-- [ ] #30 Kensett, Arkansas (1989): cause_of_death, conviction
-- [ ] #31 Woodside, South Australia (1977): cause_of_death, conviction
-- [ ] #34 Marydel, Maryland (1991): criminals, charge, sentence, conviction
-- [ ] #36 Iowa, Louisiana (1991): cause_of_death, conviction
-- [ ] #37 Wolsey, South Dakota (1999): sentence, conviction
-- [ ] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
+- [x] #7 St. Johns, Arizona (2009): cause_of_death, charge filled; sentence not found on Newspapers.com (2010–14)
+- [x] #13 Old Orchard Beach, Maine (2008): conviction
+- [x] #25 Gander, Newfoundland, Canada (2002): no gap — conviction overturned, charges withdrawn 2014
+- [x] #30 Kensett, Arkansas (1989): cause_of_death, conviction
+- [ ] #31 Woodside, South Australia (1977): cause_of_death, conviction — no Australian coverage on Newspapers.com; try Trove
+- [ ] #34 Marydel, Maryland (1991): criminals, charge, sentence, conviction — retrial outcome after 2004 not found on Newspapers.com
+- [x] #36 Iowa, Louisiana (1991): cause_of_death, conviction
+- [x] #37 Wolsey, South Dakota (1999): sentence, conviction
+- [x] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
 - [ ] #45 Sitka, Alaska (1988): conviction
 - [ ] #54 Strathroy, Ontario, Canada (1976): cause_of_death, conviction
 - [ ] #69 Waynesville, Ohio (2003): cause_of_death, conviction
