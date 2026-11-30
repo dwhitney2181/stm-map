@@ -47,9 +47,9 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #264 Northport, New York (1984): no gap — Kasso died before trial
 - [x] #271 North Adams, Massachusetts (1979): victims filled (Marilyn Schnopps, 34)
 - [x] #287 Ham Lake, Minnesota (1978): sentence filled (40/25/10 years concurrent, Nov 1980)
-- [ ] #305 Dickinson, North Dakota (1981): cause_of_death, charge, conviction
-- [ ] #327 Albia, Iowa (1983): sentence
-- [ ] #346 Atchison, Kansas (1992): victims
+- [x] #305 Dickinson, North Dakota (1981): cause_of_death filled; no charge/conviction (suspect died before trial)
+- [ ] #327 Albia, Iowa (1983): sentence — no Newspapers.com coverage of Jespersen/Woollums found (1983–85)
+- [x] #346 Atchison, Kansas (1992): victims filled (Trina Smith, 23)
 - [ ] #348 Cortez, Colorado (1982): cause_of_death, criminals, sentence, conviction
 - [ ] #350 Collinsville, Virginia (2006): sentence
 - [ ] #362 Greenfield, Massachusetts (1988): conviction
