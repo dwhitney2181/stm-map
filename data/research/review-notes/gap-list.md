@@ -26,21 +26,21 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #143 Pitman, New Jersey (1984): cause_of_death, sentence, conviction filled
 - [x] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction filled (manslaughter plea 1993)
 - [x] #145 Fremont, New Hampshire (1992): sentence filled
-- [ ] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction
-- [ ] #158 Tiline, Kentucky (2004): criminals, charge, sentence, conviction
-- [ ] #161 Nashville, Michigan (1985): sentence
-- [ ] #181 Enosburgh, Vermont (1976): criminals, charge, sentence, conviction
-- [ ] #186 Libertyville, Iowa (1991): criminals, charge, sentence, conviction
-- [ ] #191 Fairfield, Ohio (1987): cause_of_death, sentence
-- [ ] #198 Needham, Massachusetts (1988): victims
-- [ ] #200 Brownstown Township, Michigan (?): crime_date, victims, sentence
-- [ ] #221 Oakley, Kansas (1988): sentence
-- [ ] #232 Laurel, Delaware (1977): cause_of_death, sentence
-- [ ] #233 Hastings, Michigan (1986): cause_of_death, sentence
-- [ ] #235 Shenandoah, Iowa (1988): sentence
-- [ ] #247 Dimmitt, Texas (1977): cause_of_death, criminals
-- [ ] #248 Jacksonville, Alabama (1978): charge, sentence
-- [ ] #250 Dingess, West Virginia (2002): sentence
+- [x] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction — not guilty by reason of insanity at 1984 retrial; filled
+- [ ] #158 Tiline, Kentucky (2004): criminals, charge, sentence, conviction — retrial outcome not found on Newspapers.com (Paducah Sun 2006–14)
+- [x] #161 Nashville, Michigan (1985): sentence — filled (Jun 1986 sentences)
+- [x] #181 Enosburgh, Vermont (1976): criminals, charge, sentence, conviction — filled (Dec 1994 no contest plea, 20–50 years)
+- [x] #186 Libertyville, Iowa (1991): criminals, charge, sentence, conviction — acquittal recorded; filled
+- [x] #191 Fairfield, Ohio (1987): cause_of_death, sentence — sentence filled (life); cause_of_death not found
+- [x] #198 Needham, Massachusetts (1988): victims — victim filled
+- [x] #200 Brownstown Township, Michigan (?): crime_date, victims, sentence — victims, crime year, sentence filled; exact date not found
+- [x] #221 Oakley, Kansas (1988): sentence — filled
+- [ ] #232 Laurel, Delaware (1977): cause_of_death, sentence — verdict/sentence stories not found on Newspapers.com; cause not found
+- [x] #233 Hastings, Michigan (1986): cause_of_death, sentence — sentence (mandatory life) and conviction date filled; cause not found
+- [x] #235 Shenandoah, Iowa (1988): sentence — filled
+- [x] #247 Dimmitt, Texas (1977): cause_of_death, criminals — cause_of_death filled; no conviction (acquittal), criminals left blank
+- [x] #248 Jacksonville, Alabama (1978): charge, sentence — filled
+- [ ] #250 Dingess, West Virginia (2002): sentence — no WV coverage on Newspapers.com
 - [ ] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction
 - [ ] #253 Daugherty Township, Pennsylvania (1986): sentence
 - [ ] #257 Woodstock, Illinois (1988): sentence
