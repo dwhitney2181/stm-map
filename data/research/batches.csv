@@ -19,7 +19,7 @@ batch,episodes,assigned_to,status,notes
 18,426-450,chatgpt,merged,"merged (PR #28, fixes PR #31); gaps in review-notes/batch-18.md"
 19,451-475,chatgpt,merged,"merged (PR #30, #460 removed); gaps and hook notes in review-notes/batch-19.md"
 20,476-500,chatgpt,merged,"merged (PR #32); pilot #500 unchanged; gaps in review-notes/batch-20.md"
-21,501-525,chatgpt,open,
+21,501-525,chatgpt,merged,"merged (PR #33); fix for #501 victims requested in review-notes/batch-21.md"
 22,526-550,chatgpt,open,"pilot rows done by claude: 526 (add rows to existing batch-22.csv; leave #526 unchanged)"
 23,551-575,chatgpt,open,
 24,576-600,chatgpt,open,
