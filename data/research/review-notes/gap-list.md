@@ -72,23 +72,23 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #509 Idaho Falls, Idaho (1989): conviction filled (Jun 8, 1993 jury verdict)
 - [x] #516 Woodbury, Minnesota (1989): first-degree murder indictment dropped Aug 28, 1995; no conviction or sentence
 - [x] #518 Keithville, Louisiana (2010): sentences filled for Passaniti (life without parole plus 60 years), Crain and Vanmoerkerque (life without parole)
-- [ ] #548 Horseshoe Lake, Arkansas (2020): cause_of_death, conviction
-- [ ] #549 Casa Grande, Arizona (2004): criminals, charge, sentence, conviction
-- [ ] #560 Chicopee, Massachusetts (2011): sentence
-- [ ] #565 Princeton, West Virginia (1980): sentence
-- [ ] #566 Springfield, Tennessee (2014): cause_of_death, criminals, charge, sentence, conviction
-- [ ] #594 Chugiak, Alaska (1991): cause_of_death, sentence, conviction
-- [ ] #598 Stowe, Vermont (1991): sentence
-- [ ] #614 Coldwater, Michigan (1990): cause_of_death, criminals, charge, sentence, conviction
-- [ ] #628 Olancha, California (1979): cause_of_death, conviction
-- [ ] #632 Willard, Ohio (2015): conviction
-- [ ] #640 Bonners Ferry, Idaho (2020): criminals, conviction
-- [ ] #647 Menomonie, Wisconsin (1987): cause_of_death, conviction
-- [ ] #652 Fredericksburg, Texas (1992): conviction
-- [ ] #658 Bellaire, Ohio (1995): conviction
-- [ ] #667 Springville, California (1973): conviction
-- [ ] #678 Oro Valley, Arizona (2008): conviction
-- [ ] #683 Moorhead, Minnesota (1997): conviction
+- [ ] #548 Horseshoe Lake, Arkansas (2020): 1996 gunshot deaths and Apr 7, 1998 plea filled; Martha's medical cause remains open
+- [x] #549 Casa Grande, Arizona (2004): Benderly died before charges were filed; case had no trial or sentence
+- [x] #560 Chicopee, Massachusetts (2011): Jul 12, 2016 life sentence filled, plus subsequent parole eligibility
+- [x] #565 Princeton, West Virginia (1980): life with parole eligibility after 10 years after 1984 retrial
+- [x] #566 Springfield, Tennessee (2014): police-confirmed gunshot wound and criminal homicide warrant filled; Parker died before trial
+- [x] #594 Chugiak, Alaska (1991): both causes and Douglas Gustafson's state and federal dispositions filled
+- [x] #598 Stowe, Vermont (1991): May 23, 2008 life without parole filled; died in prison in 2013
+- [x] #614 Coldwater, Michigan (1990): gunshot wound and open murder warrant filled; DePue died before trial
+- [x] #628 Olancha, California (1979): gunshot wound and Oct 12, 1982 first-degree murder plea filled
+- [ ] #632 Willard, Ohio (2015): aggravated murder and Oct 13, 2016 sentencing confirmed from Ohio records; verdict or plea details still open
+- [x] #640 Bonners Ferry, Idaho (2020): criminal charge dismissed and dismissal affirmed; civil judgment, no criminal conviction
+- [x] #647 Menomonie, Wisconsin (1987): four causes and insanity dispositions filled; Lundgren's exact ruling date unconfirmed
+- [x] #652 Fredericksburg, Texas (1992): Sep 21, 1995 jury verdict filled
+- [x] #658 Bellaire, Ohio (1995): Oct 21, 1996 jury verdict filled
+- [x] #667 Springville, California (1973): Jan 11, 1974 first-degree murder jury verdict filled
+- [x] #678 Oro Valley, Arizona (2008): Oct 21, 2010 second-degree murder plea filled; original verdict was overturned
+- [x] #683 Moorhead, Minnesota (1997): Michael's May 12, 2003 federal verdict and Jamie's 2000 state plea filled
 
 ## Cause of death only (151)
 
