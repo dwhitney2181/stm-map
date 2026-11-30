@@ -28,5 +28,5 @@ batch,episodes,assigned_to,status,notes
 27,651-675,chatgpt,in-review,"PR #44: second pass requested in review-notes/batch-27.md"
 28,676-700,chatgpt,in-review,"PR #45: second pass requested in review-notes/batch-28.md"
 29,701-725,claude,verified,"QA by chatgpt merged (PR #46); claude to address QA notes"
-30,726-750,claude,verified,"QA by chatgpt merged (PR #47); claude to address QA notes" (#745 fixed)
+30,726-750,claude,verified,"QA by chatgpt merged (PR #47); claude to address QA notes (#745 fixed)"
 31,751-756,claude,verified,"QA by chatgpt merged (PR #48); claude to address QA notes"
