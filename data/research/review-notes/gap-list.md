@@ -172,7 +172,7 @@ Lower priority; often never published. Fill when a source turns up.
 - [x] #268 Machiasport, Maine (1989): cause_of_death filled from court/news sources
 - [x] #269 Magnolia, Arkansas (1977): cause_of_death filled from court/news sources
 - [ ] #272 Elizabeth, West Virginia (1980): cause_of_death
-- [ ] #274 Hill City, South Dakota (1993): cause_of_death
+- [x] #274 Hill City, South Dakota (1993): cause_of_death filled (shot)
 - [ ] #290 Wellington, Kansas (1992): cause_of_death
 - [ ] #291 Hillsdale, Wyoming (1985): cause_of_death
 - [ ] #316 Cochranton, Pennsylvania (2012): cause_of_death
