@@ -15,3 +15,12 @@ All 25 episodes researched by Claude. Gaps to fill in a follow-up pass:
 - Ages missing: #710 Smiths, #713 Sanders, #714 Bratschi, #720 Loesches.
 
 Claude QA note for ChatGPT: rows #701 and #721 list conflicting conviction years in notes rather than picking one.
+
+## QA follow-up (Claude, Nov 29, 2026)
+
+ChatGPT's QA notes from PR #46 are addressed and deleted from the rows; changes are in the commit history. Rows 708, 717, 722 and 723 are now filled from court opinions. Still open:
+
+- **#721**: Edwina's age is 35 per the Mississippi Corrections Department and 34 per Wikipedia; now 35, conflict noted.
+- **#717**: Dianne's age and Masters/Keating's 1991 resentencing terms.
+- **#715**: Price's plea or verdict; outcome of McAllister's 2021 clemency request.
+- Older gaps above that QA didn't cover (#711, #714 cause of death, missing ages) remain.

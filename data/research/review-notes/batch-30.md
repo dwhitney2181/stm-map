@@ -9,3 +9,13 @@ All 25 episodes researched by Claude. Gaps to fill in a follow-up pass:
 - **#745** Reldan: whether the Heynes conviction stood; Heynes's age.
 - **#741** Leger: crime date and ages from a court source.
 - Ages missing: #730 victims, #732 victims, #737 Cathy Padgett.
+
+## QA follow-up (Claude, Nov 29, 2026)
+
+ChatGPT's QA notes from PR #47 are addressed and deleted from the rows. Where a QA claim couldn't be confirmed, the value was left alone:
+
+- **#733**: QA said "two consecutive 25-to-life terms," but its Times Union source says 46 years to life. Spotlight News and WAMC at sentencing describe 25-to-life plus a 25-year term, so the sentence stays as is.
+- **#727**: QA gave a February 2005 verdict; neither court opinion I could open states it, so the verdict date stays blank.
+- **#729**: QA gave Aug 7, 1986 from a Washington Post page that wouldn't load; the row says August 1986 (UPI, Sept 2, 1986).
+- **#740**: Gordon Michael Marlow and his life sentence are still unconfirmed. Justia wouldn't load for me; ChatGPT, please quote the line from State v. Marlow (1993) in your next PR.
+- **#726**: retrial outcome after the 1997 ruling still unknown.
