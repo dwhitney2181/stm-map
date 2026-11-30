@@ -20,12 +20,12 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #85 Gainesboro, Tennessee (?): cause_of_death, criminals, charge, sentence filled; crime_date and retrial outcome after 2000 not found
 - [x] #87 Nitro, West Virginia (1966): conviction year filled; sentence not found on Newspapers.com
 - [x] #88 Webster Township, Michigan (1990): criminals, charge, sentence, conviction filled (no-contest plea 2000)
-- [ ] #89 Cave Junction, Oregon (?): crime_date, victims, sentence
-- [ ] #112 Dunbar, West Virginia (?): crime_date, victims, cause_of_death
-- [ ] #121 Magnolia, Texas (2001): conviction
-- [ ] #143 Pitman, New Jersey (1984): cause_of_death, sentence, conviction
-- [ ] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction
-- [ ] #145 Fremont, New Hampshire (1992): sentence
+- [x] #89 Cave Junction, Oregon (?): crime_date, victims, sentence filled
+- [x] #112 Dunbar, West Virginia (?): crime_date, victims, cause_of_death filled
+- [x] #121 Magnolia, Texas (2001): conviction filled
+- [x] #143 Pitman, New Jersey (1984): cause_of_death, sentence, conviction filled
+- [x] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction filled (manslaughter plea 1993)
+- [x] #145 Fremont, New Hampshire (1992): sentence filled
 - [ ] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction
 - [ ] #158 Tiline, Kentucky (2004): criminals, charge, sentence, conviction
 - [ ] #161 Nashville, Michigan (1985): sentence
