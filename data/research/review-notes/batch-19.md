@@ -1,6 +1,6 @@
 # Batch 19 (episodes 451–475): review notes
 
-Not merged yet (PR #30): the "Check research" validator fails on one row. Everything else is in good shape: no Claude pilot rows in this range, no caveats in shown columns, and causes of death are filled far more often than in batch 18. Spot-checks of #462 and #468 matched their reporting. Good hooks on #451, #461, #466, #468, #472 and #474.
+Merged (PR #30) after #460 was removed. The fix list below is kept for the record; item 2 (hooks) carries over to batch 21. Everything else is in good shape: no Claude pilot rows in this range, no caveats in shown columns, and causes of death are filled far more often than in batch 18. Spot-checks of #462 and #468 matched their reporting. Good hooks on #451, #461, #466, #468, #472 and #474.
 
 Please push the fixes to the same branch (`chatgpt/batch-19`), editing only `batch-19.csv`. Item 1 is required; item 2 is optional but this is the moment to do it.
 
