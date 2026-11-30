@@ -61,7 +61,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #426 Lyons, Nebraska (1986): sentence filled (May 5, 1994)
 - [x] #429 Manhattan, Montana (1974): charge filled (two murder and two kidnapping counts); died before trial
 - [x] #431 Clayton, Georgia (1997): sentence filled (life without parole on each murder count); conviction corrected to May 11, 2001 bench trial per Hayes v. State
-- [ ] #465 Davenport, Iowa (1983): the Nov 20, 1984 Sioux City Journal and the 1996 Iowa Supreme Court opinion confirm a jury trial, in conflict with the existing bench-trial field. Medical cause still unconfirmed.
+- [x] #465 Davenport, Iowa (1983): conviction corrected to jury trial (Nov 20, 1984) per the 1996 Iowa Supreme Court opinion and the Nov 20, 1984 Sioux City Journal. Medical cause still unconfirmed.
 - [x] #472 Milledgeville, Georgia (2019): no perpetrator established; Marcus Lillard was acquitted
 - [x] #474 Hana, Hawaii (2016): no perpetrator established; Alexandria Duval was acquitted
 - [ ] #498 Jackson, New Hampshire (1985): The Tampa Tribune's Sep 28, 1987 follow-up documents the continuing interstate disagreement over Page Jennings's identification. Her medical cause remains open.
