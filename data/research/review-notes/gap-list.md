@@ -57,8 +57,8 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #387 Clarksburg, West Virginia (2009): nothing to fill — suspect died before trial
 - [x] #389 Mount Horeb, Wisconsin (1981): sentence filled (life, Jul 27, 1982)
 - [x] #409 Summerfield, North Carolina (1985): nothing to fill — both adults died before any trial
-- [ ] #414 Bryant, Arkansas (2003): cause_of_death, sentence, conviction
-- [ ] #426 Lyons, Nebraska (1986): sentence
+- [x] #414 Bryant, Arkansas (2003): cause_of_death, charge, sentence, conviction filled (Jul 1, 2005 plea, 60 years)
+- [x] #426 Lyons, Nebraska (1986): sentence filled (May 5, 1994)
 - [ ] #429 Manhattan, Montana (1974): charge, conviction
 - [ ] #431 Clayton, Georgia (1997): sentence
 - [ ] #465 Davenport, Iowa (1983): cause_of_death, sentence
