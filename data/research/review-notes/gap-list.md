@@ -44,9 +44,9 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction filled (Mager acquitted of murder, convicted of cover-up; Zakarian plea) — Zakarian sentence not found
 - [x] #253 Daugherty Township, Pennsylvania (1986): sentence filled from the 1994 PA Supreme Court opinion (Mayhue death → life; Hardin life); McCarthy outcome not stated
 - [x] #257 Woodstock, Illinois (1988): sentence filled (Jul 23, 1992 plea, life without parole)
-- [ ] #264 Northport, New York (1984): conviction
-- [ ] #271 North Adams, Massachusetts (1979): victims
-- [ ] #287 Ham Lake, Minnesota (1978): sentence
+- [x] #264 Northport, New York (1984): no gap — Kasso died before trial
+- [x] #271 North Adams, Massachusetts (1979): victims filled (Marilyn Schnopps, 34)
+- [x] #287 Ham Lake, Minnesota (1978): sentence filled (40/25/10 years concurrent, Nov 1980)
 - [ ] #305 Dickinson, North Dakota (1981): cause_of_death, charge, conviction
 - [ ] #327 Albia, Iowa (1983): sentence
 - [ ] #346 Atchison, Kansas (1992): victims
