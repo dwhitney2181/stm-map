@@ -33,3 +33,4 @@ Still open: #726, #732, #737.
 
 Applied from the quoted lines, QA notes deleted: #727 verdict Feb 22, 2005; #729 verdict Aug 7, 1986; #730 Watters 30; #740 Gordon Michael Marlow and his sentence.
 Still open: #730 Skaggs's age (only a memorial database and a case summary give 30; needs his obituary); #740 Grice's age and cause of death, Howell's final sentence.
+Claude spot-check of PR #51: #710 (Murderpedia), #740 (vLex), #727 (News On 6 AP: convicted Tuesday, sentenced Friday) confirmed; #729 consistent with the Sun-Sentinel's Aug 8, 1986 "Benson Guilty Of Murders" headline.
