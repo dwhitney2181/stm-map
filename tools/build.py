@@ -456,6 +456,22 @@ def write_worklist(episodes, fan, research):
                         fm.get("perps", "")])
 
 
+def population(census, crime_date):
+    """Census population nearest the crime (within 6 years) and the latest one.
+    {"then": [1980, 4210], "now": [2020, 15900]}; "then" only when it differs from "now"."""
+    if not census:
+        return None
+    years = sorted((int(y), n) for y, n in census.items())
+    out = {"now": list(years[-1])}
+    m = re.search(r"\b(1[89]\d\d|20[0-3]\d)\b", crime_date or "")
+    if m:
+        cy = int(m.group(1))
+        y, n = min(years, key=lambda p: (abs(p[0] - cy), p[0]))
+        if abs(y - cy) <= 6 and y != years[-1][0]:
+            out["then"] = [y, n]
+    return out
+
+
 def read_towns():
     try:
         with open(os.path.join(ROOT, "data", "towns.json"), encoding="utf-8") as f:
@@ -718,7 +734,8 @@ def main(argv):
             unmapped.append(n)
         t = towns.get(f'{ep["town"]}|{ep["region"]}')
         if t and t.get("extract"):
-            ep["town_facts"] = {"text": t["extract"], "url": t.get("url", "")}
+            ep["town_facts"] = prune({"text": t["extract"], "url": t.get("url", ""),
+                                      "pop": population(t.get("census"), case.get("crime_date"))})
         keep = {"n": n}
         if "birds" in ep:
             keep["birds"] = ep["birds"]  # "No birds" is worth showing too

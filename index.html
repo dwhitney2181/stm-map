@@ -189,6 +189,7 @@
   .src { font: 10.5px/1 var(--font-body); letter-spacing: .04em; text-transform: none; color: #6f6550; white-space: nowrap; }
   .src.mine { color: #8a6a00; font-weight: 700; }
   .blurb { margin: 0; white-space: pre-line; }
+  .pop { margin: 8px 0 0; font-size: 13px; color: #4a4232; }
   .along { margin: 8px 0 0; font-style: italic; color: #4a4232; white-space: pre-line; }
   dl { margin: 0; display: grid; grid-template-columns: 112px 1fr; gap: 8px 12px; }
   dt { font: 12px/1.45 var(--font-type); color: #6f6550; text-transform: uppercase; letter-spacing: .05em; }
@@ -504,6 +505,17 @@
   }
 
 
+  function popHTML(p, textHas) {
+    if (!p || !p.now) return "";
+    const f = (n) => Number(n).toLocaleString();
+    const now = `<b>${f(p.now[1])}</b> in ${p.now[0]}`;
+    if (!p.then) return textHas ? "" : `<p class="pop">Population: ${now}.</p>`;
+    const pct = Math.round((p.now[1] - p.then[1]) / p.then[1] * 100);
+    const change = Math.abs(pct) < 5 ? "about the same" : pct > 0 ? `up ${f(pct)}%` : `down ${-pct}%`;
+    return `<p class="pop">Population around the time of the crime: <b>${f(p.then[1])}</b> (${p.then[0]} census). ` +
+      `Now: ${now}, ${change}.</p>`;
+  }
+
   function cwHTML(e) {
     const tags = (e.cw || []).map((k) => `<span class="tag cw">${esc(CW[k])}</span>`).join("");
     if (!tags) return e.cw_ok ? "" : `<div class="cw-line"><span class="cw-pending">Content warnings not reviewed yet</span></div>`;
@@ -567,7 +579,7 @@
 
     if (e.town_facts) {
       const t = e.town_facts;
-      html += section(`The town`, `<p class="blurb">${esc(t.text)}</p>` +
+      html += section(`The town`, `<p class="blurb">${esc(t.text)}</p>` + popHTML(t.pop, t.pop && t.pop.now && t.text.includes(String(t.pop.now[0]))) +
         (t.url ? `<p class="small-link"><a href="${esc(t.url)}" target="_blank" rel="noopener">More on Wikipedia ↗</a></p>` : ""), false);
     }
     if (e.song) html += section("Song", `<p class="blurb">${esc(e.song)}</p>`, false);
