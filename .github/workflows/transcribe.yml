@@ -1,0 +1,90 @@
+name: Find running bits
+
+# Transcribes episodes with Whisper on GitHub's runners (free for public repos) and
+# saves only the mentions of birds, meth, a Jr. or Hava Nagila to data/mentions/.
+# Nightly runs work through the back catalog about 5 hours at a time, then keep up
+# with new episodes. A push to this file or tools/transcribe.py runs a short test
+# (one episode per runner). See tools/transcribe.py.
+on:
+  schedule:
+    - cron: "7 8 * * *"   # 08:07 UTC (1:07 am Utah in winter)
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Episodes per runner (0 = as many as fit in 5 hours)"
+        default: "0"
+  push:
+    branches: [main]
+    paths:
+      - "tools/transcribe.py"
+      - ".github/workflows/transcribe.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stm-transcribe
+  cancel-in-progress: false
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/workflows/transcribe.yml
+      - name: Install Whisper
+        run: pip install "faster-whisper==1.1.1"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base.en
+      - name: Transcribe this runner's share
+        env:
+          LIMIT: ${{ github.event_name == 'push' && '1' || inputs.limit || '0' }}
+        run: python3 tools/transcribe.py --shard ${{ matrix.shard }} --shards 20 --minutes 300 --limit "$LIMIT" --out hits
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hits-${{ matrix.shard }}
+          path: hits/
+          retention-days: 3
+          if-no-files-found: ignore
+
+  save:
+    needs: transcribe
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hits-*
+          path: hits
+      - name: Save the mentions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main
+            python3 tools/transcribe.py --merge hits
+            git add data/mentions/
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Running bits: transcribed episodes ($(date -u +'%b %d %H:%M UTC'))"
+            git push -q origin HEAD:main && exit 0
+            git reset -q --hard origin/main
+            sleep 10
+          done
+          exit 1

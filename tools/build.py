@@ -691,6 +691,7 @@ def main(argv):
             "express": bool((f and f["express"]) or (fd and fd["express"])),
             "length": (f and f["length"]) or (fd and fd["duration"]),
             "link": fd and fd["link"],
+            "guid": fd and fd["guid"],  # matches tools/transcribe.py results to the episode
             "case": case,
             "song": mm.get("song"),
             "src": src + (["research"] if r else []),
