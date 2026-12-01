@@ -9,7 +9,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #25 Gander, Newfoundland, Canada (2002): no gap — conviction overturned, charges withdrawn 2014
 - [x] #30 Kensett, Arkansas (1989): cause_of_death, conviction
 - [x] #31 Woodside, South Australia (1977): all three causes of death and Mar 16, 1978 jury conviction for Craig Holland's murder filled from the South Australian Supreme Court and ABC News.
-- [ ] #34 Marydel, Maryland (1991): retrial outcome after 2004 still open. Newspapers.com name variants and Marydel searches (2004–13), including the Denton Times-Record and Easton Star-Democrat, yielded no follow-up.
+- [ ] #34 Marydel, Maryland (1991): The Baltimore Sun confirmed the 2004 ruling upholding a new trial. Name variants and Marydel searches (2004–13), including the Denton Times-Record and Easton Star-Democrat, did not establish the outcome.
 - [x] #36 Iowa, Louisiana (1991): cause_of_death, conviction
 - [x] #37 Wolsey, South Dakota (1999): sentence, conviction
 - [x] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
@@ -27,7 +27,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction filled (manslaughter plea 1993)
 - [x] #145 Fremont, New Hampshire (1992): sentence filled
 - [x] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction — not guilty by reason of insanity at 1984 retrial; filled
-- [ ] #158 Tiline, Kentucky (2004): retrial outcome still open. Kentucky Court of Appeals minutes record denial of a belated appeal on May 18, 2011 (2011-CA-000352-MR), with no details of the underlying judgment.
+- [ ] #158 Tiline, Kentucky (2004): The Herald Ledger reported plans to retry the case in Aug 2007. The Kentucky Court of Appeals recorded the May 18, 2011 denial of a belated appeal (2011-CA-000352-MR). The underlying judgment remains open.
 - [x] #161 Nashville, Michigan (1985): sentence — filled (Jun 1986 sentences)
 - [x] #181 Enosburgh, Vermont (1976): criminals, charge, sentence, conviction — filled (Dec 1994 no contest plea, 20–50 years)
 - [x] #186 Libertyville, Iowa (1991): criminals, charge, sentence, conviction — acquittal recorded; filled
@@ -35,12 +35,12 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #198 Needham, Massachusetts (1988): victims — victim filled
 - [x] #200 Brownstown Township, Michigan (?): crime_date, victims, sentence — victims, crime year, sentence filled; exact date not found
 - [x] #221 Oakley, Kansas (1988): sentence — filled
-- [ ] #232 Laurel, Delaware (1977): Waller and Gray's life terms without probation or parole filled from The Morning News. Exact cause of death remains open; the medical examiner could not state it with medical certainty.
+- [ ] #232 Laurel, Delaware (1977): Waller and Gray’s life terms were previously filled. The Daily Times reported the other three defendants’ second-degree murder pleas. Their sentences and the exact medical cause remain open. The Morning News distinguished the father’s and son’s middle initials.
 - [x] #233 Hastings, Michigan (1986): cause_of_death, sentence — sentence (mandatory life) and conviction date filled; cause not found
 - [x] #235 Shenandoah, Iowa (1988): sentence — filled
 - [x] #247 Dimmitt, Texas (1977): cause_of_death, criminals — cause_of_death filled; no conviction (acquittal), criminals left blank
 - [x] #248 Jacksonville, Alabama (1978): charge, sentence — filled
-- [ ] #250 Dingess, West Virginia (2002): Aaron and Clinty Nelson's sentences and Dingess's parole eligibility filled. Bryant's exact sentence, David Nelson's post-reversal judgment and sentence, and Dingess's full judgment remain open.
+- [ ] #250 Dingess, West Virginia (2002): Aaron and Clinty Nelson’s sentences and Dingess’s parole eligibility were previously filled. A Newspapers.com follow-up led back to Bryant’s 2004 verdict. Bryant’s exact sentence, David Nelson’s post-reversal judgment and sentence, and Dingess’s full judgment remain open.
 - [x] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction filled (Mager acquitted of murder, convicted of cover-up; Zakarian plea) — Zakarian sentence not found
 - [x] #253 Daugherty Township, Pennsylvania (1986): sentence filled from the 1994 PA Supreme Court opinion (Mayhue death → life; Hardin life); McCarthy outcome not stated
 - [x] #257 Woodstock, Illinois (1988): sentence filled (Jul 23, 1992 plea, life without parole)
@@ -64,15 +64,15 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #465 Davenport, Iowa (1983): conviction corrected to jury trial (Nov 20, 1984) per the 1996 Iowa Supreme Court opinion and the Nov 20, 1984 Sioux City Journal. Medical cause still unconfirmed.
 - [x] #472 Milledgeville, Georgia (2019): no perpetrator established; Marcus Lillard was acquitted
 - [x] #474 Hana, Hawaii (2016): no perpetrator established; Alexandria Duval was acquitted
-- [ ] #498 Jackson, New Hampshire (1985): The Tampa Tribune's Sep 28, 1987 follow-up documents the continuing interstate disagreement over Page Jennings's identification. Her medical cause remains open.
+- [ ] #498 Jackson, New Hampshire (1985): The Concord Monitor named the Florida medical examiner who prepared the certificates. The Florida Times-Union reported the identification, which New Hampshire still disputed in The Tampa Tribune’s Sep 28, 1987 follow-up. Page’s cause remains open.
 - [x] #499 Denio, Nevada (1978): gunshot wounds and Feb 6, 1980 jury verdict on three first-degree murder counts
-- [ ] #502 Walton, New York (2013): both deaths ruled homicides. A Newspapers.com follow-up search through 2016 found the 2013 coverage, which left the medical causes undetermined. No prosecution followed.
+- [ ] #502 Walton, New York (2013): Both deaths were ruled homicides and no prosecution followed. A Newspapers.com search extending through 2019 returned the 2013 coverage with causes undetermined and did not locate a later finding.
 - [x] #503 Ontario, Oregon (2017): sentence filled from Historic Oregon Newspapers (life plus additional terms, Mar 19, 2021)
 - [x] #506 Lemmon, South Dakota (1990): sentences filled (Darlene, life; Jerome, 50 years); Jerome's conspiracy plea documented in notes
 - [x] #509 Idaho Falls, Idaho (1989): conviction filled (Jun 8, 1993 jury verdict)
 - [x] #516 Woodbury, Minnesota (1989): first-degree murder indictment dropped Aug 28, 1995; no conviction or sentence
 - [x] #518 Keithville, Louisiana (2010): sentences filled for Passaniti (life without parole plus 60 years), Crain and Vanmoerkerque (life without parole)
-- [ ] #548 Horseshoe Lake, Arkansas (2020): The Commercial Appeal continuation attributes the stabbing account to neighbors relaying deputies' comments. The medical examiner's finding remains open.
+- [ ] #548 Horseshoe Lake, Arkansas (2020): The Commercial Appeal attributed the stabbing account to neighbors. People later reported stabbing and blunt-force injuries. The state medical examiner’s finding remains open.
 - [x] #549 Casa Grande, Arizona (2004): Benderly died before charges were filed; case had no trial or sentence
 - [x] #560 Chicopee, Massachusetts (2011): Jul 12, 2016 life sentence filled, plus subsequent parole eligibility
 - [x] #565 Princeton, West Virginia (1980): life with parole eligibility after 10 years after 1984 retrial
@@ -81,7 +81,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #598 Stowe, Vermont (1991): May 23, 2008 life without parole filled; died in prison in 2013
 - [x] #614 Coldwater, Michigan (1990): gunshot wound and open murder warrant filled; DePue died before trial
 - [x] #628 Olancha, California (1979): gunshot wound and Oct 12, 1982 first-degree murder plea filled
-- [ ] #632 Willard, Ohio (2015): conviction method and date remain open. Newspapers.com turned up the 2015 arrest coverage. The Huron County public search did not return the docket for case CRI20150535.
+- [ ] #632 Willard, Ohio (2015): A Newspapers.com follow-up in 2016–2017 did not establish the conviction method or date. The Huron County public search did not return the docket for CRI20150535.
 - [x] #640 Bonners Ferry, Idaho (2020): criminal charge dismissed and dismissal affirmed; civil judgment, no criminal conviction
 - [x] #647 Menomonie, Wisconsin (1987): four causes and insanity dispositions filled; Lundgren's exact ruling date unconfirmed
 - [x] #652 Fredericksburg, Texas (1992): Sep 21, 1995 jury verdict filled
@@ -96,8 +96,8 @@ Lower priority; often never published. Fill when a source turns up.
 
 - [x] #2 Raynham, Massachusetts (1978): cause of death filled (Ligature strangulation or positional asphyxia).
 - [x] #3 Raynham, Massachusetts (1978): cause of death filled (Ligature strangulation or positional asphyxia).
-- [ ] #4 Manistique, Michigan (2015): cause of death still open. See the research row for sources checked.
-- [ ] #5 Eaton, Ohio (2007): cause of death still open. See the research row for sources checked.
+- [ ] #4 Manistique, Michigan (2015): Detroit Free Press reports that the medical examiner could not determine the three causes. The St. Ignace News supplied the victims’ ages, recorded in notes.
+- [ ] #5 Eaton, Ohio (2007): The Register-Herald established Henry’s Mar 13, 2008 verdict date. Timothy Johnson’s medical cause remains open.
 - [x] #9 Burlingame, Kansas (2009): cause of death filled (Gunshot wounds (all four victims)).
 - [x] #14 Ovando, Montana (1991): cause of death filled (Edward Blackwood: gunshot wound to the head; Celene Blackwood: gunshot wound to the head and incised wound to the neck).
 - [x] #16 Lino Lakes, Minnesota (2000): cause of death filled (Blunt-force trauma (all five victims)).
@@ -110,10 +110,10 @@ Lower priority; often never published. Fill when a source turns up.
 - [x] #26 Maynardville, Tennessee (1986): cause of death filled (Wanda Romines: hemorrhage from a stab wound; Sheila Romines: stab wounds to the heart).
 - [x] #28 Kendrick, Idaho (1999): cause of death filled (Donna Fontaine: gunshot wound to the neck; Fred Palahniuk: gunshot wound to the chest).
 - [x] #29 Santa Claus, Georgia (1997): cause of death filled (Gunshot wounds (all four victims)).
-- [ ] #32 Baraboo, Wisconsin (1995): cause of death still open. See the research row for sources checked.
+- [x] #32 Baraboo, Wisconsin (1995): Cause of death filled (Drowning).
 - [x] #33 Collegeville, Pennsylvania (1995): cause of death filled (Strangulation (both victims)).
 - [x] #38 Fleming-Neon, Kentucky (1985): cause of death filled (Tammy Acker: hemorrhage from stab wounds; Bessie Morris: gunshot wounds to the back; Edwin Morris: gunshot wound to the head).
-- [ ] #39 Epping, New Hampshire (2006): cause of death still open. See the research row for sources checked.
+- [ ] #39 Epping, New Hampshire (2006): Newspapers.com searches by both victims’ names and the trial date did not yield a medical determination.
 - [ ] #43 Scottsbluff, Nebraska (1999): cause of death still open. See the research row for sources checked.
 - [x] #44 Kenton, Delaware (1986): cause of death filled (Cardiac tamponade from stab wounds to the chest).
 - [x] #46 Gatesville, North Carolina (1990): cause of death filled (Minh Linda Luong Rogers: gunshot wound to the head; Linda Minh Rogers: gunshot wound to the chin and neck).
@@ -126,7 +126,7 @@ Lower priority; often never published. Fill when a source turns up.
 - [ ] #56 Haiku, Hawaii (2014): cause of death still open. See the research row for sources checked.
 - [x] #57 Amherst, Virginia (1987): cause of death filled (Douglas Buchanan Sr., Joel Buchanan and Christopher Buchanan: gunshot wounds; Geraldine Buchanan: gunshot and stab wounds).
 - [x] #58 Northampton, Massachusetts (1996): cause of death filled (Lethal epinephrine injections (all four victims)).
-- [ ] #59 Raymond, Washington (2003): cause of death still open. See the research row for sources checked.
+- [ ] #59 Raymond, Washington (2003): Shane Watson’s gunshot death filled from plea coverage. Loreno’s and Woodworth’s medical causes remain open.
 - [ ] #60 Phillips, Oklahoma (1991): cause of death still open. See the research row for sources checked.
 - [x] #61 Elkridge, Maryland (1989): cause of death filled (Rebecca Davis: stab wounds; Evelyn Dietrich: blunt-force injuries; Iva Myrtle Watson: multiple head injuries; Kathleen Gouldin: gunshot injury).
 - [x] #62 Three Points, Arizona (1998): cause of death filled (Gunshot wounds (both victims)).
@@ -137,22 +137,22 @@ Lower priority; often never published. Fill when a source turns up.
 - [x] #67 Bellevue, Idaho (2003): cause of death filled (Alan Johnson: blood loss from a gunshot wound to the chest; Diane Johnson: gunshot wound to the head).
 - [x] #68 Gun Barrel City, Texas (1983): cause of death filled (Gunshot wounds).
 - [x] #70 Canyon Lake, California (1994): cause of death filled (June Roberts and Dora Beebe: ligature strangulation and blunt-force injuries).
-- [ ] #72 Canistota, South Dakota (1996): cause of death still open. See the research row for sources checked.
+- [ ] #72 Canistota, South Dakota (1996): The South Dakota Attorney General’s case summary records testimony about Streyle and the recovery of some of Dumansky’s bones. Medical causes remain open.
 - [x] #73 Irvington, Alabama (1992): cause of death filled (Gerald Paravicini: gunshot wound to the chest; Freddie, Linda and Bryan Barber: gunshot wounds to the head).
 - [x] #74 Rulo, Nebraska (1985): cause of death filled (James Thimm: multiple traumatic injuries; Luke Stice: blunt-force head trauma).
 - [x] #75 Warren, Rhode Island (2008): cause of death filled (Blunt-force trauma (both victims)).
 - [ ] #76 Cincinnati, Arkansas (2007): cause of death still open. See the research row for sources checked.
 - [x] #86 Stanford, Montana (1996): cause of death filled (Carbon monoxide poisoning from smoke inhalation).
 - [x] #91 Kiowa, Colorado (1978): cause of death filled (Multiple sharp-force wounds).
-- [ ] #93 Middle Township, New Jersey (1980): cause of death still open. See the research row for sources checked.
+- [x] #93 Middle Township, New Jersey (1980): Cause of death filled (Stab wounds).
 - [x] #97 Belmont, New Hampshire (2006): cause of death filled (Jeremy Huard: multiple stab wounds with contributing gunshot wounds; Jennifer Huard: gunshot wound to the chest).
 - [x] #141 Springfield, Oregon (1988): cause_of_death filled from court/news sources
 - [ ] #142 Dickson, Tennessee (1995): cause of death still open (not determinable (head never recovered)). Checked Nov 30, 2026
-- [ ] #164 Greenwood, Florida (1989): cause of death still open (not found in public sources). Checked Nov 30, 2026
+- [x] #164 Greenwood, Florida (1989): Cause of death filled (Georgia Cannady: gunshot wound to the chest; Gerald Boisvert: multiple gunshot wounds).
 - [x] #170 St. Cloud, Minnesota (1988): cause_of_death filled from court/news sources
 - [x] #185 Middletown, Connecticut (1993): cause_of_death filled from court/news sources
 - [x] #190 Vinton, Virginia (1994): cause_of_death filled from court/news sources
-- [ ] #192 Colby, Wisconsin (1990): cause of death still open (not found in public sources). Checked Nov 30, 2026
+- [ ] #192 Colby, Wisconsin (1990): Wausau Daily Herald confirmed Pogue’s name, age and May 30 death date in notes. Its coverage includes conflicting accounts and the medical cause remains open.
 - [x] #197 Golden Valley, Arizona (1996): cause_of_death filled from court/news sources
 - [ ] #201 Gormania, West Virginia (1988): cause of death still open (body never recovered). Checked Nov 30, 2026
 - [ ] #219 Stafford, Connecticut (2007): cause of death still open (not confirmed from remains). Checked Nov 30, 2026
@@ -162,7 +162,7 @@ Lower priority; often never published. Fill when a source turns up.
 - [ ] #238 Malvern, Arkansas (1993): cause of death still open (sources conflict; see row notes). Checked Nov 30, 2026
 - [x] #240 Gresham, Oregon (1989): cause_of_death filled from court/news sources
 - [ ] #241 Rutland, Vermont (1971): cause of death still open (no autopsy finding in the opinions). Checked Nov 30, 2026
-- [ ] #242 Carr, Colorado (1971): cause of death still open (Justia opinion unreachable; not found). Checked Nov 30, 2026
+- [ ] #242 Carr, Colorado (1971): The Colorado Supreme Court documented two gunshot wounds and signs of strangulation. The opinion does not give a medical conclusion about which injuries caused death.
 - [x] #244 Marion, Virginia (1983): cause_of_death filled from court/news sources
 - [x] #258 Mount Airy, North Carolina (1978): cause_of_death filled from court/news sources
 - [ ] #259 Raymond, Wisconsin (1990): cause of death still open (not found in public sources). Checked Nov 30, 2026
@@ -171,18 +171,18 @@ Lower priority; often never published. Fill when a source turns up.
 - [x] #266 McCook, Nebraska (1973): cause_of_death filled from court/news sources
 - [x] #268 Machiasport, Maine (1989): cause_of_death filled from court/news sources
 - [x] #269 Magnolia, Arkansas (1977): cause_of_death filled from court/news sources
-- [ ] #272 Elizabeth, West Virginia (1980): cause_of_death
+- [x] #272 Elizabeth, West Virginia (1980): Cause of death filled (Gunshot wound to the forehead).
 - [x] #274 Hill City, South Dakota (1993): cause_of_death filled (shot)
-- [ ] #290 Wellington, Kansas (1992): cause_of_death
-- [ ] #291 Hillsdale, Wyoming (1985): cause_of_death
-- [ ] #316 Cochranton, Pennsylvania (2012): cause_of_death
-- [ ] #318 Tillamook, Oregon (2002): cause_of_death
+- [x] #290 Wellington, Kansas (1992): Cause of death filled (Gunshot wound to the head).
+- [x] #291 Hillsdale, Wyoming (1985): Cause of death filled (Multiple stab wounds to the chest and upper abdomen).
+- [x] #316 Cochranton, Pennsylvania (2012): Cause of death filled (Suffocation from dirt in the airway).
+- [x] #318 Tillamook, Oregon (2002): Cause of death filled (Alexis Morris: stab wounds; Renee Morris, Bryant Morris and Jonathan Morris: gunshot wounds).
 - [ ] #328 Barkhamsted, Connecticut (1965): cause_of_death
 - [ ] #337 Cynthiana, Indiana (2000): cause_of_death
-- [ ] #344 Oconomowoc, Wisconsin (1982): cause_of_death
-- [ ] #413 Pittsfield, Massachusetts (2011): cause_of_death
-- [ ] #416 North Canton, Ohio (2008): cause_of_death
-- [ ] #417 Hazelton, Idaho (1998): cause_of_death
+- [ ] #344 Oconomowoc, Wisconsin (1982): Contemporary coverage confirmed Beletsky’s age and the Sep 22 discovery date. The days of trial coverage checked did not establish the medical cause.
+- [ ] #413 Pittsfield, Massachusetts (2011): The Massachusetts Supreme Judicial Court confirmed gunshot and stab wounds for all three victims. The precise medical causes remain open.
+- [x] #416 North Canton, Ohio (2008): Cause of death filled (Manual strangulation and blunt-force trauma).
+- [x] #417 Hazelton, Idaho (1998): Cause of death filled (Gunshot wounds), per the Times-News report quoting the coroner.
 - [ ] #421 Starke, Florida (1985): cause_of_death
 - [ ] #440 Airdrie, Alberta, Canada (2014): cause_of_death
 - [ ] #441 Fillmore, Utah (1985): cause_of_death
