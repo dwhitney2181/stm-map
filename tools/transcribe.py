@@ -54,7 +54,7 @@ WEAK = re.compile(r"^(turkey|turkeys|chicken|chickens|crane|cranes|robin|robins|
                   r"cardinal|cardinals|eagle|eagles|hawk|hawks|falcon|falcons|raven|ravens|"
                   r"duck|ducks|goose|swan|swans|hen|hens|crow|crows|loon|loons|oriole|orioles)$", re.I)
 HIT_COLS = ["episode", "guid", "bit", "time", "word", "weak", "context"]
-DONE_COLS = ["episode", "guid", "model", "audio_minutes", "hits", "transcribed"]
+DONE_COLS = ["episode", "guid", "model", "audio_minutes", "hits", "transcribed", "audio"]
 
 
 def hms(sec):
@@ -185,8 +185,11 @@ def merge(indir):
     hits = [h for h in hits if h["guid"] not in new_guids]  # a re-run replaces old hits
     for path in sorted(glob.glob(os.path.join(indir, "**", "hits-*.csv"), recursive=True)):
         hits += read_csv(path)
+    audio = {it["guid"]: it["url"] for it in feed_items()}
     for row in list(done.values()) + hits:  # renumber from the latest build
         row["episode"] = nums.get(row["guid"], row["episode"])
+    for row in done.values():  # for the review page's player (mentions.html)
+        row["audio"] = audio.get(row["guid"], row.get("audio", ""))
     key = lambda r: (int(r["episode"]) if str(r["episode"]).isdigit() else 10 ** 6, r.get("time", ""))
     write_csv(DONE, DONE_COLS, sorted(done.values(), key=key))
     write_csv(HITS, HIT_COLS, sorted(hits, key=key))

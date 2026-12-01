@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Running bits · STMurder Map</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23d9483b' stroke='%230e1013' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0e1013; --panel: #15181d; --panel-2: #1b1f26; --ink: #ebe7df; --muted: #9298a2;
+    --line: #2a2f38; --red: #d9483b; --gold: #e9b931; --green: #5bb37a;
+    --font-type: "Special Elite", "Courier New", monospace;
+    --font-body: "Public Sans", system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.5 var(--font-body); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); padding: 12px 18px; }
+  h1 { font: 22px/1.2 var(--font-type); margin: 0 0 2px; letter-spacing: .04em; }
+  h1 span { color: var(--red); }
+  .sub { color: var(--muted); font-size: 12.5px; margin: 0 0 10px; }
+  .sub a { color: var(--gold); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .chip { padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); background: transparent;
+          color: var(--muted); cursor: pointer; font: 12.5px var(--font-body); }
+  .chip[aria-pressed="true"] { color: #15181d; background: var(--ink); border-color: var(--ink); }
+  .chip small { opacity: .7; }
+  label.tog { display: flex; gap: 6px; align-items: center; color: var(--muted); font-size: 12.5px; cursor: pointer; }
+  select, input[type=search] { background: var(--panel-2); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 6px 9px; font: 13px var(--font-body); }
+  input[type=search] { width: 200px; }
+  .status { color: var(--muted); font-size: 12px; margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .status button { background: none; border: 0; color: var(--gold); cursor: pointer; padding: 0; font: 12px var(--font-body); }
+  main { max-width: 900px; margin: 0 auto; padding: 14px 18px 60px; display: grid; gap: 12px; }
+  .ep { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .ep.ok { border-color: rgba(91,179,122,.55); }
+  .ep.no { opacity: .55; }
+  .ep-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .num { font: 16px var(--font-type); color: var(--muted); }
+  .title { font-weight: 600; font-size: 15px; }
+  .where { color: var(--muted); font-size: 12.5px; }
+  .logged { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: rgba(233,185,49,.15); color: var(--gold); }
+  .verdict { margin-left: auto; display: flex; gap: 6px; }
+  .verdict button { font-size: 12px; padding: 3px 9px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel-2); color: var(--muted); cursor: pointer; }
+  .verdict button.on.y { background: var(--green); color: #0e1013; border-color: var(--green); }
+  .verdict button.on.n { background: #4a3030; color: var(--ink); border-color: #4a3030; }
+  ul.hits { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 3px; }
+  .hit { display: grid; grid-template-columns: 74px 1fr; gap: 10px; align-items: baseline; }
+  .hit button.t { font: 12.5px var(--font-type); color: var(--gold); background: none; border: 0; cursor: pointer; text-align: left; padding: 0; }
+  .hit .ctx { color: #cfcac0; }
+  .hit .ctx b { color: var(--ink); background: rgba(217,72,59,.25); padding: 0 2px; border-radius: 3px; font-weight: 600; }
+  .hit.weak .ctx { color: var(--muted); }
+  .more { background: none; border: 0; color: var(--gold); cursor: pointer; padding: 4px 0 0; font-size: 12px; }
+  audio { width: 100%; margin-top: 8px; height: 34px; }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  .note { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>STMURDER <span>MAP</span> · running bits</h1>
+  <p class="sub">Moments a computer transcription flagged. It mishears things, so give each one a listen before logging it.
+    Timestamps can drift a minute or two because of ads. <a href="./">Back to the map</a></p>
+  <div class="row" id="bits" role="group" aria-label="Running bit"></div>
+  <div class="row" style="margin-top:8px">
+    <label class="tog"><input type="checkbox" id="weak"> Include weak matches (food, names, sayings)</label>
+    <select id="show" aria-label="Which episodes">
+      <option value="todo">Not reviewed yet</option>
+      <option value="all">All episodes</option>
+      <option value="yes">Confirmed</option>
+      <option value="no">Ruled out</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="num">By episode</option>
+      <option value="most">Most mentions first</option>
+    </select>
+    <input type="search" id="q" placeholder="Filter words…" aria-label="Filter words">
+  </div>
+  <div class="status"><span id="count">Loading…</span><span id="conf"></span></div>
+</header>
+<main id="list"></main>
+<script>
+(() => {
+  const BITS = { birds: "🐦 Birds", meth: "Meth", jr: "A Jr.", hava: "Hava Nagila" };
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const store = {
+    get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  };
+  const state = { bit: store.get("rb-bit", "birds"), weak: false, show: "todo", sort: "num", q: "",
+                  verdict: store.get("rb-verdict", {}), open: new Set() };
+  let eps = new Map(), byEp = new Map(), audio = new Map(), transcribed = 0;
+
+  function parseCSV(text) {
+    const rows = []; let row = [], cell = "", q = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === ",") { row.push(cell); cell = ""; }
+      else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+      else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    const [head, ...body] = rows;
+    return body.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ""])));
+  }
+  const secs = (t) => t.split(":").reduce((a, v) => a * 60 + +v, 0);
+  const vkey = (n) => `${state.bit}:${n}`;
+
+  Promise.all([
+    fetch("data/mentions/mentions.csv").then((r) => r.text()),
+    fetch("data/mentions/transcribed.csv").then((r) => r.text()),
+    fetch("data/episodes.json").then((r) => r.json()),
+  ]).then(([m, t, e]) => {
+    for (const ep of e.episodes) eps.set(String(ep.n), ep);
+    const done = parseCSV(t); transcribed = done.length;
+    for (const d of done) audio.set(String(d.episode), d.audio);
+    const seen = new Set();
+    for (const h of parseCSV(m)) {
+      const k = `${h.episode}|${h.bit}|${h.time}|${h.word}|${h.context}`;
+      if (seen.has(k)) continue; seen.add(k);
+      if (!byEp.has(h.episode)) byEp.set(h.episode, []);
+      byEp.get(h.episode).push(h);
+    }
+    buildChips(); render();
+  }).catch((err) => { $("#count").textContent = "Couldn't load the mentions: " + err; });
+
+  function buildChips() {
+    const counts = {};
+    for (const hits of byEp.values()) for (const b of new Set(hits.filter((h) => !h.weak).map((h) => h.bit))) counts[b] = (counts[b] || 0) + 1;
+    $("#bits").innerHTML = Object.entries(BITS).map(([k, label]) =>
+      `<button class="chip" data-bit="${k}" aria-pressed="${k === state.bit}">${label} <small>${counts[k] || 0}</small></button>`).join("");
+  }
+
+  function hitsFor(n) {
+    const q = state.q;
+    return (byEp.get(n) || []).filter((h) => h.bit === state.bit && (state.weak || !h.weak) &&
+      (!q || h.word.includes(q) || h.context.toLowerCase().includes(q)));
+  }
+  const loggedVal = (ep) => ep && ({ birds: ep.birds, meth: ep.meth, jr: ep.jr, hava: ep.hava })[state.bit];
+
+  function render() {
+    let rows = [...byEp.keys()].map((n) => ({ n, hits: hitsFor(n) })).filter((r) => r.hits.length);
+    rows = rows.filter((r) => {
+      const v = state.verdict[vkey(r.n)];
+      return state.show === "all" || (state.show === "todo" ? !v : v === state.show);
+    });
+    rows.sort((a, b) => state.sort === "most" ? b.hits.length - a.hits.length || a.n - b.n : a.n - b.n);
+    $("#count").textContent = `${rows.length} episode${rows.length === 1 ? "" : "s"} with ${BITS[state.bit].replace(/^\S+ /, "").toLowerCase()} mentions · ` +
+      `${transcribed} of ${eps.size} episodes transcribed so far`;
+    const yes = Object.entries(state.verdict).filter(([k, v]) => k.startsWith(state.bit + ":") && v === "yes").map(([k]) => +k.split(":")[1]).sort((a, b) => a - b);
+    $("#conf").innerHTML = yes.length ? `Confirmed: ${yes.join(", ")} <button id="copy">Copy</button>` : "";
+    $("#list").innerHTML = rows.length ? rows.map(card).join("") :
+      `<div class="empty">Nothing here. ${state.show === "todo" ? "Everything's been reviewed, or try including weak matches." : ""}</div>`;
+  }
+
+  function card({ n, hits }) {
+    const ep = eps.get(n) || {};
+    const v = state.verdict[vkey(n)];
+    const lv = loggedVal(ep);
+    const all = state.open.has(n);
+    const shown = all ? hits : hits.slice(0, 6);
+    const place = [ep.town, ep.st || ep.region].filter(Boolean).join(", ");
+    return `<section class="ep${v === "yes" ? " ok" : v === "no" ? " no" : ""}" data-n="${n}">
+      <div class="ep-head"><span class="num">#${esc(n)}</span><span class="title">${esc(ep.title || "")}</span>
+        <span class="where">${esc(place)}</span>
+        ${lv === true ? '<span class="logged">In your sheet: yes</span>' : lv === false ? '<span class="logged">In your sheet: no</span>' : ""}
+        <span class="verdict"><button class="y${v === "yes" ? " on" : ""}" data-v="yes">✓ Confirmed</button><button class="n${v === "no" ? " on" : ""}" data-v="no">✗ Nope</button></span></div>
+      <ul class="hits">${shown.map((h) => {
+        const ctx = esc(h.context).replace(new RegExp(`\\b(${h.word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})\\b`, "i"), "<b>$1</b>");
+        return `<li class="hit${h.weak ? " weak" : ""}"><button class="t" data-t="${secs(h.time)}">▶ ${esc(h.time)}</button><span class="ctx">${ctx}</span></li>`;
+      }).join("")}</ul>
+      ${hits.length > 6 ? `<button class="more">${all ? "Show fewer" : `Show all ${hits.length}`}</button>` : ""}
+    </section>`;
+  }
+
+  function play(sec, cardEl) {
+    const n = cardEl.dataset.n, src = audio.get(n);
+    if (!src) return;
+    document.querySelectorAll("audio").forEach((a) => { if (a.parentElement !== cardEl) { a.pause(); a.remove(); } });
+    let a = cardEl.querySelector("audio");
+    if (!a) {
+      a = document.createElement("audio"); a.controls = true; a.preload = "metadata"; a.src = src;
+      cardEl.appendChild(a);
+    }
+    const go = () => { a.currentTime = Math.max(0, sec - 10); a.play(); };  // start 10 s early for context
+    a.readyState >= 1 ? go() : a.addEventListener("loadedmetadata", go, { once: true });
+  }
+
+  document.addEventListener("click", (ev) => {
+    const t = ev.target;
+    const cardEl = t.closest(".ep");
+    if (t.matches(".chip")) { state.bit = t.dataset.bit; store.set("rb-bit", state.bit); buildChips(); render(); }
+    else if (t.matches("button.t")) play(+t.dataset.t, cardEl);
+    else if (t.matches(".verdict button")) {
+      const k = vkey(cardEl.dataset.n);
+      state.verdict[k] === t.dataset.v ? delete state.verdict[k] : (state.verdict[k] = t.dataset.v);
+      store.set("rb-verdict", state.verdict); render();
+    } else if (t.matches(".more")) {
+      const n = cardEl.dataset.n; state.open.has(n) ? state.open.delete(n) : state.open.add(n); render();
+    } else if (t.id === "copy") {
+      navigator.clipboard?.writeText($("#conf").textContent.replace(/^Confirmed: |\s*Copy$/g, ""));
+      t.textContent = "Copied";
+    }
+  });
+  $("#weak").addEventListener("change", (e) => { state.weak = e.target.checked; render(); });
+  $("#show").addEventListener("change", (e) => { state.show = e.target.value; render(); });
+  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  let qt; $("#q").addEventListener("input", (e) => { clearTimeout(qt); qt = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render(); }, 150); });
+})();
+</script>
+</body>
+</html>
