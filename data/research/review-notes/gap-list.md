@@ -197,7 +197,7 @@ Lower priority; often never published. Fill when a source turns up.
 - [ ] #483 Phillips, Wisconsin (1988): The Wausau Daily Herald confirmed Lenz’s age and the plea date. The precise medical cause remains open.
 - [x] #486 Long Branch, New Jersey (1982): Cause of death filled (Massive hemorrhage from multiple stab wounds to the chest).
 - [ ] #487 Radford, Virginia (1980): The Virginia appellate opinion and contemporary verdict coverage give no medical cause. Hall’s remains were not recovered.
-- [ ] #491 Kalamazoo Township, Michigan (1972): The Kalamazoo Gazette trial report confirms Howk died of stab wounds. The other four deaths still need comparable sourcing.
+- [ ] #491 Kalamazoo Township, Michigan (1972): Causes filled for Howk (stab wounds), Smock (gunshot) and Clark (ligature strangulation); Bidstrup's and Fearnow's remain open.
 - [x] #497 Bridgeport, Pennsylvania (2005): Cause of death filled (Stab wounds (all four victims)).
 - [x] #505 Libertyville, Illinois (1980): Cause of death filled (Shotgun wounds (both victims)).
 - [x] #507 Chuluota, Florida (2019): Cause of death filled (Gunshot wounds (all three victims)).
