@@ -24,6 +24,7 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 
 - Episodes 1–756 are researched and merged (ChatGPT: batches 01–28; Claude: 29–31, QA'd by ChatGPT). Check `data/research/review-notes/` for open gaps.
 - **New episodes (757 on): ChatGPT, weekly.** See "Weekly new episodes" below.
+- **Content warnings: ChatGPT**, after the current gap research. See "Content warnings" below.
 - Claude reviews and merges every research pull request.
 - Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
 - `batches.csv` on `main` is the source of truth. Re-read it before starting each batch.
@@ -53,6 +54,35 @@ Once a batch is `merged`, the assistant who didn't research it can verify it on 
 - Set `checked_by` to yourself on each row you confirmed against its sources.
 - If something disagrees, don't change the value. Add `QA: <what's wrong, with a source URL>` to that row's `notes`.
 - Only `checked_by` and `notes` change in a QA pull request.
+
+## Content warnings
+
+The map flags content some listeners want to avoid, and lets them hide those episodes. Every episode is a murder, so only these labels are used:
+
+| Key | Use when |
+|---|---|
+| `child` | A victim (killed or harmed) was under 18 |
+| `sexual` | Rape, sexual assault or sexual abuse is part of the case, including alleged |
+| `gore` | Torture, dismemberment, mutilation, decapitation or cannibalism |
+| `suicide` | Anyone in the case died by suicide or attempted it, including a murder-suicide (not a murder staged to look like one) |
+| `animal` | Animals were deliberately killed or hurt as part of the story |
+| `hate` | A source says the killing was motivated by race, religion, sexuality or a similar trait |
+
+The build already adds some tags on its own: `child` from victims' ages in the research, and `sexual`, `gore`, `suicide` and `hate` from wording in the shown case fields. Those episodes still show "full review pending" until someone reviews them.
+
+**Reviewing** means adding one row per episode to `data/research/content-warnings.csv`:
+
+```
+episode,warnings,reviewed_by,notes,updated
+526,gore,chatgpt,,2026-12-01
+12,,chatgpt,,2026-12-01
+88,-suicide,chatgpt,Staged to look like a suicide; no one died by suicide.,2026-12-01
+```
+
+- `warnings`: the keys that apply, separated by spaces. Leave it blank if none apply; a row with no warnings still marks the episode as reviewed. To remove a wrong automatic tag, write it with a minus (`-suicide`) and say why in `notes`.
+- Tag from the row's research sources or the show's own summary in `worklist.csv`. When a case plainly involves one of these but the sources are thin, tag it anyway and say why in `notes`: a missing warning costs more than an extra one.
+- Change only `content-warnings.csv`. Branch `chatgpt/content-warnings-X-Y`, at most 100 episodes per pull request, titled `Content warnings: episodes X–Y`. Start at episode 1 and work up.
+- Weekly research should add a row here for each new episode too, in the same pull request.
 
 ## Schema
 

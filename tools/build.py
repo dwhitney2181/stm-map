@@ -24,6 +24,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
+import content_warnings  # tools/content_warnings.py
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RAW = os.path.join(ROOT, "data", "raw")
 OUT = os.path.join(ROOT, "data", "episodes.json")
@@ -582,6 +584,7 @@ def main(argv):
 
     feed, fan, mine = read_feed(), read_fan_sheet(), read_my_log()
     research, towns = read_research(), read_towns()
+    cw_reviewed = content_warnings.read_reviewed()
     print(f"sources: feed {len(feed)} items, fan sheet {len(fan)} episodes, "
           f"my log {len(mine)} episodes")
 
@@ -676,6 +679,11 @@ def main(argv):
             "song": mm.get("song"),
             "src": src + (["research"] if r else []),
         }
+        cw, cw_ok = content_warnings.tags_for(n, case, cw_reviewed)
+        if cw:
+            ep["cw"] = cw
+        if cw_ok:
+            ep["cw_ok"] = True
         if m and m["birds"] is not None:
             ep["birds"] = m["birds"]
         if is_unsolved(case.get("criminals"), r.get("notes")):

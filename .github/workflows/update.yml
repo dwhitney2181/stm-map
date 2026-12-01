@@ -14,6 +14,7 @@ on:
       - "tools/**"
       - "data/location_overrides.json"
       - "data/research/batch-*.csv"
+      - "data/research/content-warnings.csv"
       - ".github/workflows/update.yml"
 
 permissions:

@@ -6,6 +6,7 @@ An interactive map of every Small Town Murder episode, served by GitHub Pages at
 - `tools/fetch_sources.py` downloads the show's RSS feed, the old fan spreadsheet and Desmond's Google Sheet (tab "STM", gid 0) into `data/raw/`. `tools/build.py` merges them with `data/research/batch-*.csv` into `data/episodes.json`, `data/research/worklist.csv` and `data/case_details.csv`. `index.html` is the whole site.
 - Per field, the map uses Desmond's sheet first, then research, then the fan sheet. Never copy research into Desmond's sheet: his cells override the map, so a copy there would freeze old values. His sheet's "Case details (live)" tab reads `data/case_details.csv` on its own.
 - The "Update the map" Action runs weekly and on pushes that touch `tools/`, research batch files or overrides. It fetches, geocodes, rebuilds and commits the generated files. "Check research" runs the validator on PRs and pushes.
+- Content warnings: labels and auto-tagging live in `tools/content_warnings.py`; reviewed tags in `data/research/content-warnings.csv` (rules in RESEARCH.md). Review those PRs like research PRs: validator passes, only that file changes, spot-check a few tags.
 - The map shows no source labels and no references to Desmond or the fan sheet, and no killers' photos (he asked; the answer was no).
 
 ## Working in this environment
@@ -23,7 +24,7 @@ An interactive map of every Small Town Murder episode, served by GitHub Pages at
 
 ## Weekly review (scheduled, Sunday 6 am Utah)
 ChatGPT researches each week's two new episodes at 4 am Sunday (`chatgpt/weekly-YYYY-MM-DD`, see RESEARCH.md). The scheduled review follows "Reviewing a ChatGPT pull request" above, with these differences:
-- A weekly PR may add rows only for episodes above 756 that weren't researched before, in their own `batch-NN.csv`. Existing rows must be unchanged.
+- A weekly PR may add rows only for episodes above 756 that weren't researched before, in their own `batch-NN.csv`, plus those episodes' rows in `content-warnings.csv`. Existing rows must be unchanged.
 - Spot-check every new row (there are only two or so). Merge if the check passes and the spot-checks hold up; minor style issues go in review notes. Otherwise don't merge: write the fix list in `data/research/review-notes/batch-NN.md` and push it.
 - When a batch reaches its 25th episode, add the next batch to `batches.csv` (`NN,X-Y,chatgpt,in-progress,weekly research by chatgpt`) and set the full one to `merged`.
 - Nobody is watching the run. If there's no PR, or a step is refused, stop and report rather than working around it. Don't delete branches.

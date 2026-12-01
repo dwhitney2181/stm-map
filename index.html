@@ -97,6 +97,13 @@
   .ep .w { color: var(--muted); font-size: 12.5px; display: flex; gap: 6px; align-items: center; }
   .ep .w .dot { width: 7px; height: 7px; border-radius: 50%; flex: none; }
   .ep .nopin { font-size: 11px; color: var(--slate); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  .ep .cwmark { color: #e0a23a; font-size: 12px; cursor: help; }
+  details.cwf { font-size: 12.5px; color: var(--muted); }
+  details.cwf summary { cursor: pointer; }
+  details.cwf summary b { color: var(--gold); font-weight: 600; }
+  .cwf-body { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin-top: 8px; }
+  .cwf-body p { grid-column: 1 / -1; margin: 0 0 2px; }
+  .cwf-body label { display: flex; gap: 6px; align-items: center; cursor: pointer; color: var(--ink); }
   .empty { padding: 30px 18px; color: var(--muted); text-align: center; }
 
   /* ---------- stats ---------- */
@@ -168,6 +175,10 @@
   .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: #5e5440; font-size: 12.5px; margin-top: 4px; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
   .tag { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; background: rgba(42,36,25,.1); }
+  .cw-line { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 12px 0 0; font-size: 12px; color: #6f2a14; }
+  .cw-line b { font: 12px/1.2 var(--font-type); letter-spacing: .08em; text-transform: uppercase; }
+  .tag.cw { background: rgba(179,38,30,.14); color: #7a1d16; font-weight: 600; }
+  .cw-pending { font-style: italic; color: #6f6550; }
   .tag.gold { background: #e9b931; color: #2a2419; font-weight: 600; }
   .sec { margin-top: 18px; }
   .sec h3 {
@@ -254,6 +265,10 @@
         <button class="chip" data-f="express" aria-pressed="false">Express</button>
         <button class="chip" data-f="spoil" aria-pressed="false" title="Blur victims, killers and outcomes until you click">Hide spoilers</button>
       </div>
+      <details class="cwf" id="cwf">
+        <summary>Content filters<b id="cwf-n"></b></summary>
+        <div class="cwf-body" id="cwf-body"><p>Hide episodes with:</p></div>
+      </details>
       <div class="result-line"><span id="count">Loading…</span><button class="linkish" id="reset" hidden>Clear filters</button></div>
     </div>
     <div id="list" role="list"></div>
@@ -287,6 +302,11 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch {} },
   };
 
+  // Content warnings (labels match tools/content_warnings.py)
+  const CW = { child: "Child victim", sexual: "Sexual violence", gore: "Torture or mutilation",
+               suicide: "Suicide", animal: "Animal cruelty", hate: "Hate crime" };
+  const cwHide = new Set((store.get("stm-cw-hide") || "").split(",").filter((k) => k in CW || k === "unreviewed"));
+  const cwHidden = (e) => (e.cw || []).some((k) => cwHide.has(k)) || (cwHide.has("unreviewed") && !e.cw_ok);
   const hasCase = (e) => !!(e.case && (e.case.victims || e.case.criminals));
   const tier = (e) => (hasCase(e) ? "full" : "thin");
   const executed = (e) => /\bexecuted\b/i.test((e.case && e.case.sentence) || "");
@@ -391,6 +411,7 @@
     if (f.has("meth") && !e.meth) return false;
     if (f.has("express") && !e.express) return false;
     if (state.region && e.region !== state.region) return false;
+    if (cwHidden(e)) return false;
     if (state.q) {
       const words = state.q.split(/\s+/).filter(Boolean);
       if (!words.every((w) => e.hay.includes(w))) return false;
@@ -416,7 +437,8 @@
     const active = state.filters.size - (state.filters.has("spoil") ? 1 : 0) + (state.q ? 1 : 0) + (state.region ? 1 : 0);
     $("#reset").hidden = active === 0;
     const off = shown.length - onMap.length;
-    $("#count").textContent = `${shown.length.toLocaleString()} episode${shown.length === 1 ? "" : "s"}` + (off ? ` · ${off} not pinned` : "");
+    $("#count").textContent = `${shown.length.toLocaleString()} episode${shown.length === 1 ? "" : "s"}` + (off ? ` · ${off} not pinned` : "") +
+      (cwHide.size ? ` · ${state.eps.filter(cwHidden).length} hidden by content filters` : "");
 
     const list = $("#list");
     if (!shown.length) {
@@ -427,7 +449,8 @@
         `<span class="num">#${e.n}${e.est ? "?" : ""}</span>` +
         `<span class="t">${esc(e.title)}</span>` +
         `<span class="w"><span class="dot" style="background:${COLORS[tier(e)]}"></span>${esc(place(e) || "Location unknown")}${year(e) ? " · " + year(e) : ""}` +
-        `${markers.has(e.n) ? "" : ' <span class="nopin">no pin</span>'}</span></button>`).join("");
+        `${markers.has(e.n) ? "" : ' <span class="nopin">no pin</span>'}` +
+        `${e.cw ? ` <span class="cwmark" title="Content warning: ${esc(e.cw.map((k) => CW[k]).join(", "))}">⚠</span>` : ""}</span></button>`).join("");
     }
 
     if (fit && onMap.length) {
@@ -481,6 +504,32 @@
   }
 
 
+  function cwHTML(e) {
+    const tags = (e.cw || []).map((k) => `<span class="tag cw">${esc(CW[k])}</span>`).join("");
+    if (!tags) return e.cw_ok ? "" : `<div class="cw-line"><span class="cw-pending">Content warnings not reviewed yet</span></div>`;
+    return `<div class="cw-line"><b>⚠ Content warning</b>${tags}` +
+      (e.cw_ok ? "" : `<span class="cw-pending">· full review pending</span>`) + `</div>`;
+  }
+
+  // Content filter checkboxes; the choice is remembered on this device.
+  {
+    const body = $("#cwf-body");
+    for (const [k, label] of [...Object.entries(CW), ["unreviewed", "Not reviewed yet"]]) {
+      body.insertAdjacentHTML("beforeend",
+        `<label><input type="checkbox" data-cw="${k}"${cwHide.has(k) ? " checked" : ""}> ${esc(label)}</label>`);
+    }
+    const count = () => { $("#cwf-n").textContent = cwHide.size ? ` (${cwHide.size} on)` : ""; };
+    count();
+    body.addEventListener("change", (ev) => {
+      const k = ev.target.dataset.cw;
+      if (!k) return;
+      ev.target.checked ? cwHide.add(k) : cwHide.delete(k);
+      store.set("stm-cw-hide", [...cwHide].join(","));
+      count();
+      render(false);
+    });
+  }
+
   function caseHTML(e) {
     const c = e.case || {};
     const tags = [];
@@ -503,7 +552,7 @@
       `<div class="stamp${e.est ? " est" : ""}" title="${e.est ? "Number estimated from release order" : ""}">No. ${e.n}${e.est ? "?" : ""}</div>` +
       `<h2>${esc(e.title)}</h2>` +
       `<div class="where">${esc([e.town, e.region].filter(Boolean).join(", ") || "Location unknown")}</div>` +
-      `<div class="meta">${meta}</div>` +
+      `<div class="meta">${meta}</div>` + cwHTML(e) +
       (tags.length ? `<div class="tags">${tags.join("")}</div>` : "");
 
     const blurb = (e.summary ? `<p class="blurb">${esc(e.summary)}</p>` : "") + (e.along ? `<p class="along">${esc(e.along)}</p>` : "");

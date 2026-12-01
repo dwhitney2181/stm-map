@@ -12,6 +12,8 @@ import os
 import re
 import sys
 
+import content_warnings as cwmod  # tools/content_warnings.py
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RES = os.path.join(ROOT, "data", "research")
 COLS = ["episode", "crime_date", "victims", "cause_of_death", "criminals", "charge",
@@ -54,7 +56,7 @@ def main():
     seen = {}
     for path in sorted(glob.glob(os.path.join(RES, "*.csv"))):
         name = os.path.basename(path)
-        if name in ("batches.csv", "worklist.csv"):
+        if name in ("batches.csv", "worklist.csv", "content-warnings.csv"):
             continue
         m = re.fullmatch(r"batch-(\d{2})\.csv", name)
         if not m:
@@ -128,6 +130,36 @@ def main():
         print(f"::warning title=Research check::{w}" if gha else f"warning: {w}")
     for e in errors:
         print(f"::error title=Research check::{e}" if gha else f"ERROR: {e}")
+    # content-warnings.csv (RESEARCH.md, "Content warnings")
+    cw_seen = set()
+    try:
+        with open(cwmod.FILE, newline="", encoding="utf-8-sig") as f:
+            reader = csv.DictReader(f)
+            if reader.fieldnames != cwmod.COLS:
+                err(f"content-warnings.csv: header must be exactly: {','.join(cwmod.COLS)}")
+            for row in reader:
+                ep = (row.get("episode") or "").strip()
+                where = f"content-warnings.csv episode {ep or '?'}"
+                if not ep.isdigit():
+                    err(f"{where}: episode must be a number")
+                    continue
+                if int(ep) in cw_seen:
+                    err(f"{where}: listed twice")
+                cw_seen.add(int(ep))
+                if known and int(ep) not in known:
+                    err(f"{where}: no such episode on the map")
+                add, remove = cwmod.parse(row.get("warnings"))
+                bad = sorted((add | remove) - set(cwmod.LABELS))
+                if bad:
+                    err(f"{where}: unknown warning(s) {bad}; use {list(cwmod.LABELS)}")
+                if (row.get("reviewed_by") or "").strip() not in WHO:
+                    err(f"{where}: reviewed_by must be one of {sorted(WHO)}")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", (row.get("updated") or "").strip()):
+                    err(f"{where}: updated must be YYYY-MM-DD")
+    except OSError:
+        pass
+
+    print(f"{len(cw_seen)} content-warning reviews checked")
     print(f"{len(seen)} researched episodes checked, {len(errors)} errors, {len(warnings)} warnings")
     return 1 if errors else 0
 
