@@ -165,7 +165,7 @@ Lower priority; often never published. Fill when a source turns up.
 - [ ] #242 Carr, Colorado (1971): The Colorado Supreme Court documented two gunshot wounds and signs of strangulation. The opinion does not give a medical conclusion about which injuries caused death. A follow-up Newspapers.com search found no autopsy account able to resolve which injury caused death.
 - [x] #244 Marion, Virginia (1983): cause_of_death filled from court/news sources
 - [x] #258 Mount Airy, North Carolina (1978): cause_of_death filled from court/news sources
-- [ ] #259 Raymond, Wisconsin (1990): The Seventh Circuit documented possible bullet fragments in the skull and Dressler’s account. An attributed medical determination remains open.
+- [x] #259 Raymond, Wisconsin (1990): The Milwaukee Journal (Jul 31, 1991, p. B3) attributes the fatal gunshot wound to the back of the head to the trial judge. The Journal Times (Aug 3, 1991, p. 2) corroborates where Madden was shot.
 - [x] #262 Kihei, Hawaii (1993): Cause of death filled (Marjorie E. Deeble: strangulation; Muriel E. Delbecq: strangulation).
 - [ ] #265 Tellico Plains, Tennessee (1978): The Woodson autopsy was most consistent with asphyxia or suffocation. The pathologist did not establish an exact cause. Clowers’s medical cause also remains open.
 - [x] #266 McCook, Nebraska (1973): cause_of_death filled from court/news sources
