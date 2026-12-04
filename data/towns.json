@@ -3606,6 +3606,34 @@
 "title": "Depoy, Kentucky",
 "url": "https://en.wikipedia.org/wiki/Depoy%2C_Kentucky"
 },
+"Derry|New Hampshire": {
+"census": {
+"1830": 2178,
+"1840": 2034,
+"1850": 1850,
+"1860": 1995,
+"1870": 1809,
+"1880": 2140,
+"1890": 2604,
+"1900": 3583,
+"1910": 5123,
+"1920": 5382,
+"1930": 5131,
+"1940": 5400,
+"1950": 5826,
+"1960": 6987,
+"1970": 11712,
+"1980": 18875,
+"1990": 29603,
+"2000": 34021,
+"2010": 33109,
+"2020": 34317
+},
+"census_checked": "2026-12-04T15:22:10+00:00",
+"extract": "Derry is a town in Rockingham County, New Hampshire, United States. The population was 34,317 at the 2020 census. Although it is a town and not a city, Derry is the most populous community in Rockingham County and the 4th most populous in the state.",
+"title": "Derry, New Hampshire",
+"url": "https://en.wikipedia.org/wiki/Derry%2C_New_Hampshire"
+},
 "Dewey|Oklahoma": {
 "census": {
 "1910": 1344,
