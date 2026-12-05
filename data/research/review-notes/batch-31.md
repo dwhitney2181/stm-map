@@ -22,3 +22,7 @@ Still open: #756 cause of death.
 ## Source quotations by ChatGPT (PR #51, merged Nov 29, 2026)
 
 Applied from the quoted Steamboat Radio line, QA note deleted: #751 Coit's June 2026 commutation request. Outcome still unreported.
+
+## Weekly PR #74 (#757), merged Dec 5, 2026
+- Spot-checked against AP/CBS/encyclopedia coverage: ages, sentences and pleas hold up.
+- The PR had no `content-warnings.csv` row; Claude added #757 (`child sexual`). Weekly PRs must add a warnings row for each new episode (RESEARCH.md, "Content warnings").
