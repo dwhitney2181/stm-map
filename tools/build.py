@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 import content_warnings  # tools/content_warnings.py
+import scenes  # tools/scenes.py
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RAW = os.path.join(ROOT, "data", "raw")
@@ -495,6 +496,8 @@ class Geocoder:
             town = k.split("|")[0]
             county = (v.get("osm", "").split(",")[0].lower().endswith(" county")
                       and "county" not in town)
+            if k.startswith("scene|"):
+                continue
             if "lat" in v and (v.get("kind", "").startswith(BAD_KINDS) or county):
                 del self.cache[k]
 
@@ -523,6 +526,46 @@ class Geocoder:
         if name.endswith(" county") and "county" not in town.lower():
             return False
         return True
+
+    def scene(self, query, near):
+        """A public place near the town (data/research/scenes.csv), or None.
+        Never returns a home: see scenes.public_result."""
+        ck = f"scene|{query}".lower()
+        hit = self.cache.get(ck)
+        if hit and "lat" in hit:
+            return hit if scenes.km(near["lat"], near["lon"], hit["lat"], hit["lon"]) <= scenes.MAX_KM else None
+        if hit and hit.get("miss"):
+            try:
+                age = time.time() - datetime.fromisoformat(hit["tried"]).timestamp()
+            except (KeyError, ValueError):
+                age = 1e12
+            if age < 30 * 86400:
+                return None
+        if not self.enabled or self.calls >= self.limit:
+            return None
+        d = 0.8  # about 80 km of latitude
+        box = f'{near["lon"] - d * 1.4},{near["lat"] + d},{near["lon"] + d * 1.4},{near["lat"] - d}'
+        res = None
+        try:
+            for f in self._get({"format": "jsonv2", "addressdetails": 1, "limit": 5, "q": query,
+                                "viewbox": box, "bounded": 1}):
+                if scenes.public_result(f) and scenes.km(near["lat"], near["lon"], float(f["lat"]),
+                                                         float(f["lon"])) <= scenes.MAX_KM:
+                    res = f
+                    break
+        except Exception as e:
+            print(f"  scene geocode error for {query}: {e}")
+            return None
+        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        if res:
+            hit = {"lat": round(float(res["lat"]), 5), "lon": round(float(res["lon"]), 5),
+                   "osm": res.get("display_name", "")[:160],
+                   "kind": f'{res.get("category", "")}/{res.get("type", "")}', "tried": now}
+        else:
+            hit = {"miss": True, "tried": now}
+            print(f"  no scene match: {query}")
+        self.cache[ck] = hit
+        return hit if "lat" in hit else None
 
     def lookup(self, town, region, abbr):
         town1 = re.split(r"\s*(?:/|&|\band\b|;)\s*", town)[0].strip()
@@ -601,6 +644,7 @@ def main(argv):
     feed, fan, mine = read_feed(), read_fan_sheet(), read_my_log()
     research, towns = read_research(), read_towns()
     cw_reviewed = content_warnings.read_reviewed()
+    scene_rows = scenes.read()
     print(f"sources: feed {len(feed)} items, fan sheet {len(fan)} episodes, "
           f"my log {len(mine)} episodes")
 
@@ -729,6 +773,24 @@ def main(argv):
                 if loc:
                     ep["town"], ep["region"], ep["st"] = t, r, ab
                     break
+        sc = scene_rows.get(n)
+        if loc and sc and sc["kind"] in ("crime", "body") and sc["label"]:
+            spot = None
+            if sc["lat"] and sc["lon"]:
+                try:
+                    spot = {"lat": round(float(sc["lat"]), 5), "lon": round(float(sc["lon"]), 5)}
+                except ValueError:
+                    spot = None
+                if spot and scenes.km(loc["lat"], loc["lon"], spot["lat"], spot["lon"]) > scenes.MAX_KM:
+                    print(f"  #{n}: scene coordinates are over {scenes.MAX_KM} km from the town; using the town")
+                    spot = None
+            elif sc["query"]:
+                spot = geo.scene(sc["query"], loc)
+            if spot:
+                ep["scene"] = {"kind": sc["kind"], "label": sc["label"]}
+                loc = spot
+        elif sc and sc["kind"] == "home":
+            ep["scene"] = {"kind": "home"}
         if loc:
             ep["lat"], ep["lon"] = loc["lat"], loc["lon"]
         else:

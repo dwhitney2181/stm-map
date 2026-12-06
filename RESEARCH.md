@@ -25,6 +25,7 @@ Episodes are split into batches of 25 (`batch 01` = episodes 1–25, `batch 02` 
 - Episodes 1–756 are researched and merged (ChatGPT: batches 01–28; Claude: 29–31, QA'd by ChatGPT). Check `data/research/review-notes/` for open gaps.
 - **New episodes (757 on): ChatGPT, weekly.** See "Weekly new episodes" below.
 - **Content warnings: ChatGPT**, after the current gap research. See "Content warnings" below.
+- **Scenes: ChatGPT.** Where each episode's pin goes. See "Scenes" below.
 - Claude reviews and merges every research pull request.
 - Some batches already contain pilot rows Claude researched (episodes 6, 48, 363–367, 500, 526). Leave those rows as they are; QA them instead (below).
 - `batches.csv` on `main` is the source of truth. Re-read it before starting each batch.
@@ -83,6 +84,31 @@ episode,warnings,reviewed_by,notes,updated
 - Tag from the row's research sources or the show's own summary in `worklist.csv`. When a case plainly involves one of these but the sources are thin, tag it anyway and say why in `notes`: a missing warning costs more than an extra one.
 - Change only `content-warnings.csv`. Branch `chatgpt/content-warnings-X-Y`, at most 100 episodes per pull request, titled `Content warnings: episodes X–Y`. Start at episode 1 and work up.
 - Weekly research should add a row here for each new episode too, in the same pull request.
+
+## Scenes
+
+Pins sit at the town center unless `data/research/scenes.csv` puts them somewhere better. **Only public places get their own pin. A private home is never pinned, and no address of one is ever written anywhere in this repo.**
+
+| `kind` | Use when | Pin |
+|---|---|---|
+| `crime` | The killing happened at a public place: a road, trail, park, river, lake, field, business, parking lot, school, motel | That place |
+| `body` | The killing was at a home or an unknown place, and the remains were found at a public place | Where the remains were found |
+| `home` | The scene was private property where people live (house, apartment, trailer, farm, ranch, private cabin) and there's no public discovery site | Town center |
+| `unknown` | The sources don't say | Town center |
+
+```
+episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
+758,body,Metolius River trail,"Metolius River Trail, Camp Sherman, Oregon",,,chatgpt,https://...,Remains found by searchers (The Nugget).,2026-12-07
+757,home,,,,,chatgpt,https://...,Killed at the couple's condo.,2026-12-07
+```
+
+- `label`: the place name shown on the map ("Highway 20 east of Sisters", "the Elk Lodge parking lot"). Required for `crime` and `body`.
+- `query`: a search OpenStreetMap can find, usually `place, town or county, state`. The build looks it up and rejects anything that is a house or residential address, or more than 80 km from the town. When a source gives coordinates for the spot (a Wikipedia article, a marker), put them in `lat`/`lon` instead and leave `query` blank.
+- `home` and `unknown` rows leave `label`, `query`, `lat` and `lon` blank. Don't name the street or the address in `notes` either; "the victims' home" is enough.
+- If both the killing and the discovery were in public places, use `crime`. With several victims or places, use the one the episode centers on.
+- Vague is fine: "a ditch along Highway 20 east of town" can be `Highway 20 east of Sisters`. Don't guess a spot the sources don't support; use `unknown`.
+- A business that is also someone's home (a farm stand at the farmhouse, a motel the owner lives in) counts as `home`.
+- Change only `scenes.csv`. Branch `chatgpt/scenes-X-Y`, at most 100 episodes per pull request, titled `Scenes: episodes X–Y`. Start at episode 1. Weekly research adds a row for each new episode too.
 
 ## Schema
 

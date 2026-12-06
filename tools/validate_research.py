@@ -13,6 +13,7 @@ import re
 import sys
 
 import content_warnings as cwmod  # tools/content_warnings.py
+import scenes as scmod  # tools/scenes.py
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 RES = os.path.join(ROOT, "data", "research")
@@ -56,7 +57,7 @@ def main():
     seen = {}
     for path in sorted(glob.glob(os.path.join(RES, "*.csv"))):
         name = os.path.basename(path)
-        if name in ("batches.csv", "worklist.csv", "content-warnings.csv"):
+        if name in ("batches.csv", "worklist.csv", "content-warnings.csv", "scenes.csv"):
             continue
         m = re.fullmatch(r"batch-(\d{2})\.csv", name)
         if not m:
@@ -159,6 +160,53 @@ def main():
     except OSError:
         pass
 
+    # scenes.csv (RESEARCH.md, "Scenes")
+    sc_seen = set()
+    try:
+        with open(scmod.FILE, newline="", encoding="utf-8-sig") as f:
+            reader = csv.DictReader(f)
+            if reader.fieldnames != scmod.COLS:
+                err(f"scenes.csv: header must be exactly: {','.join(scmod.COLS)}")
+            for row in reader:
+                row = {k: (v or "").strip() for k, v in row.items()}
+                ep = row.get("episode", "")
+                where = f"scenes.csv episode {ep or '?'}"
+                if not ep.isdigit():
+                    err(f"{where}: episode must be a number")
+                    continue
+                if int(ep) in sc_seen:
+                    err(f"{where}: listed twice")
+                sc_seen.add(int(ep))
+                if known and int(ep) not in known:
+                    err(f"{where}: no such episode on the map")
+                kind = row.get("kind", "")
+                if kind not in scmod.KINDS:
+                    err(f"{where}: kind must be one of {list(scmod.KINDS)}")
+                elif kind in ("home", "unknown"):
+                    if any(row.get(k) for k in ("label", "query", "lat", "lon")):
+                        err(f"{where}: a {kind} scene gets no label, query or coordinates (no addresses, ever)")
+                else:
+                    if not row.get("label"):
+                        err(f"{where}: a {kind} scene needs a label (the place name shown on the map)")
+                    has_ll = bool(row.get("lat") or row.get("lon"))
+                    if has_ll:
+                        try:
+                            la, lo = float(row["lat"]), float(row["lon"])
+                            if not (-90 <= la <= 90 and -180 <= lo <= 180):
+                                raise ValueError
+                        except ValueError:
+                            err(f"{where}: lat and lon must both be valid numbers")
+                    elif not row.get("query"):
+                        err(f"{where}: a {kind} scene needs a query or lat/lon")
+                    if re.match(r"\d+\s+\w", row.get("query", "")):
+                        warn(f"{where}: query starts with a street number; make sure it's a business, not a home")
+                if row.get("reviewed_by") not in WHO:
+                    err(f"{where}: reviewed_by must be one of {sorted(WHO)}")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row.get("updated", "")):
+                    err(f"{where}: updated must be YYYY-MM-DD")
+    except OSError:
+        pass
+    print(f"{len(sc_seen)} scenes checked")
     print(f"{len(cw_seen)} content-warning reviews checked")
     print(f"{len(seen)} researched episodes checked, {len(errors)} errors, {len(warnings)} warnings")
     return 1 if errors else 0
