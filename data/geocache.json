@@ -4280,6 +4280,21 @@
 "osm": "Scarborough, Cumberland County, Maine, 04074, United States",
 "tried": "2026-11-29T18:39:12+00:00"
 },
+"scene|coosa river, ohatchee, alabama": {
+"miss": true,
+"tried": "2026-12-06T18:04:02+00:00"
+},
+"scene|freetown state forest, massachusetts": {
+"kind": "landuse/forest",
+"lat": 41.767,
+"lon": -71.07506,
+"osm": "Freetown-Fall River State Forest / Wampanoag Native American Reservation, Freetown, Bristol County, Massachusetts, United States",
+"tried": "2026-12-06T18:04:00+00:00"
+},
+"scene|interstate 10 rest area, jefferson county, florida": {
+"miss": true,
+"tried": "2026-12-06T18:04:02+00:00"
+},
 "scottsbluff|nebraska": {
 "kind": "boundary/administrative",
 "lat": 41.8623,
