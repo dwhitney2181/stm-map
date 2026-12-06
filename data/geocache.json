@@ -4284,6 +4284,10 @@
 "miss": true,
 "tried": "2026-12-06T18:36:17+00:00"
 },
+"scene|clear boggy river, choctaw county, oklahoma": {
+"miss": true,
+"tried": "2026-12-06T19:08:49+00:00"
+},
 "scene|collegeville shopping center, collegeville, pennsylvania": {
 "miss": true,
 "tried": "2026-12-06T18:36:19+00:00"
@@ -4302,6 +4306,17 @@
 "scene|interstate 10 rest area, jefferson county, florida": {
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
+},
+"scene|northampton va medical center, leeds, massachusetts": {
+"kind": "amenity/hospital",
+"lat": 42.34946,
+"lon": -72.6846,
+"osm": "Edward P. Boland Department of Veterans Affairs Medical Center, 421, North Main Street, Leeds, Northampton, Hampshire County, Massachusetts, 01053, United State",
+"tried": "2026-12-06T19:08:48+00:00"
+},
+"scene|nuaʻailua bay, maui, hawaiʻi": {
+"miss": true,
+"tried": "2026-12-06T19:08:47+00:00"
 },
 "scene|river road, doyle township, schoolcraft county, michigan": {
 "kind": "highway/tertiary",
