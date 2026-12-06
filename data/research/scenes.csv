@@ -1,1 +1,26 @@
 episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
+1,home,,,,,chatgpt,https://law.justia.com/cases/mississippi/supreme-court/2004/co16688.html,Private residence; retain town-center pin.,2026-12-06
+2,body,Freetown State Forest,"Freetown State Forest, Massachusetts",,,chatgpt,https://caselaw.findlaw.com/court/ma-supreme-judicial-court/1038292.html https://www.upi.com/amp/Archives/1986/02/20/A-man-convicted-a-second-time-of-kidnapping-and/4001209859605/,Public forest identified as recovery site; exact killing location not independently established.,2026-12-06
+3,body,Freetown State Forest,"Freetown State Forest, Massachusetts",,,chatgpt,https://caselaw.findlaw.com/court/ma-supreme-judicial-court/1038292.html https://www.upi.com/amp/Archives/1986/02/20/A-man-convicted-a-second-time-of-kidnapping-and/4001209859605/,Same case as episode 2; public recovery site.,2026-12-06
+4,unknown,,,,,chatgpt,https://law.justia.com/cases/michigan/court-of-appeals-unpublished/2018/336617.html https://www.wnmufm.org/crime/2015-04-27/arrest-made-in-doyle-township-car-fire-deaths,Recovery reported on an unnamed gravel road; no reliable mappable public site established.,2026-12-06
+5,unknown,,,,,chatgpt,https://app.midpage.ai/document/state-v-henry--e35db206-1b47-4a74-9971-a114f7eaf70e https://truecrimenews.com/2016/05/12/voice-stress-analysis-test-nets-small-town-murder-suspects/,No independently established public killing or recovery location.,2026-12-06
+6,unknown,,,,,chatgpt,https://www.txexecutions.org/reports/191-Jerry-McFadden.htm,Sources describe a park recovery but do not name the park; do not substitute the outing location.,2026-12-06
+7,unknown,,,,,chatgpt,https://www.latimes.com/archives/la-xpm-2009-oct-11-adna-confess11-story.html,Multiple cases; a public scene for the central case was not established.,2026-12-06
+8,home,,,,,chatgpt,https://spectrumlocalnews.com/nys/central-ny/news/2024/03/19/woman-convicted-in-child-deaths-to-be-released--da-says-- https://murderpedia.org/female.W/w/winters-shirley.htm,Residential setting; retain town-center pin.,2026-12-06
+9,home,,,,,chatgpt,https://law.justia.com/cases/kansas/supreme-court/2018/106981.html,Private residence; retain town-center pin.,2026-12-06
+10,crime,Interstate 10 rest area,"Interstate 10 rest area, Jefferson County, Florida",,,chatgpt,https://www.upi.com/Archives/1993/09/14/One-British-tourist-killed-one-wounded-in-Florida/9958747979200/,"Public highway rest area; direction not verified, so only the broad site is specified.",2026-12-06
+11,home,,,,,chatgpt,https://www.latimes.com/archives/la-xpm-1988-08-12-mn-245-story.html,Private mobile home.,2026-12-06
+12,home,,,,,chatgpt,https://www.latimes.com/archives/la-xpm-1988-08-12-mn-245-story.html,Same case as episode 11; private mobile home.,2026-12-06
+13,home,,,,,chatgpt,https://www.maine.gov/dps/msp/media-center/homicide-lists/2008-homicides,State police records identify a family home.,2026-12-06
+14,home,,,,,chatgpt,https://law.justia.com/cases/montana/supreme-court/1991/c75a6f67-1237-4e50-a284-a5a4e41f146a.html,Private residence.,2026-12-06
+15,home,,,,,chatgpt,https://www.washingtonpost.com/archive/local/1997/11/25/arms-dealers-daughter-indicted-on-murder-count/8d22e9d7-8eab-455c-8699-3f4a1e537e1b/,Private residential farm.,2026-12-06
+16,home,,,,,chatgpt,https://law.justia.com/cases/minnesota/supreme-court/2003/op021597-1023.html,Family residence.,2026-12-06
+17,unknown,,,,,chatgpt,https://petition.parliament.uk/archived/petitions/14122 https://www.murderuk.com/gregory-davis.html,Multiple scenes including a residence; public site not identified sufficiently for a pin.,2026-12-06
+18,home,,,,,chatgpt,https://www.washingtonpost.com/archive/politics/1998/07/10/colorado-man-accused-in-torture-slaying-of-3-women/c2c9e774-393d-48fb-8a66-4134bd10e81b/,Private residence.,2026-12-06
+19,unknown,,,,,chatgpt,https://www.upi.com/amp/Archives/1986/11/17/Cavaness-kills-himself-on-death-row/1293532587600/,Recovery reported in an isolated area; public access and mappable site not established.,2026-12-06
+20,unknown,,,,,chatgpt,https://www.spokesman.com/stories/2009/mar/27/one-arrested-one-sought-in-slaying-of-pregnant/,Recovery reported at a driveway; no established public scene.,2026-12-06
+21,body,Coosa River near Ohatchee,"Coosa River, Ohatchee, Alabama",,,chatgpt,https://caselaw.findlaw.com/court/us-11th-circuit/1496906.html https://docs.justia.com/cases/federal/appellate-courts/ca11/07-14908/920100108,River recovery site; broad location only.,2026-12-06
+22,home,,,,,chatgpt,https://law.justia.com/cases/new-mexico/supreme-court/1995/20488-0.html,Residential setting; retain town-center pin.,2026-12-06
+23,unknown,,,,,chatgpt,https://law.justia.com/cases/new-jersey/supreme-court/1992/129-n-j-557-1.html https://law.justia.com/cases/federal/3d-cir/2010/394-f-appx-908.html,Multiple cases; no sufficiently established public site selected.,2026-12-06
+24,home,,,,,chatgpt,https://occa.state.ok.us/cases/2002/OK-CR-40/,Private residence.,2026-12-06
+25,unknown,,,,,chatgpt,https://infonews.ca/news/542509/father-will-not-face-new-trial-in-deaths-of-twin-daughters-in-2002/ https://vocm.com/2026/06/02/nelson-hart-scheduled-to-appear-in-gander-provincial-court/,"Drowning location reported, but homicide not established and charges withdrawn; retain town-center pin.",2026-12-06
