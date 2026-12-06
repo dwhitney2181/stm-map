@@ -105,6 +105,8 @@ episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 - `label`: the place name shown on the map ("Highway 20 east of Sisters", "the Elk Lodge parking lot"). Required for `crime` and `body`.
 - `query`: a search OpenStreetMap can find, usually `place, town or county, state`. The build looks it up and rejects anything that is a house or residential address, or more than 80 km from the town. When a source gives coordinates for the spot (a Wikipedia article, a marker), put them in `lat`/`lon` instead and leave `query` blank.
 - `home` and `unknown` rows leave `label`, `query`, `lat` and `lon` blank. Don't name the street or the address in `notes` either; "the victims' home" is enough.
+- For every `home` row, record the home's location in the private repo **dwhitney2181/stm-private** (`homes.csv`, rules in its README), in a pull request there alongside this one. It is kept for possible later use and never goes in this public repo.
+- If public sources don't say where it happened, Desmond's Newspapers.com subscription (through his browser) is fair game. Cite pages as `https://www.newspapers.com/image/ID/`.
 - If both the killing and the discovery were in public places, use `crime`. With several victims or places, use the one the episode centers on.
 - Vague is fine: "a ditch along Highway 20 east of town" can be `Highway 20 east of Sisters`. Don't guess a spot the sources don't support; use `unknown`.
 - A business that is also someone's home (a farm stand at the farmhouse, a motel the owner lives in) counts as `home`.
