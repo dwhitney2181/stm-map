@@ -4280,6 +4280,14 @@
 "osm": "Scarborough, Cumberland County, Maine, 04074, United States",
 "tried": "2026-11-29T18:39:12+00:00"
 },
+"scene|barnwell mountain recreation area, gilmer, texas": {
+"miss": true,
+"tried": "2026-12-06T18:36:17+00:00"
+},
+"scene|collegeville shopping center, collegeville, pennsylvania": {
+"miss": true,
+"tried": "2026-12-06T18:36:19+00:00"
+},
 "scene|coosa river, ohatchee, alabama": {
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
@@ -4294,6 +4302,21 @@
 "scene|interstate 10 rest area, jefferson county, florida": {
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
+},
+"scene|river road, doyle township, schoolcraft county, michigan": {
+"kind": "highway/tertiary",
+"lat": 46.03246,
+"lon": -86.09116,
+"osm": "River Road, Doyle Township, Schoolcraft County, Michigan, 49854, United States",
+"tried": "2026-12-06T18:36:16+00:00"
+},
+"scene|rocky neck connector, east lyme, connecticut": {
+"miss": true,
+"tried": "2026-12-06T18:36:18+00:00"
+},
+"scene|rogers grocery, eure, gates county, north carolina": {
+"miss": true,
+"tried": "2026-12-06T18:36:20+00:00"
 },
 "scottsbluff|nebraska": {
 "kind": "boundary/administrative",
