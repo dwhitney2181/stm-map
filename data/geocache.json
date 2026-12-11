@@ -2225,6 +2225,13 @@
 "osm": "Harrington, Kent County, Delaware, 19952, United States",
 "tried": "2026-11-29T18:44:40+00:00"
 },
+"harrisburg|illinois": {
+"kind": "boundary/administrative",
+"lat": 37.7385,
+"lon": -88.54052,
+"osm": "Harrisburg, Saline County, Illinois, 62946, United States",
+"tried": "2026-12-11T15:48:55+00:00"
+},
 "hartland|maine": {
 "kind": "boundary/administrative",
 "lat": 44.88318,

@@ -6287,6 +6287,31 @@
 "title": "Harrington, Delaware",
 "url": "https://en.wikipedia.org/wiki/Harrington%2C_Delaware"
 },
+"Harrisburg|Illinois": {
+"census": {
+"1860": 453,
+"1870": 590,
+"1880": 934,
+"1890": 1723,
+"1900": 2202,
+"1910": 10749,
+"1920": 15054,
+"1930": 15659,
+"1940": 11453,
+"1950": 10999,
+"1960": 9171,
+"1970": 9535,
+"1980": 10410,
+"1990": 9289,
+"2000": 9860,
+"2010": 9017,
+"2020": 8219
+},
+"census_checked": "2026-12-11T15:48:55+00:00",
+"extract": "Harrisburg is a city in and the county seat of Saline County, Illinois, United States. It is located about 55 miles (88.51392 km) southwest of Evansville, Indiana, and 111 mi (179 km) southeast of St. Louis, Missouri.",
+"title": "Harrisburg, Illinois",
+"url": "https://en.wikipedia.org/wiki/Harrisburg%2C_Illinois"
+},
 "Hartland|Maine": {
 "census": {
 "1820": 411,
