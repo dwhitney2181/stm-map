@@ -4350,6 +4350,14 @@
 "miss": true,
 "tried": "2026-12-12T18:49:25+00:00"
 },
+"scene|broadwell mill road, calhoun county, alabama": {
+"kind": "highway/tertiary",
+"lat": 33.80766,
+"lon": -85.7948,
+"name": "Broadwell Mill Road",
+"osm": "Broadwell Mill Road, Booker T City, Calhoun County, Alabama, 36265, United States",
+"tried": "2026-12-12T20:32:04+00:00"
+},
 "scene|brookville, indiana": {
 "miss": true,
 "tried": "2026-12-12T18:49:45+00:00"
@@ -4357,6 +4365,14 @@
 "scene|burial site by moses lake, moses lake, washington": {
 "miss": true,
 "tried": "2026-12-12T18:49:51+00:00"
+},
+"scene|burnt corral campground, arizona": {
+"kind": "tourism/camp_site",
+"lat": 33.62707,
+"lon": -111.20505,
+"name": "Burnt Corral Campground",
+"osm": "Burnt Corral Campground, Service Road 183, Maricopa County, Arizona, United States",
+"tried": "2026-12-12T20:32:04+00:00"
 },
 "scene|butler county, pennsylvania": {
 "miss": true,
