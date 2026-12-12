@@ -528,54 +528,56 @@ class Geocoder:
         return True
 
     def scene(self, query, near):
-        """A public place near the town (data/research/scenes.csv), or None.
-        Never returns a home or a whole area: see scenes.public_result."""
-        for q in scenes.candidates(query):
-            hit = self._scene_one(q, near)
-            if hit:
-                return hit
-        return None
+        """A public place near the town (data/research/scenes.csv), or None. Never a home,
+        a whole town or county, or a result that isn't the named place (scenes.matches)."""
+        named = scenes.core(query)
 
-    def _scene_one(self, query, near):
-        ck = f"scene|{query}".lower()
-        hit = self.cache.get(ck)
-        if hit and "lat" in hit:
-            if not scenes.public_result({"category": hit.get("kind", "/").split("/")[0],
-                                         "type": hit.get("kind", "/").split("/")[1]}):
+        def ok(kind, name, lat, lon):
+            cat, _, typ = kind.partition("/")
+            return (scenes.public_result({"category": cat, "type": typ})
+                    and scenes.matches(named, kind, name)
+                    and scenes.km(near["lat"], near["lon"], lat, lon) <= scenes.MAX_KM)
+
+        for q in scenes.candidates(query):
+            ck = f"scene|{q}".lower()
+            hit = self.cache.get(ck)
+            if hit and "lat" in hit:
+                name = hit.get("name") or hit.get("osm", "").split(",")[0]
+                if ok(hit.get("kind", "/"), name, hit["lat"], hit["lon"]):
+                    return hit
+                continue
+            if hit and hit.get("miss"):
+                try:
+                    age = time.time() - datetime.fromisoformat(hit["tried"]).timestamp()
+                except (KeyError, ValueError):
+                    age = 1e12
+                if age < 30 * 86400:
+                    continue
+            if not self.enabled or self.calls >= self.limit:
                 return None
-            return hit if scenes.km(near["lat"], near["lon"], hit["lat"], hit["lon"]) <= scenes.MAX_KM else None
-        if hit and hit.get("miss"):
+            d = 0.8  # about 80 km of latitude
+            box = f'{near["lon"] - d * 1.4},{near["lat"] + d},{near["lon"] + d * 1.4},{near["lat"] - d}'
+            found = None
             try:
-                age = time.time() - datetime.fromisoformat(hit["tried"]).timestamp()
-            except (KeyError, ValueError):
-                age = 1e12
-            if age < 30 * 86400:
+                for f in self._get({"format": "jsonv2", "addressdetails": 1, "limit": 8, "q": q,
+                                    "viewbox": box, "bounded": 1}):
+                    kind = f'{f.get("category", "")}/{f.get("type", "")}'
+                    name = f.get("name") or f.get("display_name", "").split(",")[0]
+                    if scenes.public_result(f) and ok(kind, name, float(f["lat"]), float(f["lon"])):
+                        found = {"lat": round(float(f["lat"]), 5), "lon": round(float(f["lon"]), 5),
+                                 "name": name[:80], "osm": f.get("display_name", "")[:160], "kind": kind}
+                        break
+            except Exception as e:
+                print(f"  scene geocode error for {q}: {e}")
                 return None
-        if not self.enabled or self.calls >= self.limit:
-            return None
-        d = 0.8  # about 80 km of latitude
-        box = f'{near["lon"] - d * 1.4},{near["lat"] + d},{near["lon"] + d * 1.4},{near["lat"] - d}'
-        res = None
-        try:
-            for f in self._get({"format": "jsonv2", "addressdetails": 1, "limit": 5, "q": query,
-                                "viewbox": box, "bounded": 1}):
-                if scenes.public_result(f) and scenes.km(near["lat"], near["lon"], float(f["lat"]),
-                                                         float(f["lon"])) <= scenes.MAX_KM:
-                    res = f
-                    break
-        except Exception as e:
-            print(f"  scene geocode error for {query}: {e}")
-            return None
-        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        if res:
-            hit = {"lat": round(float(res["lat"]), 5), "lon": round(float(res["lon"]), 5),
-                   "osm": res.get("display_name", "")[:160],
-                   "kind": f'{res.get("category", "")}/{res.get("type", "")}', "tried": now}
-        else:
-            hit = {"miss": True, "tried": now}
-            print(f"  no scene match: {query}")
-        self.cache[ck] = hit
-        return hit if "lat" in hit else None
+            now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            if found:
+                found["tried"] = now
+                self.cache[ck] = found
+                return found
+            self.cache[ck] = {"miss": True, "tried": now}
+            print(f"  no scene match: {q}")
+        return None
 
     def lookup(self, town, region, abbr):
         town1 = re.split(r"\s*(?:/|&|\band\b|;)\s*", town)[0].strip()

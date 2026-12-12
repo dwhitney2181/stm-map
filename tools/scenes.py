@@ -29,22 +29,68 @@ PUBLIC_WITH_ADDRESS = ("amenity", "shop", "tourism", "office", "leisure", "histo
                        "healthcare", "railway", "aeroway", "club", "emergency")
 
 
-# Results that are a whole area, not a spot: a pin there would only look precise.
-AREA = ("boundary/", "place/county", "place/state", "place/region", "place/province", "place/city",
-        "place/town", "place/municipality", "place/borough", "place/suburb", "place/quarter",
-        "place/neighbourhood", "landuse/")
+# Results that are a whole town or region, not a spot: a pin there would only look precise.
+AREA = ("boundary/administrative", "boundary/census", "boundary/political", "place/county", "place/state",
+        "place/region", "place/province", "place/city", "place/town", "place/municipality", "place/borough",
+        "place/suburb", "place/quarter", "place/neighbourhood")
 _LEAD = re.compile(r"^.*\b(?:off|near|by|outside|on|at|in|along|behind|beside)\s+(?:the\s+|a\s+)?(.+)$", re.I)
+GENERIC = set("""road rd street st avenue ave drive dr lane ln highway hwy route loop connector way trail
+county state river lake creek park forest church school motel hotel inn resort cemetery center centre
+parking lot field area site the near rural wooded woods old former north south east west recovery
+grounds waters bank campsite access ditch bridge marsh beach island""".split())
+# What kind of OpenStreetMap result each kind of place must come back as.
+NEEDS = [
+    (re.compile(r"\b(road|rd|street|highway|hwy|route|lane|drive|avenue|loop|connector)\b", re.I), ("highway/",)),
+    (re.compile(r"\b(river|creek|lake|bay|pond|marsh|reservoir|waters)\b", re.I), ("natural/", "water/", "waterway/", "place/")),
+    (re.compile(r"\b(church|chapel|tabernacle)\b", re.I), ("amenity/", "building/church")),
+    (re.compile(r"\b(motel|hotel|inn|resort|lodge)\b", re.I), ("tourism/", "amenity/", "leisure/")),
+    (re.compile(r"\bcemetery\b", re.I), ("landuse/cemetery", "amenity/grave_yard")),
+    (re.compile(r"\b(forest|park|recreation area)\b", re.I), ("landuse/", "leisure/", "boundary/protected_area", "boundary/national_park", "natural/")),
+]
+
+
+def core(query):
+    """The named place in a query: 'Wooded area off Stagecoach Road, X' -> 'Stagecoach Road'."""
+    first = query.split(",")[0].strip()
+    m = _LEAD.match(first)
+    return m.group(1).strip() if m else first
 
 
 def candidates(query):
-    """The query as written, then (if its first part starts with a description such as
-    "Wooded area off Stagecoach Road") the same query from the named place on."""
+    """Searches to try, most specific first: as written; from the named place on; then the
+    named place with just the state (the search stays within ~80 km of the town either way).
+    Never a search for the town name alone."""
+    parts = [p.strip() for p in query.split(",") if p.strip()]
+    if not parts:
+        return []
+    first, rest = parts[0], parts[1:]
+    named = core(query)
+    town_names = {p.lower() for p in rest}
     out = [query]
-    first, _, rest = query.partition(",")
-    m = _LEAD.match(first.strip())
-    if m and m.group(1).strip().lower() != first.strip().lower():
-        out.append(m.group(1).strip() + ("," + rest if rest else ""))
-    return out
+    if named.lower() != first.lower() and named.lower() not in town_names:
+        out.append(", ".join([named] + rest))
+    if len(rest) >= 2 and named.lower() not in town_names:
+        out.append(f"{named}, {rest[-1]}")
+    seen, uniq = set(), []
+    for q in out:
+        if q.lower() not in seen:
+            seen.add(q.lower())
+            uniq.append(q)
+    return uniq
+
+
+def matches(named, kind, name):
+    """Does a result plausibly *be* the named place? It must share a distinctive word with
+    it, and be the right kind of thing (a road for a road, water for a river...)."""
+    words = {w for w in re.findall(r"[a-z0-9]+", named.lower()) if len(w) >= 4 and w not in GENERIC}
+    got = set(re.findall(r"[a-z0-9]+", (name or "").lower()))
+    if words and not words & got:
+        return False
+    head = (re.findall(r"[A-Za-z]+", named) or [""])[-1]  # "River Road" is a road; "Coosa River" a river
+    for rx, allowed in NEEDS:
+        if rx.search(head) or (rx.pattern.endswith("area)\\b") and rx.search(named)):
+            return kind.startswith(allowed)
+    return True
 
 
 def read(path=FILE):
