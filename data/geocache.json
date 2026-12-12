@@ -4298,6 +4298,10 @@
 "miss": true,
 "tried": "2026-12-12T18:49:31+00:00"
 },
+"scene|augustine beach marsh, delaware": {
+"miss": true,
+"tried": "2026-12-12T18:54:46+00:00"
+},
 "scene|augustine beach marsh, port penn, delaware": {
 "miss": true,
 "tried": "2026-12-12T18:49:28+00:00"
@@ -4306,17 +4310,41 @@
 "miss": true,
 "tried": "2026-12-06T18:36:17+00:00"
 },
+"scene|barnwell mountain recreation area, texas": {
+"miss": true,
+"tried": "2026-12-12T18:54:14+00:00"
+},
 "scene|baseline road, antelope, california": {
 "miss": true,
 "tried": "2026-12-12T18:49:30+00:00"
+},
+"scene|baseline road, california": {
+"kind": "highway/primary",
+"lat": 38.75187,
+"lon": -121.3198,
+"name": "Baseline Road",
+"osm": "Baseline Road, Roseville, Placer County, California, 95678, United States",
+"tried": "2026-12-12T18:54:47+00:00"
+},
+"scene|big red gas station, maryland": {
+"miss": true,
+"tried": "2026-12-12T18:54:50+00:00"
 },
 "scene|big red gas station, middle river, maryland": {
 "miss": true,
 "tried": "2026-12-12T18:49:40+00:00"
 },
+"scene|black bear inn, maine": {
+"miss": true,
+"tried": "2026-12-12T18:54:35+00:00"
+},
 "scene|black bear inn, newry, maine": {
 "miss": true,
 "tried": "2026-12-12T18:49:00+00:00"
+},
+"scene|blue mist motel, arizona": {
+"miss": true,
+"tried": "2026-12-12T18:54:46+00:00"
 },
 "scene|blue mist motel, florence, arizona": {
 "miss": true,
@@ -4349,21 +4377,61 @@
 "miss": true,
 "tried": "2026-12-12T18:49:22+00:00"
 },
+"scene|children's island, massachusetts": {
+"kind": "landuse/recreation_ground",
+"lat": 42.51233,
+"lon": -70.81473,
+"name": "Children's Island",
+"osm": "Children's Island, Marblehead, Essex County, Massachusetts, United States",
+"tried": "2026-12-12T18:54:43+00:00"
+},
 "scene|clear boggy river, choctaw county, oklahoma": {
 "miss": true,
 "tried": "2026-12-06T19:08:49+00:00"
+},
+"scene|clear boggy river, oklahoma": {
+"kind": "waterway/river",
+"lat": 34.69932,
+"lon": -96.62168,
+"name": "Clear Boggy Creek",
+"osm": "Clear Boggy Creek, Ada, Pontotoc County, Oklahoma, United States",
+"tried": "2026-12-12T18:54:21+00:00"
 },
 "scene|coachman motor inn, kittery, maine": {
 "miss": true,
 "tried": "2026-12-12T18:48:41+00:00"
 },
+"scene|coachman motor inn, maine": {
+"miss": true,
+"tried": "2026-12-12T18:54:22+00:00"
+},
 "scene|collegeville shopping center, collegeville, pennsylvania": {
 "miss": true,
 "tried": "2026-12-06T18:36:19+00:00"
 },
+"scene|collegeville shopping center, pennsylvania": {
+"miss": true,
+"tried": "2026-12-12T18:54:18+00:00"
+},
+"scene|connecticut river, vermont": {
+"kind": "water/reservoir",
+"lat": 44.20926,
+"lon": -72.05839,
+"name": "Connecticut River Reservoir",
+"osm": "Connecticut River Reservoir, Ryegate, Bath, Grafton County, New Hampshire, United States",
+"tried": "2026-12-12T18:54:35+00:00"
+},
 "scene|connecticut river, waterford, vermont": {
 "miss": true,
 "tried": "2026-12-12T18:49:01+00:00"
+},
+"scene|coosa river, alabama": {
+"kind": "waterway/river",
+"lat": 33.71142,
+"lon": -86.12051,
+"name": "Coosa River",
+"osm": "Coosa River, Alabama, United States",
+"tried": "2026-12-12T18:54:16+00:00"
 },
 "scene|coosa river, ohatchee, alabama": {
 "miss": true,
@@ -4376,6 +4444,10 @@
 "scene|dolphin fitness club rear parking lot, amityville, new york": {
 "miss": true,
 "tried": "2026-12-12T18:48:50+00:00"
+},
+"scene|dolphin fitness club rear parking lot, new york": {
+"miss": true,
+"tried": "2026-12-12T18:54:27+00:00"
 },
 "scene|east bank campsite on the mississippi river, st. cloud, minnesota": {
 "miss": true,
@@ -4406,6 +4478,10 @@
 "osm": "Freetown-Fall River State Forest / Wampanoag Native American Reservation, Freetown, Bristol County, Massachusetts, United States",
 "tried": "2026-12-06T18:04:00+00:00"
 },
+"scene|frito-lay distribution center, georgia": {
+"miss": true,
+"tried": "2026-12-12T18:54:42+00:00"
+},
 "scene|frito-lay distribution center, rome, georgia": {
 "miss": true,
 "tried": "2026-12-12T18:49:19+00:00"
@@ -4414,9 +4490,21 @@
 "miss": true,
 "tried": "2026-12-12T18:48:44+00:00"
 },
+"scene|harbourtowne resort, maryland": {
+"miss": true,
+"tried": "2026-12-12T18:54:36+00:00"
+},
 "scene|harbourtowne resort, st. michaels, maryland": {
 "miss": true,
 "tried": "2026-12-12T18:49:07+00:00"
+},
+"scene|harmony missionary baptist church, alabama": {
+"kind": "amenity/place_of_worship",
+"lat": 34.12344,
+"lon": -87.0589,
+"name": "Harmony Missionary Baptist Church",
+"osm": "Harmony Missionary Baptist Church, County Road 818, Cullman County, Alabama, 35098, United States",
+"tried": "2026-12-12T18:54:29+00:00"
 },
 "scene|harmony missionary baptist church, walker county, alabama": {
 "miss": true,
@@ -4426,6 +4514,10 @@
 "miss": true,
 "tried": "2026-12-12T18:49:21+00:00"
 },
+"scene|hopper barn, mississippi": {
+"miss": true,
+"tried": "2026-12-12T18:54:37+00:00"
+},
 "scene|hopper barn, walnut, mississippi": {
 "miss": true,
 "tried": "2026-12-12T18:49:09+00:00"
@@ -4434,13 +4526,29 @@
 "miss": true,
 "tried": "2026-12-12T18:49:13+00:00"
 },
+"scene|houston–dickson county line, tennessee": {
+"miss": true,
+"tried": "2026-12-12T18:54:40+00:00"
+},
 "scene|illinois route 59 and north avenue, dupage county, illinois": {
 "miss": true,
 "tried": "2026-12-12T18:48:54+00:00"
 },
+"scene|illinois route 59 and north avenue, illinois": {
+"miss": true,
+"tried": "2026-12-12T18:54:28+00:00"
+},
 "scene|immanuel baptist church parking lot, clinton, north carolina": {
 "miss": true,
 "tried": "2026-12-12T18:49:49+00:00"
+},
+"scene|immanuel baptist church parking lot, north carolina": {
+"miss": true,
+"tried": "2026-12-12T18:54:55+00:00"
+},
+"scene|interstate 10 rest area, florida": {
+"miss": true,
+"tried": "2026-12-12T18:54:15+00:00"
 },
 "scene|interstate 10 rest area, jefferson county, florida": {
 "miss": true,
@@ -4474,6 +4582,10 @@
 "lon": -1.28852,
 "osm": "Mexborough, Station Road, Denaby, Mexborough, Doncaster, South Yorkshire, England, S64 9AQ, United Kingdom",
 "tried": "2026-12-12T18:49:32+00:00"
+},
+"scene|mississippi river, minnesota": {
+"miss": true,
+"tried": "2026-12-12T18:54:49+00:00"
 },
 "scene|mississippi river, st. cloud, minnesota": {
 "miss": true,
@@ -4514,6 +4626,10 @@
 "osm": "Edward P. Boland Department of Veterans Affairs Medical Center, 421, North Main Street, Leeds, Northampton, Hampshire County, Massachusetts, 01053, United State",
 "tried": "2026-12-06T19:08:48+00:00"
 },
+"scene|nuaʻailua bay, hawaiʻi": {
+"miss": true,
+"tried": "2026-12-12T18:54:20+00:00"
+},
 "scene|nuaʻailua bay, maui, hawaiʻi": {
 "miss": true,
 "tried": "2026-12-06T19:08:47+00:00"
@@ -4522,13 +4638,25 @@
 "miss": true,
 "tried": "2026-12-12T18:48:42+00:00"
 },
+"scene|oilfield access road north of us 550, new mexico": {
+"miss": true,
+"tried": "2026-12-12T18:54:24+00:00"
+},
 "scene|old walerga road near baseline road, antelope, california": {
 "miss": true,
 "tried": "2026-12-12T18:49:29+00:00"
 },
+"scene|ostle loop, kentucky": {
+"miss": true,
+"tried": "2026-12-12T18:54:44+00:00"
+},
 "scene|ostle loop, livingston county, kentucky": {
 "miss": true,
 "tried": "2026-12-12T18:49:23+00:00"
+},
+"scene|palmer road, florida": {
+"miss": true,
+"tried": "2026-12-12T18:54:53+00:00"
 },
 "scene|palmer road, sarasota county, florida": {
 "kind": "shop/convenience",
@@ -4564,6 +4692,10 @@
 "miss": true,
 "tried": "2026-12-12T18:49:48+00:00"
 },
+"scene|redbone cornfield, georgia": {
+"miss": true,
+"tried": "2026-12-12T18:54:54+00:00"
+},
 "scene|river road, doyle township, schoolcraft county, michigan": {
 "kind": "highway/tertiary",
 "lat": 46.03246,
@@ -4575,6 +4707,10 @@
 "miss": true,
 "tried": "2026-12-12T18:49:26+00:00"
 },
+"scene|rocky neck connector, connecticut": {
+"miss": true,
+"tried": "2026-12-12T18:54:18+00:00"
+},
 "scene|rocky neck connector, east lyme, connecticut": {
 "miss": true,
 "tried": "2026-12-06T18:36:18+00:00"
@@ -4583,13 +4719,25 @@
 "miss": true,
 "tried": "2026-12-06T18:36:20+00:00"
 },
+"scene|rogers grocery, north carolina": {
+"miss": true,
+"tried": "2026-12-12T18:54:20+00:00"
+},
 "scene|rural road near marmaduke, marmaduke, arkansas": {
 "miss": true,
 "tried": "2026-12-12T18:49:37+00:00"
 },
+"scene|scribner cemetery, new hampshire": {
+"miss": true,
+"tried": "2026-12-12T18:54:40+00:00"
+},
 "scene|scribner cemetery, raymond, new hampshire": {
 "miss": true,
 "tried": "2026-12-12T18:49:14+00:00"
+},
+"scene|secluded kudzu field, south carolina": {
+"miss": true,
+"tried": "2026-12-12T18:54:32+00:00"
 },
 "scene|secluded kudzu field, townville, south carolina": {
 "miss": true,
@@ -4603,6 +4751,14 @@
 "miss": true,
 "tried": "2026-12-12T18:48:49+00:00"
 },
+"scene|stagecoach road, new jersey": {
+"kind": "highway/tertiary",
+"lat": 39.24216,
+"lon": -74.68143,
+"name": "Stagecoach Road",
+"osm": "Stagecoach Road, Marmora, Upper Township, Cape May County, New Jersey, 08230, United States",
+"tried": "2026-12-12T18:54:26+00:00"
+},
 "scene|stillwater, stillwater, new york": {
 "miss": true,
 "tried": "2026-12-12T18:49:18+00:00"
@@ -4613,6 +4769,10 @@
 "lon": -76.80668,
 "osm": "Adam T. Bower Memorial Dam, Upper Augusta Township, Northumberland County, Pennsylvania, 17876, United States",
 "tried": "2026-12-12T18:48:40+00:00"
+},
+"scene|trail to maple syrup camp, minnesota": {
+"miss": true,
+"tried": "2026-12-12T18:54:31+00:00"
 },
 "scene|trail to maple syrup camp, white earth, minnesota": {
 "miss": true,
@@ -4626,9 +4786,21 @@
 "miss": true,
 "tried": "2026-12-12T18:48:43+00:00"
 },
+"scene|veronica’s tavern parking lot, vermont": {
+"miss": true,
+"tried": "2026-12-12T18:54:25+00:00"
+},
+"scene|wadsworth, illinois": {
+"miss": true,
+"tried": "2026-12-12T18:54:50+00:00"
+},
 "scene|wadsworth, lake county, illinois": {
 "miss": true,
 "tried": "2026-12-12T18:49:42+00:00"
+},
+"scene|water filtration plant, oregon": {
+"miss": true,
+"tried": "2026-12-12T18:54:38+00:00"
 },
 "scene|water filtration plant, springfield, oregon": {
 "miss": true,
@@ -4658,6 +4830,10 @@
 "scene|wisconsin highway 173, juneau county, wisconsin": {
 "miss": true,
 "tried": "2026-12-12T18:49:46+00:00"
+},
+"scene|wisconsin highway 173, wisconsin": {
+"miss": true,
+"tried": "2026-12-12T18:54:52+00:00"
 },
 "scene|wooded area in red springs, red springs, north carolina": {
 "miss": true,
