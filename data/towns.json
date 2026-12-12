@@ -8920,6 +8920,20 @@
 "title": "Milledgeville, Georgia",
 "url": "https://en.wikipedia.org/wiki/Milledgeville%2C_Georgia"
 },
+"Millsboro|Delaware": {
+"census": {
+"1970": 1073,
+"1980": 1233,
+"1990": 1643,
+"2000": 2360,
+"2010": 3877,
+"2020": 6863
+},
+"census_checked": "2026-12-12T18:49:57+00:00",
+"extract": "Millsboro is a town in Sussex County, Delaware, United States. As of the 2020 census, Millsboro had a population of 6,863. It is part of the Salisbury metropolitan area.",
+"title": "Millsboro, Delaware",
+"url": "https://en.wikipedia.org/wiki/Millsboro%2C_Delaware"
+},
 "Milpitas|California": {
 "census": {
 "1960": 6572,

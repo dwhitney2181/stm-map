@@ -3195,6 +3195,13 @@
 "osm": "Milledgeville, Baldwin County, Georgia, United States",
 "tried": "2026-11-29T18:40:16+00:00"
 },
+"millsboro|delaware": {
+"kind": "boundary/administrative",
+"lat": 38.5915,
+"lon": -75.2913,
+"osm": "Millsboro, Sussex County, Delaware, United States",
+"tried": "2026-12-12T18:49:56+00:00"
+},
 "milpitas|california": {
 "kind": "boundary/administrative",
 "lat": 37.43323,
@@ -4287,21 +4294,110 @@
 "osm": "Scarborough, Cumberland County, Maine, 04074, United States",
 "tried": "2026-11-29T18:39:12+00:00"
 },
+"scene|allotment in mexborough, mexborough, south yorkshire, england": {
+"miss": true,
+"tried": "2026-12-12T18:49:31+00:00"
+},
+"scene|augustine beach marsh, port penn, delaware": {
+"miss": true,
+"tried": "2026-12-12T18:49:28+00:00"
+},
 "scene|barnwell mountain recreation area, gilmer, texas": {
 "miss": true,
 "tried": "2026-12-06T18:36:17+00:00"
+},
+"scene|baseline road, antelope, california": {
+"miss": true,
+"tried": "2026-12-12T18:49:30+00:00"
+},
+"scene|big red gas station, middle river, maryland": {
+"miss": true,
+"tried": "2026-12-12T18:49:40+00:00"
+},
+"scene|black bear inn, newry, maine": {
+"miss": true,
+"tried": "2026-12-12T18:49:00+00:00"
+},
+"scene|blue mist motel, florence, arizona": {
+"miss": true,
+"tried": "2026-12-12T18:49:25+00:00"
+},
+"scene|brookville, indiana": {
+"miss": true,
+"tried": "2026-12-12T18:49:45+00:00"
+},
+"scene|burial site by moses lake, moses lake, washington": {
+"miss": true,
+"tried": "2026-12-12T18:49:51+00:00"
+},
+"scene|butler county, pennsylvania": {
+"miss": true,
+"tried": "2026-12-12T18:49:20+00:00"
+},
+"scene|byers, byers, colorado": {
+"miss": true,
+"tried": "2026-12-12T18:49:05+00:00"
+},
+"scene|camp wood road, yavapai county, arizona": {
+"kind": "highway/tertiary",
+"lat": 34.7593,
+"lon": -113.01668,
+"osm": "West Camp Wood Road, Yavapai County, Arizona, United States",
+"tried": "2026-12-12T18:48:47+00:00"
+},
+"scene|children's island, marblehead, massachusetts": {
+"miss": true,
+"tried": "2026-12-12T18:49:22+00:00"
 },
 "scene|clear boggy river, choctaw county, oklahoma": {
 "miss": true,
 "tried": "2026-12-06T19:08:49+00:00"
 },
+"scene|coachman motor inn, kittery, maine": {
+"miss": true,
+"tried": "2026-12-12T18:48:41+00:00"
+},
 "scene|collegeville shopping center, collegeville, pennsylvania": {
 "miss": true,
 "tried": "2026-12-06T18:36:19+00:00"
 },
+"scene|connecticut river, waterford, vermont": {
+"miss": true,
+"tried": "2026-12-12T18:49:01+00:00"
+},
 "scene|coosa river, ohatchee, alabama": {
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
+},
+"scene|desert outside winnemucca, winnemucca, nevada": {
+"miss": true,
+"tried": "2026-12-12T18:49:02+00:00"
+},
+"scene|dolphin fitness club rear parking lot, amityville, new york": {
+"miss": true,
+"tried": "2026-12-12T18:48:50+00:00"
+},
+"scene|east bank campsite on the mississippi river, st. cloud, minnesota": {
+"miss": true,
+"tried": "2026-12-12T18:49:34+00:00"
+},
+"scene|faith tabernacle church, nelsonville, ohio": {
+"kind": "amenity/place_of_worship",
+"lat": 39.46156,
+"lon": -82.26807,
+"osm": "Faith Tabernacle, Diamond Brick Road, East Clayton, Nelsonville, York Township, Athens County, Ohio, 45764, United States",
+"tried": "2026-12-12T18:48:55+00:00"
+},
+"scene|field near byers, byers, colorado": {
+"miss": true,
+"tried": "2026-12-12T18:49:04+00:00"
+},
+"scene|fraziers bottom, putnam county, west virginia": {
+"kind": "place/hamlet",
+"lat": 38.57037,
+"lon": -81.99069,
+"osm": "Fraziers Bottom, Putnam County, West Virginia, 25082, United States",
+"tried": "2026-12-12T18:48:55+00:00"
 },
 "scene|freetown state forest, massachusetts": {
 "kind": "landuse/forest",
@@ -4310,9 +4406,106 @@
 "osm": "Freetown-Fall River State Forest / Wampanoag Native American Reservation, Freetown, Bristol County, Massachusetts, United States",
 "tried": "2026-12-06T18:04:00+00:00"
 },
+"scene|frito-lay distribution center, rome, georgia": {
+"miss": true,
+"tried": "2026-12-12T18:49:19+00:00"
+},
+"scene|grounds near nitro high school, nitro, west virginia": {
+"miss": true,
+"tried": "2026-12-12T18:48:44+00:00"
+},
+"scene|harbourtowne resort, st. michaels, maryland": {
+"miss": true,
+"tried": "2026-12-12T18:49:07+00:00"
+},
+"scene|harmony missionary baptist church, walker county, alabama": {
+"miss": true,
+"tried": "2026-12-12T18:48:57+00:00"
+},
+"scene|hoke county, north carolina": {
+"miss": true,
+"tried": "2026-12-12T18:49:21+00:00"
+},
+"scene|hopper barn, walnut, mississippi": {
+"miss": true,
+"tried": "2026-12-12T18:49:09+00:00"
+},
+"scene|houston–dickson county line, dickson, tennessee": {
+"miss": true,
+"tried": "2026-12-12T18:49:13+00:00"
+},
+"scene|illinois route 59 and north avenue, dupage county, illinois": {
+"miss": true,
+"tried": "2026-12-12T18:48:54+00:00"
+},
+"scene|immanuel baptist church parking lot, clinton, north carolina": {
+"miss": true,
+"tried": "2026-12-12T18:49:49+00:00"
+},
 "scene|interstate 10 rest area, jefferson county, florida": {
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
+},
+"scene|lamoille river, vermont": {
+"kind": "waterway/river",
+"lat": 44.62978,
+"lon": -72.70159,
+"osm": "Lamoille River, Lamoille County, Vermont, United States",
+"tried": "2026-12-12T18:49:41+00:00"
+},
+"scene|logging road on the houston–dickson county line, dickson, tennessee": {
+"miss": true,
+"tried": "2026-12-12T18:49:12+00:00"
+},
+"scene|long branch, new jersey": {
+"miss": true,
+"tried": "2026-12-12T18:49:15+00:00"
+},
+"scene|marmaduke, marmaduke, arkansas": {
+"kind": "amenity/school",
+"lat": 36.19331,
+"lon": -90.39449,
+"osm": "Marmaduke High School, 1010, Greyhound Drive, Marmaduke, Greene County, Arkansas, 72443, United States",
+"tried": "2026-12-12T18:49:38+00:00"
+},
+"scene|mexborough, mexborough, south yorkshire, england": {
+"kind": "railway/station",
+"lat": 53.49083,
+"lon": -1.28852,
+"osm": "Mexborough, Station Road, Denaby, Mexborough, Doncaster, South Yorkshire, England, S64 9AQ, United Kingdom",
+"tried": "2026-12-12T18:49:32+00:00"
+},
+"scene|mississippi river, st. cloud, minnesota": {
+"miss": true,
+"tried": "2026-12-12T18:49:36+00:00"
+},
+"scene|moses lake, moses lake, washington": {
+"kind": "water/reservoir",
+"lat": 47.1494,
+"lon": -119.3467,
+"osm": "Moses Lake, Grant County, Washington, United States",
+"tried": "2026-12-12T18:49:52+00:00"
+},
+"scene|murphy hollow road, whiteside, tennessee": {
+"kind": "highway/unclassified",
+"lat": 34.98473,
+"lon": -85.49786,
+"osm": "Murphy Hollow Road, Whiteside, Marion County, East Tennessee, Tennessee, 37396, United States",
+"tried": "2026-12-12T18:49:54+00:00"
+},
+"scene|nashville, nashville, michigan": {
+"kind": "highway/tertiary",
+"lat": 42.61059,
+"lon": -85.06501,
+"osm": "Nashville Highway, Vermontville Township, Eaton County, Michigan, 49096, United States",
+"tried": "2026-12-12T18:49:27+00:00"
+},
+"scene|nitro high school, nitro, west virginia": {
+"kind": "amenity/school",
+"lat": 38.41923,
+"lon": -81.84543,
+"osm": "Nitro High School, Park Avenue, East Nitro, Nitro, Kanawha County, West Virginia, 25143, United States",
+"tried": "2026-12-12T18:48:45+00:00"
 },
 "scene|northampton va medical center, leeds, massachusetts": {
 "kind": "amenity/hospital",
@@ -4325,12 +4518,62 @@
 "miss": true,
 "tried": "2026-12-06T19:08:47+00:00"
 },
+"scene|oilfield access road north of us 550, flora vista, new mexico": {
+"miss": true,
+"tried": "2026-12-12T18:48:42+00:00"
+},
+"scene|old walerga road near baseline road, antelope, california": {
+"miss": true,
+"tried": "2026-12-12T18:49:29+00:00"
+},
+"scene|ostle loop, livingston county, kentucky": {
+"miss": true,
+"tried": "2026-12-12T18:49:23+00:00"
+},
+"scene|palmer road, sarasota county, florida": {
+"kind": "shop/convenience",
+"lat": 27.26854,
+"lon": -82.4642,
+"osm": "Palmer Market, 5300, Clark Road, Sarasota County, Florida, 34233, United States",
+"tried": "2026-12-12T18:49:47+00:00"
+},
+"scene|parked vehicle in sunbury, sunbury, pennsylvania": {
+"miss": true,
+"tried": "2026-12-12T18:48:39+00:00"
+},
+"scene|randolph township, new jersey": {
+"miss": true,
+"tried": "2026-12-12T18:49:50+00:00"
+},
+"scene|ravine by murphy hollow road, whiteside, tennessee": {
+"miss": true,
+"tried": "2026-12-12T18:49:53+00:00"
+},
+"scene|recovery site in stillwater, stillwater, new york": {
+"miss": true,
+"tried": "2026-12-12T18:49:16+00:00"
+},
+"scene|red springs, red springs, north carolina": {
+"kind": "highway/tertiary",
+"lat": 34.79826,
+"lon": -79.19976,
+"osm": "Old Red Springs Road, Red Springs, Robeson County, North Carolina, 28377, United States",
+"tried": "2026-12-12T18:48:52+00:00"
+},
+"scene|redbone cornfield, barnesville, georgia": {
+"miss": true,
+"tried": "2026-12-12T18:49:48+00:00"
+},
 "scene|river road, doyle township, schoolcraft county, michigan": {
 "kind": "highway/tertiary",
 "lat": 46.03246,
 "lon": -86.09116,
 "osm": "River Road, Doyle Township, Schoolcraft County, Michigan, 49854, United States",
 "tried": "2026-12-06T18:36:16+00:00"
+},
+"scene|roadside ditch outside nashville, nashville, michigan": {
+"miss": true,
+"tried": "2026-12-12T18:49:26+00:00"
 },
 "scene|rocky neck connector, east lyme, connecticut": {
 "miss": true,
@@ -4339,6 +4582,98 @@
 "scene|rogers grocery, eure, gates county, north carolina": {
 "miss": true,
 "tried": "2026-12-06T18:36:20+00:00"
+},
+"scene|rural road near marmaduke, marmaduke, arkansas": {
+"miss": true,
+"tried": "2026-12-12T18:49:37+00:00"
+},
+"scene|scribner cemetery, raymond, new hampshire": {
+"miss": true,
+"tried": "2026-12-12T18:49:14+00:00"
+},
+"scene|secluded kudzu field, townville, south carolina": {
+"miss": true,
+"tried": "2026-12-12T18:48:59+00:00"
+},
+"scene|somerset county, maine": {
+"miss": true,
+"tried": "2026-12-12T18:49:55+00:00"
+},
+"scene|stagecoach road, middle township, new jersey": {
+"miss": true,
+"tried": "2026-12-12T18:48:49+00:00"
+},
+"scene|stillwater, stillwater, new york": {
+"miss": true,
+"tried": "2026-12-12T18:49:18+00:00"
+},
+"scene|sunbury, sunbury, pennsylvania": {
+"kind": "waterway/weir",
+"lat": 40.85012,
+"lon": -76.80668,
+"osm": "Adam T. Bower Memorial Dam, Upper Augusta Township, Northumberland County, Pennsylvania, 17876, United States",
+"tried": "2026-12-12T18:48:40+00:00"
+},
+"scene|trail to maple syrup camp, white earth, minnesota": {
+"miss": true,
+"tried": "2026-12-12T18:48:58+00:00"
+},
+"scene|union county, south carolina": {
+"miss": true,
+"tried": "2026-12-12T18:49:39+00:00"
+},
+"scene|veronica’s tavern parking lot, essex, vermont": {
+"miss": true,
+"tried": "2026-12-12T18:48:43+00:00"
+},
+"scene|wadsworth, lake county, illinois": {
+"miss": true,
+"tried": "2026-12-12T18:49:42+00:00"
+},
+"scene|water filtration plant, springfield, oregon": {
+"miss": true,
+"tried": "2026-12-12T18:49:11+00:00"
+},
+"scene|weaver lake, maple grove, minnesota": {
+"kind": "water/lake",
+"lat": 45.10984,
+"lon": -93.50126,
+"osm": "Weaver Lake, Maple Grove, Hennepin County, Minnesota, United States",
+"tried": "2026-12-12T18:49:44+00:00"
+},
+"scene|wiggins bridge, hinton, west virginia": {
+"kind": "highway/unclassified",
+"lat": 37.65229,
+"lon": -80.8611,
+"osm": "Willowwood-Wiggins Bridge, Hinton, Summers County, West Virginia, 24951, United States",
+"tried": "2026-12-12T18:49:33+00:00"
+},
+"scene|winnemucca, winnemucca, nevada": {
+"kind": "railway/station",
+"lat": 40.96885,
+"lon": -117.73233,
+"osm": "Winnemucca, West Railroad Street, Winnemucca, Humboldt County, Nevada, 89445, United States",
+"tried": "2026-12-12T18:49:03+00:00"
+},
+"scene|wisconsin highway 173, juneau county, wisconsin": {
+"miss": true,
+"tried": "2026-12-12T18:49:46+00:00"
+},
+"scene|wooded area in red springs, red springs, north carolina": {
+"miss": true,
+"tried": "2026-12-12T18:48:51+00:00"
+},
+"scene|wooded area near a water filtration plant, springfield, oregon": {
+"miss": true,
+"tried": "2026-12-12T18:49:10+00:00"
+},
+"scene|wooded area off stagecoach road, middle township, new jersey": {
+"miss": true,
+"tried": "2026-12-12T18:48:47+00:00"
+},
+"scene|woods near the hopper barn, walnut, mississippi": {
+"miss": true,
+"tried": "2026-12-12T18:49:07+00:00"
 },
 "scottsbluff|nebraska": {
 "kind": "boundary/administrative",
