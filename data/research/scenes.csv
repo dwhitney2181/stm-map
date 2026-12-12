@@ -59,3 +59,153 @@ episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 58,crime,Northampton VA Medical Center,"Northampton VA Medical Center, Leeds, Massachusetts",,,chatgpt,https://www.cbsnews.com/news/killer-nurse-gets-life/,The victims were patients at the VA hospital.,2026-12-06
 59,home,,,,,chatgpt,https://caselaw.findlaw.com/court/wa-court-of-appeals/1430291.html,The central case involved abuse and deaths at a private home.,2026-12-06
 60,body,Clear Boggy River in Choctaw County,"Clear Boggy River, Choctaw County, Oklahoma",,,chatgpt,https://www.ca10.uscourts.gov/sites/ca10/files/opinions/0101108819.pdf,Melissa Moody's remains were found beside a bridge over the river. The bridge is unnamed in the opinion.,2026-12-06
+61,home,,,,,chatgpt,https://www.washingtonpost.com/archive/local/2001/02/14/crime-38/bcb6ad8c-40f8-4560-9391-f5919909be52/,The cited source places the scene at a private residence.,2026-12-12
+62,home,,,,,chatgpt,https://law.justia.com/cases/arizona/supreme-court/2004/cr000595ap-2.html,The cited source places the scene at a private residence.,2026-12-12
+63,home,,,,,chatgpt,https://www.fox19.com/story/1036017/craven-trial-ends-in-hung-jury/,The cited source places the scene at a private residence.,2026-12-12
+64,home,,,,,chatgpt,https://www.newspapers.com/image/128986802/,Contemporary reporting places all three victims at the family farmstead.,2026-12-12
+65,crime,Parked vehicle in Sunbury,"Parked vehicle in Sunbury, Sunbury, Pennsylvania",,,chatgpt,https://www.cbsnews.com/news/craigslist-killing-couple-gets-life-in-prison/,The cited source places the fatal attack at this location.,2026-12-12
+66,unknown,,,,,chatgpt,https://law.justia.com/cases/missouri/supreme-court/1996/73774-0.html,The court places the recovery on a farm near Ludlow and does not identify a public site.,2026-12-12
+67,home,,,,,chatgpt,https://archives.mtexpress.com/2003/03-09-03/03-09-03doublehomicide.htm,The cited source places the scene at a private residence.,2026-12-12
+68,home,,,,,chatgpt,https://law.justia.com/cases/federal/appellate-courts/F3/65/1258/529255/,The cited source places the scene at a private residence.,2026-12-12
+69,home,,,,,chatgpt,https://clarkprosecutor.org/html/death/usexecute.htm,The cited source places the scene at a private residence.,2026-12-12
+70,home,,,,,chatgpt,https://www.latimes.com/archives/la-xpm-1994-03-18-mn-35665-story.html,The cited source places the scene at a private residence.,2026-12-12
+71,crime,Coachman Motor Inn,"Coachman Motor Inn, Kittery, Maine",,,chatgpt,https://law.justia.com/cases/maine/supreme-court/1990/569-a-2d-1218-0.html,The Maine Supreme Judicial Court places Lori Ward’s shooting behind the motel front desk.,2026-12-12
+72,unknown,,,,,chatgpt,https://news.sd.gov/news?id=news_kb_article_view&sysparm_article=KB0030394,Piper Streyle was abducted at home. The recovery site reported for Larisa Dumansky concerns a separate killing.,2026-12-12
+73,home,,,,,chatgpt,https://caselaw.findlaw.com/court/al-supreme-court/1325552.html,The cited source places the scene at a private residence.,2026-12-12
+74,home,,,,,chatgpt,https://law.justia.com/cases/nebraska/supreme-court/1999/1035-0.html,The cited source places the scene at a private residence.,2026-12-12
+75,home,,,,,chatgpt,https://www.foxnews.com/us/ri-man-gets-2-life-sentences-for-killing-parents-burying-bodies-in-backyard-cesspool,The cited source places the scene at a private residence.,2026-12-12
+76,home,,,,,chatgpt,https://law.justia.com/cases/arkansas/court-of-appeals/2012/cacr11-856.html,The cited source places the scene at a private residence.,2026-12-12
+77,home,,,,,chatgpt,https://law.justia.com/cases/louisiana/supreme-court/1982/81-ka-1566-0-1.html,The cited source places the scene at a private residence.,2026-12-12
+78,home,,,,,chatgpt,https://law.justia.com/cases/connecticut/supreme-court/2002/260cr67.html,The cited source places the scene at a private residence.,2026-12-12
+79,home,,,,,chatgpt,https://law.justia.com/cases/nevada/supreme-court/1996/24932-1.html,The cited source places the scene at a private residence.,2026-12-12
+80,home,,,,,chatgpt,https://www.dailyherald.com/20090504/news/jury-sequestered-in-villa-park-murder-case/,The cited source places the scene at a private residence.,2026-12-12
+81,home,,,,,chatgpt,https://law.justia.com/cases/south-carolina/supreme-court/2011/27048.html,The cited source places the scene at a private residence.,2026-12-12
+82,body,Oilfield access road north of US 550,"Oilfield access road north of US 550, Flora Vista, New Mexico",,,chatgpt,https://lre.unm.edu/additional-resources/teens-murderer.pdf,The cited source identifies this as the recovery area.,2026-12-12
+83,crime,Veronica’s Tavern parking lot,"Veronica’s Tavern parking lot, Essex, Vermont",,,chatgpt,https://law.justia.com/cases/vermont/supreme-court/1994/163-vt-8.html,The cited source places the fatal attack at this location.,2026-12-12
+84,home,,,,,chatgpt,https://law.justia.com/cases/minnesota/supreme-court/1995/c2-94-950-2.html,The cited source places the scene at a private residence.,2026-12-12
+85,home,,,,,chatgpt,https://caselaw.findlaw.com/court/tn-court-of-criminal-appeals/1172219.html,The cited source places the scene at a private residence.,2026-12-12
+86,home,,,,,chatgpt,https://law.justia.com/cases/montana/supreme-court/2000/1ccf2237-f061-4701-a677-70277e1976ab.html,The cited source places the scene at a private residence.,2026-12-12
+87,body,Grounds near Nitro High School,"Grounds near Nitro High School, Nitro, West Virginia",,,chatgpt,https://law.justia.com/cases/west-virginia/supreme-court/1970/12866-3.html,The cited source identifies this as the recovery area.,2026-12-12
+88,home,,,,,chatgpt,https://law.justia.com/cases/michigan/supreme-court/1996/100016-6.html,The cited source places the scene at a private residence.,2026-12-12
+89,home,,,,,chatgpt,https://law.justia.com/cases/oregon/court-of-appeals/1991/819-p-2d-732.html,The cited source places the scene at a private residence.,2026-12-12
+90,home,,,,,chatgpt,https://www.casemine.com/judgement/us/5914b30cadd7b04934763bee,The cited source places the scene at a private residence.,2026-12-12
+91,home,,,,,chatgpt,https://law.justia.com/cases/colorado/supreme-court/1983/81sa556-0.html,The cited source places the scene at a private residence.,2026-12-12
+92,crime,Dirt road near Camp Wood Road,"Camp Wood Road, Yavapai County, Arizona",,,chatgpt,https://caselaw.findlaw.com/court/az-supreme-court/1440491.html,The cited source places the fatal attack at this location.,2026-12-12
+93,crime,Wooded area off Stagecoach Road,"Wooded area off Stagecoach Road, Middle Township, New Jersey",,,chatgpt,https://www.newspapers.com/image/921363093/,Contemporary trial coverage describes a fatal attack in the woods and a nearby burial off the same road.,2026-12-12
+94,home,,,,,chatgpt,https://law.justia.com/cases/mississippi/supreme-court/2004/co17139.html,The cited source places the scene at a private residence.,2026-12-12
+95,home,,,,,chatgpt,https://exonerationregistry.org/cases/11922,The cited source places the scene at a private residence.,2026-12-12
+96,home,,,,,chatgpt,https://law.justia.com/cases/wyoming/supreme-court/2012/s-11-0281.html,The cited source places the scene at a private residence.,2026-12-12
+97,home,,,,,chatgpt,https://law.justia.com/cases/new-hampshire/supreme-court/2010/2010122cassa.html,The cited source places the scene at a private residence.,2026-12-12
+98,home,,,,,chatgpt,https://law.justia.com/cases/indiana/supreme-court/1996/52s00-9408-cr-00725-4.html,The cited source places the scene at a private residence.,2026-12-12
+99,home,,,,,chatgpt,https://law.justia.com/cases/florida/supreme-court/2015/sc11-476.html,The cited source places the scene at a private residence.,2026-12-12
+100,home,,,,,chatgpt,https://clarkprosecutor.org/html/death/usexecute.htm,The cited source places the scene at a private residence.,2026-12-12
+101,crime,Dolphin Fitness Club rear parking lot,"Dolphin Fitness Club rear parking lot, Amityville, New York",,,chatgpt,https://www.casemine.com/judgement/us/5914f0ebadd7b04934978545/amp,The cited source places the fatal attack at this location.,2026-12-12
+102,crime,Wooded area in Red Springs,"Wooded area in Red Springs, Red Springs, North Carolina",,,chatgpt,https://law.justia.com/cases/north-carolina/supreme-court/1989/504a84-0-0.html,The cited source places the fatal attack at this location.,2026-12-12
+103,home,,,,,chatgpt,https://law.justia.com/cases/iowa/court-of-appeals/2008/8-707.html,The cited source places the scene at a private residence.,2026-12-12
+104,home,,,,,chatgpt,https://www.oxygen.com/killer-couples/crime-news/andrew-jondle-murder-parents-cindy-lou-beck-psychic,The cited source places the scene at a private residence.,2026-12-12
+105,body,Excavation near Route 59 and North Avenue,"Illinois Route 59 and North Avenue, DuPage County, Illinois",,,chatgpt,https://www.casemine.com/judgement/us/59149691add7b049345e396f,The cited source identifies this as the recovery area.,2026-12-12
+106,home,,,,,chatgpt,https://www.cdcr.ca.gov/news/2019/12/30/condemned-inmate-phillip-jablonski-dies-of-unknown-cause/,The cited source places the scene at a private residence.,2026-12-12
+107,home,,,,,chatgpt,https://www.cdcr.ca.gov/news/2019/12/30/condemned-inmate-phillip-jablonski-dies-of-unknown-cause/,The cited source places the scene at a private residence.,2026-12-12
+108,body,Faith Tabernacle Church,"Faith Tabernacle Church, Nelsonville, Ohio",,,chatgpt,https://www.cbsnews.com/news/summer-inmans-body-found-in-church-septic-system/,The cited source identifies this as the recovery area.,2026-12-12
+109,home,,,,,chatgpt,https://law.justia.com/cases/missouri/supreme-court/1998/79566-0.html,The cited source places the scene at a private residence.,2026-12-12
+110,home,,,,,chatgpt,https://law.justia.com/cases/delaware/supreme-court/2006/72620.html,The cited source places the scene at a private residence.,2026-12-12
+111,home,,,,,chatgpt,https://law.georgia.gov/press-releases/2002-08-19/information-execution-wallace-marvin-fugate-iii,The cited source places the scene at a private residence.,2026-12-12
+112,body,Plantation Road near Fraziers Bottom,"Fraziers Bottom, Putnam County, West Virginia",,,chatgpt,https://www.newspapers.com/image/36800397/,"The Charleston Daily Mail places the recovery near Fraziers Bottom, about a mile off US 35.",2026-12-12
+113,home,,,,,chatgpt,https://law.justia.com/cases/washington/supreme-court/1984/49244-1-1.html,The cited source places the scene at a private residence.,2026-12-12
+114,home,,,,,chatgpt,https://law.justia.com/cases/wisconsin/supreme-court/1979/76-452-c-7.html,The cited source places the scene at a private residence.,2026-12-12
+115,home,,,,,chatgpt,https://www.cbsnews.com/news/pa-teen-pleads-guilty-to-2-murders/,The cited source places the scene at a private residence.,2026-12-12
+116,home,,,,,chatgpt,https://caselaw.findlaw.com/court/us-1st-circuit/1533962.html,The cited source places the scene at a private residence.,2026-12-12
+117,crime,Harmony Missionary Baptist Church parking lot,"Harmony Missionary Baptist Church, Walker County, Alabama",,,chatgpt,https://caselaw.findlaw.com/court/al-court-of-criminal-appeals/1300254.html,The cited source places the fatal attack at this location.,2026-12-12
+118,home,,,,,chatgpt,https://law.justia.com/cases/arizona/supreme-court/1991/cr-88-0301-ap-2.html,The cited source places the scene at a private residence.,2026-12-12
+119,home,,,,,chatgpt,https://caselaw.findlaw.com/court/ky-supreme-court/1273310.html,The cited source places the scene at a private residence.,2026-12-12
+120,home,,,,,chatgpt,https://law.justia.com/cases/utah/supreme-court/2005/pinder030405.html,The cited source places the scene at a private residence.,2026-12-12
+121,home,,,,,chatgpt,https://www.tdcj.texas.gov/death_row/dr_info/thurmondkeith.html,The cited source places the scene at a private residence.,2026-12-12
+122,home,,,,,chatgpt,https://www.idahostatesman.com/news/local/crime/article230363019.html,The cited source places the scene at a private residence.,2026-12-12
+123,crime,Trail to maple syrup camp,"Trail to maple syrup camp, White Earth, Minnesota",,,chatgpt,https://law.justia.com/cases/minnesota/supreme-court/2010/opa081521-0630.html,The cited source places the fatal attack at this location.,2026-12-12
+124,crime,Secluded kudzu field,"Secluded kudzu field, Townville, South Carolina",,,chatgpt,https://law.justia.com/cases/south-carolina/supreme-court/2007/26243.html,The cited source places the fatal attack at this location.,2026-12-12
+125,crime,Black Bear Inn,"Black Bear Inn, Newry, Maine",,,chatgpt,https://caselaw.findlaw.com/court/me-supreme-judicial-court/1377622.html,The Maine opinion places the central cluster of deaths at the inn.,2026-12-12
+126,home,,,,,chatgpt,https://law.justia.com/cases/louisiana/supreme-court/1979/376-so-2d-300-1.html,The cited source places the scene at a private residence.,2026-12-12
+127,body,Connecticut River at the Vermont–New Hampshire border,"Connecticut River, Waterford, Vermont",,,chatgpt,https://www.wbur.org/news/2012/03/28/snow-plow-driver-wife-charged-in-vt-woman-death,The cited source identifies this as the recovery area.,2026-12-12
+128,home,,,,,chatgpt,https://law.justia.com/cases/nebraska/supreme-court/2016/s-15-045.html,The cited source places the scene at a private residence.,2026-12-12
+129,home,,,,,chatgpt,https://www.nhregister.com/news/article/Fourth-murder-charge-for-Guilford-man-11693162.php,The cited source places the scene at a private residence.,2026-12-12
+130,home,,,,,chatgpt,https://law.justia.com/cases/federal/appellate-courts/ca6/14-2035/14-2035-2016-03-11.html,The cited source places the scene at a private residence.,2026-12-12
+131,body,Desert outside Winnemucca,"Desert outside Winnemucca, Winnemucca, Nevada",,,chatgpt,https://law.justia.com/cases/nevada/supreme-court/1993/21271-1-0.html,The cited source identifies this as the recovery area.,2026-12-12
+132,home,,,,,chatgpt,https://www.newspapers.com/image/283222913/,The cited source places the scene at a private residence.,2026-12-12
+133,home,,,,,chatgpt,https://law.justia.com/cases/arkansas/supreme-court/1988/cr-87-168-1-0.html,The cited source places the scene at a private residence.,2026-12-12
+134,crime,Field near Byers,"Field near Byers, Byers, Colorado",,,chatgpt,https://law.justia.com/cases/colorado/supreme-court/1990/87sa288-0.html,The cited source places the fatal attack at this location.,2026-12-12
+135,home,,,,,chatgpt,https://law.justia.com/cases/virginia/supreme-court/2001/1001879.html,The cited source places the scene at a private residence.,2026-12-12
+136,home,,,,,chatgpt,https://law.justia.com/cases/new-mexico/supreme-court/1994/21941-0.html,The cited source places the scene at a private residence.,2026-12-12
+137,crime,Harbourtowne Resort,"Harbourtowne Resort, St. Michaels, Maryland",,,chatgpt,https://caselaw.findlaw.com/court/md-court-of-special-appeals/1373905.html,The court places Steven Hricko’s death in a guest room at the resort.,2026-12-12
+138,body,Woods near the Hopper barn,"Woods near the Hopper barn, Walnut, Mississippi",,,chatgpt,https://law.justia.com/cases/mississippi/supreme-court/1998/conv4724.html,The cited source identifies this as the recovery area.,2026-12-12
+139,home,,,,,chatgpt,https://law.justia.com/cases/rhode-island/superior-court/2001/99-0341.html,The cited source places the scene at a private residence.,2026-12-12
+140,home,,,,,chatgpt,https://law.justia.com/cases/federal/appellate-courts/F3/103/1338/518222/,The cited source places the scene at a private residence.,2026-12-12
+141,body,Wooded area near a water filtration plant,"Wooded area near a water filtration plant, Springfield, Oregon",,,chatgpt,https://law.justia.com/cases/oregon/supreme-court/1991/311-or-274.html,The cited source identifies this as the recovery area.,2026-12-12
+142,body,Logging road on the Houston–Dickson county line,"Logging road on the Houston–Dickson county line, Dickson, Tennessee",,,chatgpt,https://caselaw.findlaw.com/court/tn-supreme-court/1273339.html,The cited source identifies this as the recovery area.,2026-12-12
+143,home,,,,,chatgpt,https://law.justia.com/cases/new-jersey/supreme-court/1990/120-n-j-263-0.html,The cited source places the scene at a private residence.,2026-12-12
+144,home,,,,,chatgpt,https://law.justia.com/cases/iowa/court-of-appeals/1992/91-1375-0.html,Jennifer Johnson was found in the family home. The opinion describes a separate recovery site for Robb Johnson.,2026-12-12
+145,body,Scribner Cemetery,"Scribner Cemetery, Raymond, New Hampshire",,,chatgpt,https://law.justia.com/cases/new-hampshire/supreme-court/1995/93-795.html,The cited source identifies this as the recovery area.,2026-12-12
+146,unknown,,,,,chatgpt,https://law.justia.com/cases/kansas/supreme-court/1998/78721.html,The sentencing decision establishes the killing but does not identify the scene.,2026-12-12
+147,body,Burned vehicle recovered in Long Branch,"Long Branch, New Jersey",,,chatgpt,https://law.justia.com/cases/new-jersey/appellate-division-unpublished/2025/a-3714-22.html,Moore was killed at a home and later recovered from the trunk of a burned vehicle.,2026-12-12
+148,home,,,,,chatgpt,https://law.justia.com/cases/florida/supreme-court/1993/77667-0.html,The cited source places the scene at a private residence.,2026-12-12
+149,body,Recovery site in Stillwater,"Recovery site in Stillwater, Stillwater, New York",,,chatgpt,https://caselaw.findlaw.com/court/ny-supreme-court/1293698.html,The cited source identifies this as the recovery area.,2026-12-12
+150,crime,Frito-Lay distribution center,"Frito-Lay distribution center, Rome, Georgia",,,chatgpt,https://www.wsbtv.com/news/woman-admits-killing-husband-in-love-triangle/241793877/,The cited source places the fatal attack at this location.,2026-12-12
+151,home,,,,,chatgpt,https://law.justia.com/cases/indiana/court-of-appeals/2009/05140902mgr.html,The cited source places the scene at a private residence.,2026-12-12
+152,home,,,,,chatgpt,https://law.justia.com/cases/washington/supreme-court/1983/49260-3-1.html,The cited source places the scene at a private residence.,2026-12-12
+153,body,Wooded recovery site in Butler County,"Butler County, Pennsylvania",,,chatgpt,https://law.justia.com/cases/ohio/supreme-court-of-ohio/1997/1997-ohio-204.html,The cited source identifies this as the recovery area.,2026-12-12
+154,home,,,,,chatgpt,https://okcca.net/cases/1993/OK-CR-49/,The cited source places the scene at a private residence.,2026-12-12
+155,body,Woodland near a pond in Hoke County,"Hoke County, North Carolina",,,chatgpt,https://law.justia.com/cases/north-carolina/supreme-court/1990/365a87-0.html,The cited source identifies this as the recovery area.,2026-12-12
+156,body,Waters off Children’s Island,"Children's Island, Marblehead, Massachusetts",,,chatgpt,https://law.justia.com/cases/massachusetts/court-of-appeals/volumes/41/41massappct321.html,The cited source identifies this as the recovery area.,2026-12-12
+157,home,,,,,chatgpt,https://law.justia.com/cases/wisconsin/court-of-appeals/1998/11863.html,The cited source places the scene at a private residence.,2026-12-12
+158,body,Well on Ostle Loop,"Ostle Loop, Livingston County, Kentucky",,,chatgpt,https://cases.justia.com/kentucky/supreme-court/2007-04-19-2005-SC-000412-MR.pdf?ts=1396122844#page=2,The cited source identifies this as the recovery area.,2026-12-12
+159,crime,Blue Mist Motel,"Blue Mist Motel, Florence, Arizona",,,chatgpt,https://law.justia.com/cases/arizona/supreme-court/1987/6558-2.html,The cited source places the fatal attack at this location.,2026-12-12
+160,home,,,,,chatgpt,https://law.justia.com/cases/missouri/court-of-appeals/1994/17970-1.html,The cited source places the scene at a private residence.,2026-12-12
+161,body,Roadside ditch outside Nashville,"Roadside ditch outside Nashville, Nashville, Michigan",,,chatgpt,https://law.justia.com/cases/michigan/supreme-court/1993/90889-6.html,The cited source identifies this as the recovery area.,2026-12-12
+162,home,,,,,chatgpt,https://www.ourmidland.com/news/article/Judge-Says-Killer-Doctor-Insane-7067177.php,The cited source places the scene at a private residence.,2026-12-12
+163,home,,,,,chatgpt,https://www.houstonchronicle.com/news/houston-texas/crime/article/nbc-dateline-humble-texas-19841244.php,The cited source places the scene at a private residence.,2026-12-12
+164,home,,,,,chatgpt,https://law.justia.com/cases/florida/supreme-court/1993/76262-0.html,The cited source places the scene at a private residence.,2026-12-12
+165,body,Augustine Beach marsh,"Augustine Beach marsh, Port Penn, Delaware",,,chatgpt,https://law.justia.com/cases/delaware/superior-court/2007/91750-1.html,The cited source identifies this as the recovery area.,2026-12-12
+166,home,,,,,chatgpt,https://law.justia.com/cases/utah/supreme-court/2007/laffertyv091407.html,The cited source places the scene at a private residence.,2026-12-12
+167,body,Old Walerga Road near Baseline Road,"Old Walerga Road near Baseline Road, Antelope, California",,,chatgpt,https://www.placer.ca.gov/3324/_1292009,The cited source identifies this as the recovery area.,2026-12-12
+168,crime,Allotment in Mexborough,"Allotment in Mexborough, Mexborough, South Yorkshire, England",,,chatgpt,https://www.sheffieldtribune.co.uk/no-one-knows-what-really-happened/,The cited source places the fatal attack at this location.,2026-12-12
+169,body,Wiggins Bridge,"Wiggins Bridge, Hinton, West Virginia",,,chatgpt,https://law.justia.com/cases/west-virginia/supreme-court/1988/17467-5.html,The cited source identifies this as the recovery area.,2026-12-12
+170,crime,East bank campsite on the Mississippi River,"East bank campsite on the Mississippi River, St. Cloud, Minnesota",,,chatgpt,https://law.justia.com/cases/minnesota/supreme-court/1989/c8-88-2659-2.html,The cited source places the fatal attack at this location.,2026-12-12
+171,home,,,,,chatgpt,https://law.justia.com/cases/alabama/court-of-appeals-criminal/1989/562-so-2d-1365-0.html,The cited source places the scene at a private residence.,2026-12-12
+172,home,,,,,chatgpt,https://law.justia.com/cases/idaho/supreme-court-criminal/2011/34667.html,The cited source places the scene at a private residence.,2026-12-12
+173,crime,Rural road near Marmaduke,"Rural road near Marmaduke, Marmaduke, Arkansas",,,chatgpt,https://law.justia.com/cases/arkansas/supreme-court/1982/cr-82-12-1.html,The cited source places the fatal attack at this location.,2026-12-12
+174,home,,,,,chatgpt,https://www.exonerationregistry.org/cases/10892,The cited source places the scene at a private residence.,2026-12-12
+175,home,,,,,chatgpt,https://law.justia.com/cases/pennsylvania/supreme-court/2007/j-178-2006mo.html,The cited source places the scene at a private residence.,2026-12-12
+176,body,Rural road in Union County,"Union County, South Carolina",,,chatgpt,https://www.exonerationregistry.org/cases/4371?form=DonateNow,The cited source identifies this as the recovery area.,2026-12-12
+177,home,,,,,chatgpt,https://law.justia.com/cases/nebraska/supreme-court/1993/891-0.html,The cited source places the scene at a private residence.,2026-12-12
+178,crime,Big Red gas station,"Big Red gas station, Middle River, Maryland",,,chatgpt,https://www.washingtonpost.com/archive/local/1993/10/31/thanos-waits-to-die-as-a-md-storm-rises/0665b6f3-8d33-451f-87e5-7d8d8ea0d21a/,The cited source places the fatal attack at this location.,2026-12-12
+179,home,,,,,chatgpt,https://www.co7da.org/gcso-millison/,The cited source places the scene at a private residence.,2026-12-12
+180,home,,,,,chatgpt,https://s3.amazonaws.com/content.newsok.com/documents/s23bryanaff.pdf,The cited source places the scene at a private residence.,2026-12-12
+181,body,Lamoille River,"Lamoille River, Vermont",,,chatgpt,https://law.justia.com/cases/vermont/supreme-court/1994/op92-039.html,The cited source identifies this as the recovery area.,2026-12-12
+182,home,,,,,chatgpt,https://www.casemine.com/judgement/us/5914bb4aadd7b04934795d44,The cited source places the scene at a private residence.,2026-12-12
+183,home,,,,,chatgpt,https://www.newspapers.com/image/385149609/,The cited source places the scene at a private residence.,2026-12-12
+184,body,Recovery site near Wadsworth,"Wadsworth, Lake County, Illinois",,,chatgpt,https://cdn.townweb.com/villageofbristol.org/wp-content/uploads/2018/10/SOS819OCR1995Magwitz209.pdf#page=47,Contemporary reporting identifies Wadsworth as the area where some of Frobel’s remains were recovered.,2026-12-12
+185,home,,,,,chatgpt,https://caselaw.findlaw.com/court/ct-supreme-court/1131876.html,The cited source places the scene at a private residence.,2026-12-12
+186,home,,,,,chatgpt,https://dailyiowan.lib.uiowa.edu/DI/1992/di1992-03-13.pdf#page=3,The cited source places the scene at a private residence.,2026-12-12
+187,home,,,,,chatgpt,https://case-law.vlex.com/vid/state-v-mease-no-899802735,The cited source places the scene at a private residence.,2026-12-12
+188,body,Weaver Lake,"Weaver Lake, Maple Grove, Minnesota",,,chatgpt,https://law.justia.com/cases/minnesota/supreme-court/1982/81-591-1.html,The cited source identifies this as the recovery area.,2026-12-12
+189,home,,,,,chatgpt,https://nij.ojp.gov/topics/articles/what-you-cant-see-might-solve-case,The cited source places the scene at a private residence.,2026-12-12
+190,home,,,,,chatgpt,https://law.justia.com/cases/virginia/supreme-court/1999/1981394.html,The cited source places the scene at a private residence.,2026-12-12
+191,body,Recovery site near a church in Brookville,"Brookville, Indiana",,,chatgpt,https://archives.nd.edu/Observer/1987-02-19_v21_095.pdf#page=2,The cited source identifies this as the recovery area.,2026-12-12
+192,body,Logging road off Wisconsin Highway 173,"Wisconsin Highway 173, Juneau County, Wisconsin",,,chatgpt,https://www.newspapers.com/image/273358591/,The Wausau Daily Herald places the search and recovery along a logging road six miles south of the county line.,2026-12-12
+193,home,,,,,chatgpt,https://law.justia.com/cases/montana/supreme-court/2010/241c2371-37bc-4198-9d77-f504665af71c.html,The cited source places the scene at a private residence.,2026-12-12
+194,home,,,,,chatgpt,https://law.justia.com/cases/nebraska/supreme-court/1977/40642-1.html,The cited source places the scene at a private residence.,2026-12-12
+195,home,,,,,chatgpt,https://law.justia.com/cases/indiana/supreme-court/1986/983s324-2.html,The cited source places the scene at a private residence.,2026-12-12
+196,body,Ditch off Palmer Road,"Palmer Road, Sarasota County, Florida",,,chatgpt,https://law.justia.com/cases/florida/supreme-court/1989/70004-0.html,The cited source identifies this as the recovery area.,2026-12-12
+197,home,,,,,chatgpt,https://law.justia.com/cases/arizona/supreme-court/2000/cr980510-1.html,The cited source places the scene at a private residence.,2026-12-12
+198,home,,,,,chatgpt,https://law.justia.com/cases/massachusetts/supreme-court/volumes/409/409mass553.html,The cited source places the scene at a private residence.,2026-12-12
+199,unknown,,,,,chatgpt,https://law.justia.com/cases/alabama/supreme-court/1985/484-so-2d-485-1.html,The opinion documents arsenic poisoning but does not establish where the fatal dose was administered.,2026-12-12
+200,home,,,,,chatgpt,https://law.justia.com/cases/michigan/supreme-court/1985/67269-4.html,The cited source places the scene at a private residence.,2026-12-12
+201,unknown,,,,,chatgpt,https://law.justia.com/cases/west-virginia/supreme-court/1990/19401-5.html,The court describes evidence that Ford was lured to a trailer. The killing site remains uncertain and her body was never recovered.,2026-12-12
+202,body,Redbone cornfield,"Redbone cornfield, Barnesville, Georgia",,,chatgpt,https://barnesville.com/jennifer-clark-back-at-lamar-jail/,The cited source identifies this as the recovery area.,2026-12-12
+203,home,,,,,chatgpt,https://www.wmur.com/article/robert-mclaughlin-robert-cushing-21924/46859455,The cited source places the scene at a private residence.,2026-12-12
+204,crime,Immanuel Baptist Church parking lot,"Immanuel Baptist Church parking lot, Clinton, North Carolina",,,chatgpt,https://law.justia.com/cases/north-carolina/supreme-court/1991/245a90-0.html,The cited source places the fatal attack at this location.,2026-12-12
+205,body,Water-retention tank in Randolph Township,"Randolph Township, New Jersey",,,chatgpt,https://case-law.vlex.com/vid/state-v-koedatich-888885999,The cited source identifies this as the recovery area.,2026-12-12
+206,body,Burial site by Moses Lake,"Burial site by Moses Lake, Moses Lake, Washington",,,chatgpt,https://law.justia.com/cases/federal/appellate-courts/F3/232/1197/514828/,The cited source identifies this as the recovery area.,2026-12-12
+207,home,,,,,chatgpt,https://law.justia.com/cases/pennsylvania/supreme-court/2004/j-5-2002mo.html,The cited source places the scene at a private residence.,2026-12-12
+208,home,,,,,chatgpt,https://law.justia.com/cases/delaware/supreme-court/1991/588-a-2d-1138-5.html,The cited source places the scene at a private residence.,2026-12-12
+209,body,Ravine by Murphy Hollow Road,"Ravine by Murphy Hollow Road, Whiteside, Tennessee",,,chatgpt,https://law.justia.com/cases/tennessee/supreme-court/1990/793-s-w-2d-236-2.html,The cited source identifies this as the recovery area.,2026-12-12
+210,body,Logging-road recovery site,"Somerset County, Maine",,,chatgpt,https://www.bangordailynews.com/2008/12/29/news/mainer-who-served-time-for-manslaughter-in-jail/,The Bangor Daily News places the recovery near a logging road more than twenty miles from the home.,2026-12-12
