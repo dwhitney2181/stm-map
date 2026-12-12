@@ -6,6 +6,7 @@ build.py and validate_research.py; RESEARCH.md ("Scenes") has the rules.
 """
 import csv
 import math
+import re
 import os
 
 FILE = os.path.join(os.path.dirname(__file__), "..", "data", "research", "scenes.csv")
@@ -26,6 +27,24 @@ RESIDENTIAL = ("building/house", "building/residential", "building/detached", "b
 # Kinds of places that keep a street address but aren't homes.
 PUBLIC_WITH_ADDRESS = ("amenity", "shop", "tourism", "office", "leisure", "historic", "craft",
                        "healthcare", "railway", "aeroway", "club", "emergency")
+
+
+# Results that are a whole area, not a spot: a pin there would only look precise.
+AREA = ("boundary/", "place/county", "place/state", "place/region", "place/province", "place/city",
+        "place/town", "place/municipality", "place/borough", "place/suburb", "place/quarter",
+        "place/neighbourhood", "landuse/")
+_LEAD = re.compile(r"^.*\b(?:off|near|by|outside|on|at|in|along|behind|beside)\s+(?:the\s+|a\s+)?(.+)$", re.I)
+
+
+def candidates(query):
+    """The query as written, then (if its first part starts with a description such as
+    "Wooded area off Stagecoach Road") the same query from the named place on."""
+    out = [query]
+    first, _, rest = query.partition(",")
+    m = _LEAD.match(first.strip())
+    if m and m.group(1).strip().lower() != first.strip().lower():
+        out.append(m.group(1).strip() + ("," + rest if rest else ""))
+    return out
 
 
 def read(path=FILE):
@@ -52,7 +71,7 @@ def km(lat1, lon1, lat2, lon2):
 def public_result(res):
     """True if an OpenStreetMap search result is safe to pin (not a home)."""
     kind = f'{res.get("category", "")}/{res.get("type", "")}'
-    if kind in RESIDENTIAL:
+    if kind in RESIDENTIAL or kind.startswith(AREA):
         return False
     if (res.get("address") or {}).get("house_number") and res.get("category") not in PUBLIC_WITH_ADDRESS:
         return False

@@ -529,10 +529,20 @@ class Geocoder:
 
     def scene(self, query, near):
         """A public place near the town (data/research/scenes.csv), or None.
-        Never returns a home: see scenes.public_result."""
+        Never returns a home or a whole area: see scenes.public_result."""
+        for q in scenes.candidates(query):
+            hit = self._scene_one(q, near)
+            if hit:
+                return hit
+        return None
+
+    def _scene_one(self, query, near):
         ck = f"scene|{query}".lower()
         hit = self.cache.get(ck)
         if hit and "lat" in hit:
+            if not scenes.public_result({"category": hit.get("kind", "/").split("/")[0],
+                                         "type": hit.get("kind", "/").split("/")[1]}):
+                return None
             return hit if scenes.km(near["lat"], near["lon"], hit["lat"], hit["lon"]) <= scenes.MAX_KM else None
         if hit and hit.get("miss"):
             try:
