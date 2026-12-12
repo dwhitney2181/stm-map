@@ -109,6 +109,14 @@ episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 - If public sources don't say where it happened, Desmond's Newspapers.com subscription (through his browser) is fair game. Cite pages as `https://www.newspapers.com/image/ID/`.
 - If both the killing and the discovery were in public places, use `crime`. With several victims or places, use the one the episode centers on.
 - Vague is fine: "a ditch along Highway 20 east of town" can be `Highway 20 east of Sisters`. Don't guess a spot the sources don't support; use `unknown`.
+
+**Making the pin land.** The build looks up `query` on OpenStreetMap and only accepts a result that *is* the named place (it shares a distinctive word with it and is the right kind: a road for a road, water for a river, lodging for a motel). So:
+- Check every `query` on https://www.openstreetmap.org (search box) before committing. If the right place comes up, keep it.
+- Use names OpenStreetMap knows: the place's current name, the business's street address (`Blue Mist Motel, 40 S Pinal Pkwy, Florence, Arizona` is fine for a business), or the nearest named road or intersection (`Stagecoach Road and Court House-South Dennis Road, Middle Township, New Jersey`). Don't start `query` with a description ("Wooded area off…"); that goes in `label`.
+- If the place is gone or isn't on the map, but the sources say where it was (an address, "the old motel on Route 1 at the town line", a mile marker), find that spot on openstreetmap.org and put its coordinates in `lat`/`lon` (right-click → "Show address", or the numbers in the page URL), with `query` blank and a note saying how you placed it.
+- For a river, lake or long road, give the spot along it the sources describe (bridge, boat ramp, crossroad) as coordinates; the middle of a long feature can be miles off.
+- Never place coordinates on a house, and never use coordinates the sources don't support. If you can't place it honestly, leave it unpinned: the town-center pin is fine.
+- Open fixes for earlier batches are in `data/research/review-notes/scene-fixes.md`.
 - A business that is also someone's home (a farm stand at the farmhouse, a motel the owner lives in) counts as `home`.
 - Change only `scenes.csv`. Branch `chatgpt/scenes-X-Y`, at most 100 episodes per pull request, titled `Scenes: episodes X–Y`. Start at episode 1. Weekly research adds a row for each new episode too.
 
