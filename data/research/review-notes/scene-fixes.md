@@ -158,6 +158,6 @@ For each row:
 ## Home pins that landed on the wrong kind of place (Dec 13, 2026)
 
 The build now refuses a home pin that lands on a park, field, river, natural feature or land-use area, or on some other house on the road when no house number is given (`scenes.home_kind_ok`). Farmville (#602) had landed on First Avenue Field. The rows below now fall back to the street or the town. Fix their `query` if a source gives something better:
-- [ ] #282 `Johns Creek, Pike County, Kentucky` matched the creek itself. Give the road or address the source states.
-- [ ] #660 `Johnson Lane area, Nevada` matched an OHV park. Give the street the source states, or blank `query` (town pin).
-- [ ] #755 `Apartment 4, Nebraska` isn't a searchable place. Give the complex's street address from the source, or blank `query`.
+- [x] #282 `Johns Creek, Pike County, Kentucky` matched the creek itself. Give the road or address the source states. Done (PR #93): no road in sources, town pin.
+- [x] #660 `Johnson Lane area, Nevada` matched an OHV park. Give the street the source states, or blank `query` (town pin). Done (PR #93): 2800 Wildhorse, per the Record-Courier.
+- [x] #755 `Apartment 4, Nebraska` isn't a searchable place. Give the complex's street address from the source, or blank `query`. Done (PR #93): 212 North Sixth Street.
