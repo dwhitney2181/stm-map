@@ -4409,6 +4409,14 @@
 "osm": "Children's Island, Marblehead, Essex County, Massachusetts, United States",
 "tried": "2026-12-12T18:54:43+00:00"
 },
+"scene|china camp state park, california": {
+"kind": "leisure/nature_reserve",
+"lat": 37.99896,
+"lon": -122.49033,
+"name": "China Camp State Park",
+"osm": "China Camp State Park, San Rafael, Marin County, California, United States",
+"tried": "2026-12-13T02:10:36+00:00"
+},
 "scene|clear boggy river, choctaw county, oklahoma": {
 "miss": true,
 "tried": "2026-12-06T19:08:49+00:00"
@@ -4542,6 +4550,14 @@
 "osm": "Harry Strunk Lake, Frontier County, Nebraska, United States",
 "tried": "2026-12-13T01:35:11+00:00"
 },
+"scene|hedgehog park, salem, new hampshire": {
+"kind": "leisure/park",
+"lat": 42.7631,
+"lon": -71.24416,
+"name": "Hedgehog Park",
+"osm": "Hedgehog Park, Salem, Rockingham County, New Hampshire, United States",
+"tried": "2026-12-13T02:10:33+00:00"
+},
 "scene|hoke county, north carolina": {
 "miss": true,
 "tried": "2026-12-12T18:49:21+00:00"
@@ -4586,6 +4602,22 @@
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
 },
+"scene|kaw wildlife area, kansas": {
+"kind": "leisure/nature_reserve",
+"lat": 37.03964,
+"lon": -96.98167,
+"name": "Kaw Wildlife Area",
+"osm": "Kaw Wildlife Area, Cowley County, Kansas, United States",
+"tried": "2026-12-13T02:10:35+00:00"
+},
+"scene|la paloma golf club, tucson, arizona": {
+"kind": "leisure/golf_course",
+"lat": 32.31578,
+"lon": -110.90882,
+"name": "La Paloma Golf Club",
+"osm": "La Paloma Golf Club, 3660, East Sunrise Drive, Catalina Foothills, Tucson, Pima County, Arizona, 85718, United States",
+"tried": "2026-12-13T02:10:39+00:00"
+},
 "scene|lamoille river, vermont": {
 "kind": "waterway/river",
 "lat": 44.62978,
@@ -4614,6 +4646,14 @@
 "lon": -1.28852,
 "osm": "Mexborough, Station Road, Denaby, Mexborough, Doncaster, South Yorkshire, England, S64 9AQ, United Kingdom",
 "tried": "2026-12-12T18:49:32+00:00"
+},
+"scene|mineral spring cemetery, pawtucket, rhode island": {
+"kind": "landuse/cemetery",
+"lat": 41.87631,
+"lon": -71.39256,
+"name": "Mineral Spring Cemetery",
+"osm": "Mineral Spring Cemetery, Pawtucket, Providence County, Rhode Island, United States",
+"tried": "2026-12-13T02:10:40+00:00"
 },
 "scene|mississippi river, minnesota": {
 "miss": true,
@@ -4817,6 +4857,22 @@
 "lon": -76.80668,
 "osm": "Adam T. Bower Memorial Dam, Upper Augusta Township, Northumberland County, Pennsylvania, 17876, United States",
 "tried": "2026-12-12T18:48:40+00:00"
+},
+"scene|tomerong state forest, new south wales": {
+"kind": "landuse/forest",
+"lat": -35.02552,
+"lon": 150.60861,
+"name": "Tomerong State Forest",
+"osm": "Tomerong State Forest, Falls Creek, New South Wales, 2540, Australia",
+"tried": "2026-12-13T02:10:34+00:00"
+},
+"scene|towne baptist church, maryland": {
+"kind": "amenity/place_of_worship",
+"lat": 39.42289,
+"lon": -76.35343,
+"name": "Towne Baptist Church",
+"osm": "Towne Baptist Church, 536, Trimble Road, Joppatowne, Harford County, Maryland, 21085, United States",
+"tried": "2026-12-13T02:10:37+00:00"
 },
 "scene|trail to maple syrup camp, minnesota": {
 "miss": true,
