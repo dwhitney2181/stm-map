@@ -542,7 +542,7 @@ class Geocoder:
             return (scenes.public_result({"category": cat, "type": typ})
                     and scenes.matches(named, kind, name))
 
-        for q in scenes.candidates(query):
+        for q in (scenes.home_candidates(query) if home else scenes.candidates(query)):
             ck = f"{'home' if home else 'scene'}|{q}".lower()
             hit = self.cache.get(ck)
             if hit and "lat" in hit:

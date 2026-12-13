@@ -130,10 +130,36 @@ STREETISH = re.compile(r"^\s*\d+\s+\w|\b(road|rd|street|avenue|ave|drive|lane|ln
                        r"circle|boulevard|blvd|place|trail|pike|terrace|parkway|loop|run|hollow)\b", re.I)
 
 
+ORDINALS = {"first": "1st", "second": "2nd", "third": "3rd", "fourth": "4th", "fifth": "5th", "sixth": "6th",
+            "seventh": "7th", "eighth": "8th", "ninth": "9th", "tenth": "10th", "northwest": "nw",
+            "northeast": "ne", "southwest": "sw", "southeast": "se", "saint": "st"}
+
+
+def _toks(text):
+    out = []
+    for w in re.findall(r"[a-z0-9]+", (text or "").lower().replace("'", "").replace("\u2019", "")):
+        w = ORDINALS.get(w, w)
+        out.append(w[:-1] if len(w) > 4 and w.endswith("s") else w)  # "Leonards" = "Leonard's"
+    return out
+
+
 def home_match(named, display):
     """Does an OpenStreetMap result plausibly sit at the home's address? It mustn't be a whole
-    town or county, and its full address must share a distinctive word (the street name)."""
-    words = {w for w in re.findall(r"[a-z0-9]+", named.lower())
-             if (len(w) >= 4 and w not in GENERIC) or w.isdigit()}  # "County Road 89" -> {"89"}
-    got = set(re.findall(r"[a-z0-9]+", (display or "").lower()))
-    return bool(words) and bool(words & got)
+    town or county (checked by the caller), and its address must share a distinctive word (the
+    street name, or a road number). An all-generic name ("Loop Road") must match exactly."""
+    words = {w for w in _toks(named) if (len(w) >= 4 and w not in GENERIC) or any(c.isdigit() for c in w)}
+    got = set(_toks(display))
+    if not words:
+        first = (display or "").split(",")
+        first = first[1] if first[0].strip().isdigit() and len(first) > 1 else first[0]
+        return _toks(first) == [w for w in _toks(named) if not w.isdigit()]
+    return bool(words & got)
+
+
+def home_candidates(query):
+    """Searches for a home: as written, then without the house number (the street still places it)."""
+    out = candidates(query)
+    bare = re.sub(r"^\s*\d+[a-z]?\s+(?=\D)", "", query, flags=re.I)
+    if bare != query:
+        out += [q for q in candidates(bare) if q not in out]
+    return out
