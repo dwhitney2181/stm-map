@@ -35,4 +35,4 @@ Applied from the quoted Steamboat Radio line, QA note deleted: #751 Coit's June 
 - #759 checked against the Illinois appellate order (2025 IL App (5th) 230221-U), the Daily Herald/AP and KFVS: disappearance date, 40 + 5 consecutive (45) on top of the separate 20-year term, Dec 2019 jury trial, the accident claim and the cremation promise all hold up.
 - #760 checked against both Delaware opinions (2011 Supreme Court, 2015 Superior Court): Aug 13 killing, pronounced Aug 14, blunt force trauma, the three convictions, Oct 30, 2009 verdict, the missed rehearsal and the `sexual` warning (cucumbers inserted in the corpse) all hold up.
 - For next time: #760's victim age is in the 2015 opinion (Mumford was 44); fill it rather than noting it as unverified. The WMDT link for the 2017 resentencing now redirects to the homepage; swap in a working source when one turns up.
-- No `scenes.csv` rows again (757–760 all missing). Weekly PRs must add one per new episode (RESEARCH.md, "Scenes").
+- The PR itself had no `scenes.csv` rows; 757–760 came in through the scenes pass (PR #90). Weekly PRs should still add one per new episode (RESEARCH.md, "Scenes").
