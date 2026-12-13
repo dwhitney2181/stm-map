@@ -2657,6 +2657,14 @@
 "osm": "209, West Greenwood Avenue, Woodstock, McHenry County, Illinois, 60098, United States",
 "tried": "2026-12-13T19:26:01+00:00"
 },
+"home|212 north sixth street, beatrice, nebraska": {
+"kind": "place/house",
+"lat": 40.26775,
+"lon": -96.74662,
+"name": "212",
+"osm": "212, North 6th Street, Beatrice, Gage County, Nebraska, 68310, United States",
+"tried": "2026-12-13T21:58:08+00:00"
+},
 "home|2168 three bear road, idaho": {
 "kind": "place/house",
 "lat": 46.65781,
@@ -2752,6 +2760,14 @@
 "name": "2800",
 "osm": "2800, Grand Cayman Street, Ridge Wood Heights, Sarasota County, Florida, 34231, United States",
 "tried": "2026-12-13T19:38:52+00:00"
+},
+"home|2800 wildhorse, douglas county, nevada": {
+"kind": "place/house",
+"lat": 39.04042,
+"lon": -119.74714,
+"name": "2800",
+"osm": "2800, Wildhorse Lane, Johnson Lane, Douglas County, Nevada, 89423, United States",
+"tried": "2026-12-13T21:58:07+00:00"
 },
 "home|2852 robert drive, columbia, illinois": {
 "kind": "place/house",
