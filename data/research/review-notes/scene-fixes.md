@@ -76,3 +76,29 @@ OpenStreetMap puts these at the middle of a long feature, which can be miles off
 - [ ] **Don't leave `crime`/`body` rows with no `query` or `lat`/`lon`.** #88 and #90 did this for 38 rows and failed the check. Claude converted them to `unknown` at merge, with the place moved into `notes` ("Public scene: …" / "Public recovery site: …"): 491 508 510 511 513 516 519 522 530 544 545 547 551 555 559 562 564 567 568 573 574 578 580 583 584 587 588 591 592 599 600 603 731 744 746 750 756 758. Any of them can be pinned later if a source places it closely enough. Next time, use `unknown` from the start, as #89 did.
 - [x] #526 Oshawa (fixed Dec 13: pinned at Oshawa Harbour for Hache): the pin is at Britannia Ave and Bridle Rd for Kandis Fitzpatrick's remains. Reporting puts them in the greenspace behind Secreto Drive near Britannia Ave East (insauga, CBC). The episode also centers on Rori Hache, whose torso was found in Oshawa Harbour. Check which one the episode centers on, and move the pin to that place.
 - [x] #576 Longmont (Desmond, Dec 13: keep it on the residential street): the pin is at a residential junction on the mail carrier's route. It's public and isn't the victim's home, so it stays for now. Desmond may want it reconsidered under the residential-lane rule.
+
+
+## Home pins the lookup couldn't place (Dec 13, 2026)
+
+These `home` rows have a street from the sources, but OpenStreetMap search didn't return a match within 80 km of the episode's town. For each: find the address (or the block/road) on openstreetmap.org, put its coordinates in `lat`/`lon` in `scenes.csv`, leave `query` as is, and add "placed by hand on OSM" to `notes`. If the scene really is in a different town from the episode's town (459, 581), say so in `notes` and leave it.
+
+- [ ] 39: 70 Red Oak Hill Lane, Epping, New Hampshire
+- [ ] 53: Oak Street, Wheatland, Wyoming
+- [ ] 67: Glenn Aspen Drive, Bellevue, Idaho
+- [ ] 247: Easter Road, Dimmitt, Texas
+- [ ] 286: 908 South Gulfport Street, Hattiesburg, Mississippi
+- [ ] 323: 1240 Fairgreen Road, Shawnee Township, Ohio
+- [ ] 388: Cameron Trailer Court, St. Joseph, Missouri
+- [ ] 398: Willie Avenue, Liberty, New York
+- [ ] 406: Northeast Street, Flagstaff, Arizona
+- [ ] 459: 4410 East Pikes Peak Avenue, Colorado Springs, Colorado
+- [ ] 468: 15470 Takeoff Place, Wellington, Florida
+- [ ] 504: 43700 West Sage Brush Trail, Maricopa, Arizona
+- [ ] 579: Park Circle Drive, Fresno, California
+- [ ] 581: 6112 Shaftsbury Road, Oklahoma City, Oklahoma
+- [ ] 605: Dry Run Road, Wood County, West Virginia
+- [ ] 673: 5802 State Road 60 East, Plant City, Florida
+- [ ] 696: Watson Hill Road, Fayette, Maine
+- [ ] 720: Ohio Match Road, Post Falls, Idaho
+- [ ] 730: Willis Branch Road, Victor, West Virginia
+- [ ] 738: South Street, Winchester, Indiana
