@@ -9,7 +9,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #25 Gander, Newfoundland, Canada (2002): no gap — conviction overturned, charges withdrawn 2014
 - [x] #30 Kensett, Arkansas (1989): cause_of_death, conviction
 - [x] #31 Woodside, South Australia (1977): all three causes of death and Mar 16, 1978 jury conviction for Craig Holland's murder filled from the South Australian Supreme Court and ABC News.
-- [ ] #34 Marydel, Maryland (1991): The Baltimore Sun confirmed the 2004 ruling upholding a new trial. Name variants and Marydel searches (2004–13), including the Denton Times-Record and Easton Star-Democrat, did not establish the outcome. A follow-up archive search for Peterson and the identified county found no report of a new plea or verdict. The Sep 15, 2004 Star-Democrat confirms the new-trial ruling. A follow-up through 2015 still did not establish a later disposition.
+- [ ] #34 Marydel, Maryland (1991): Caroline District Court 00002714J5 lists the original charges. The 2004 appellate decision upheld a new trial. The later circuit disposition remains open.
 - [x] #36 Iowa, Louisiana (1991): cause_of_death, conviction
 - [x] #37 Wolsey, South Dakota (1999): sentence, conviction
 - [x] #40 Norwalk, Iowa (1993): cause_of_death, sentence, conviction
@@ -27,7 +27,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #144 Forest City, Iowa (1985): criminals, charge, sentence, conviction filled (manslaughter plea 1993)
 - [x] #145 Fremont, New Hampshire (1992): sentence filled
 - [x] #152 Shelton, Washington (1980): criminals, charge, sentence, conviction — not guilty by reason of insanity at 1984 retrial; filled
-- [ ] #158 Tiline, Kentucky (2004): The retrial outcome remains open. The Kentucky Supreme Court gives a 46-year original total, compared with 35 years in the Herald Ledger. A 2011–15 Gaines search found no new disposition.
+- [ ] #158 Tiline, Kentucky (2004): Kentucky C-Track links both appeals to Livingston 04-CR-00024. The Dec 28, 2010 decision appears in a postconviction appeal. The underlying plea or verdict and sentence remain open.
 - [x] #161 Nashville, Michigan (1985): sentence — filled (Jun 1986 sentences)
 - [x] #181 Enosburgh, Vermont (1976): criminals, charge, sentence, conviction — filled (Dec 1994 no contest plea, 20–50 years)
 - [x] #186 Libertyville, Iowa (1991): criminals, charge, sentence, conviction — acquittal recorded; filled
@@ -40,7 +40,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #235 Shenandoah, Iowa (1988): sentence — filled
 - [x] #247 Dimmitt, Texas (1977): cause_of_death, criminals — cause_of_death filled; no conviction (acquittal), criminals left blank
 - [x] #248 Jacksonville, Alabama (1978): charge, sentence — filled
-- [ ] #250 Dingess, West Virginia (2002): Aaron and Clinty Nelson’s sentences and Dingess’s parole eligibility were previously filled. A Newspapers.com follow-up led back to Bryant’s 2004 verdict. Bryant’s exact sentence, David Nelson’s post-reversal judgment and sentence, and Dingess’s full judgment remain open. A renewed search for the three judgments returned the 2004 verdict report and the opinion vacating David Nelson’s original judgment. The later sentences and judgment remain open. A 2007–12 archive search pairing Dingess and Bryant found no follow-up judgment.
+- [ ] #250 Dingess, West Virginia (2002): Nelson v. Thornsbury confirms David’s post-reversal guilty pleas. His and Bryant’s exact terms and Dingess’s full judgment remain open.
 - [x] #251 Fair Lawn, New Jersey (1984): criminals, sentence, conviction filled (Mager acquitted of murder, convicted of cover-up; Zakarian plea) — Zakarian sentence not found
 - [x] #253 Daugherty Township, Pennsylvania (1986): sentence filled from the 1994 PA Supreme Court opinion (Mayhue death → life; Hardin life); McCarthy outcome not stated
 - [x] #257 Woodstock, Illinois (1988): sentence filled (Jul 23, 1992 plea, life without parole)
@@ -81,7 +81,7 @@ Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows 
 - [x] #598 Stowe, Vermont (1991): May 23, 2008 life without parole filled; died in prison in 2013
 - [x] #614 Coldwater, Michigan (1990): gunshot wound and open murder warrant filled; DePue died before trial
 - [x] #628 Olancha, California (1979): gunshot wound and Oct 12, 1982 first-degree murder plea filled
-- [ ] #632 Willard, Ohio (2015): A Newspapers.com follow-up in 2016–2017 did not establish the conviction method or date. The Huron County public search did not return the docket for CRI20150535. A further case-number and local-paper search did not establish whether the conviction followed a plea or verdict. The Mansfield News Journal confirms Ciotto was 62. A broader Willard and Huron County archive search through 2020 found no coverage establishing the plea or verdict.
+- [ ] #632 Willard, Ohio (2015): Ohio DRC confirms two counts in CRI20150535. Oct 13, 2016 is the effective sentence date. The plea or verdict and its date remain open.
 - [x] #640 Bonners Ferry, Idaho (2020): criminal charge dismissed and dismissal affirmed; civil judgment, no criminal conviction
 - [x] #647 Menomonie, Wisconsin (1987): four causes and insanity dispositions filled; Lundgren's exact ruling date unconfirmed
 - [x] #652 Fredericksburg, Texas (1992): Sep 21, 1995 jury verdict filled
@@ -201,7 +201,7 @@ Lower priority; often never published. Fill when a source turns up.
 - [x] #497 Bridgeport, Pennsylvania (2005): Cause of death filled (Stab wounds (all four victims)).
 - [x] #505 Libertyville, Illinois (1980): Cause of death filled (Shotgun wounds (both victims)).
 - [x] #507 Chuluota, Florida (2019): Cause of death filled (Gunshot wounds (all three victims)).
-- [ ] #508 East Providence, Rhode Island (1963): The Standard-Times dates the original Frenier verdict. Neither precise medical cause is established.
+- [ ] #508 East Providence, Rhode Island (1963): Frenier retrial sentence and federal appeal traced. Dark Downeast describes a likely fatal throat wound and Martin’s multiple stab wounds. Precise medical findings remain open.
 - [x] #515 Stephenville, Texas (1987): Cause of death filled (Asphyxiation or drowning).
 - [x] #517 Hondo, New Mexico (2004): Cause of death filled (Gunshot wounds to the head (all three victims)).
 - [x] #519 Ord, Nebraska (1989): Cause of death filled (Blunt-force injuries to the head and trunk with sharp-force injuries to the ribs and lower back).
