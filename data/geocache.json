@@ -2337,6 +2337,1558 @@
 "osm": "Holladay, Salt Lake County, Utah, United States",
 "tried": "2026-11-29T18:34:57+00:00"
 },
+"home|100 block of 38a avenue sw, alberta": {
+"miss": true,
+"tried": "2026-12-13T19:27:20+00:00"
+},
+"home|100 block of 38a avenue sw, calgary, alberta": {
+"miss": true,
+"tried": "2026-12-13T19:27:19+00:00"
+},
+"home|100 block of watson reynolds road, baldwin county, georgia": {
+"miss": true,
+"tried": "2026-12-13T19:27:47+00:00"
+},
+"home|100 block of watson reynolds road, georgia": {
+"miss": true,
+"tried": "2026-12-13T19:27:48+00:00"
+},
+"home|1009 aspen drive, norwalk, iowa": {
+"kind": "place/house",
+"lat": 41.47803,
+"lon": -93.68796,
+"name": "1009",
+"osm": "1009, Aspen Drive, Norwalk, Warren County, Iowa, 50211, United States",
+"tried": "2026-12-13T19:25:03+00:00"
+},
+"home|10600 block of le sueur avenue, minnesota": {
+"miss": true,
+"tried": "2026-12-13T19:29:38+00:00"
+},
+"home|11 pomona avenue, fair lawn, new jersey": {
+"kind": "building/house",
+"lat": 40.94766,
+"lon": -74.14357,
+"name": "11",
+"osm": "11, Pomona Avenue, Fair Lawn, Bergen County, New Jersey, 07410, United States",
+"tried": "2026-12-13T19:25:58+00:00"
+},
+"home|11372 whispering cliffs, pocatello, idaho": {
+"kind": "building/yes",
+"lat": 42.96004,
+"lon": -112.44744,
+"name": "11372",
+"osm": "11372, West Whispering Cliffs Drive, Pocatello, Bannock County, Idaho, 83202, United States",
+"tried": "2026-12-13T19:25:36+00:00"
+},
+"home|11715 skygusty highway, west virginia": {
+"kind": "highway/secondary",
+"lat": 37.20848,
+"lon": -81.5609,
+"name": "Skygusty Highway",
+"osm": "Skygusty Highway, Bishop, McDowell County, West Virginia, 24604, United States",
+"tried": "2026-12-13T19:28:16+00:00"
+},
+"home|12 white street, belfast, maine": {
+"miss": true,
+"tried": "2026-12-13T19:30:01+00:00"
+},
+"home|12 white street, maine": {
+"kind": "place/house",
+"lat": 44.3264,
+"lon": -69.76108,
+"name": "12",
+"osm": "12, White Street, Augusta, Kennebec County, Maine, 04330, United States",
+"tried": "2026-12-13T19:30:02+00:00"
+},
+"home|12200 block of greenwood-springridge road, keithville, louisiana": {
+"miss": true,
+"tried": "2026-12-13T19:28:13+00:00"
+},
+"home|12200 block of greenwood-springridge road, louisiana": {
+"miss": true,
+"tried": "2026-12-13T19:28:14+00:00"
+},
+"home|1240 fairgreen road, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:26:28+00:00"
+},
+"home|1240 fairgreen road, shawnee township, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:26:27+00:00"
+},
+"home|127 sakonnet point road, little compton, rhode island": {
+"kind": "place/house",
+"lat": 41.46641,
+"lon": -71.18745,
+"name": "127",
+"osm": "127, Sakonnet Point Road, Sakonnet, Little Compton, Newport County, Rhode Island, 02837, United States",
+"tried": "2026-12-13T19:25:35+00:00"
+},
+"home|1320 west rose hill drive, mustang, oklahoma": {
+"kind": "highway/residential",
+"lat": 35.38824,
+"lon": -97.7532,
+"name": "West Rose Hill Drive",
+"osm": "West Rose Hill Drive, Mustang, Canadian County, Oklahoma, 73064, United States",
+"tried": "2026-12-13T19:25:40+00:00"
+},
+"home|14000 block of 104th avenue, grand haven area, michigan": {
+"miss": true,
+"tried": "2026-12-13T19:28:20+00:00"
+},
+"home|14000 block of 104th avenue, michigan": {
+"miss": true,
+"tried": "2026-12-13T19:28:21+00:00"
+},
+"home|14000 block of howe drive, carmel, indiana": {
+"miss": true,
+"tried": "2026-12-13T19:27:55+00:00"
+},
+"home|14000 block of howe drive, indiana": {
+"miss": true,
+"tried": "2026-12-13T19:27:57+00:00"
+},
+"home|1403 john small avenue, washington, north carolina": {
+"kind": "place/house",
+"lat": 35.54574,
+"lon": -77.02905,
+"name": "1403",
+"osm": "1403, John Small Avenue, Washington Heights, Washington, Beaufort County, North Carolina, 27889, United States",
+"tried": "2026-12-13T19:26:24+00:00"
+},
+"home|141 hassler road, overton county, tennessee": {
+"kind": "place/house",
+"lat": 36.16594,
+"lon": -85.17463,
+"name": "141",
+"osm": "141, Hassler Road, Obey City, Overton County, Middle Tennessee, Tennessee, 38574, United States",
+"tried": "2026-12-13T19:26:40+00:00"
+},
+"home|15 birkdale circle, old orchard beach, maine": {
+"kind": "place/house",
+"lat": 43.52616,
+"lon": -70.38776,
+"name": "15",
+"osm": "15, Birkdale Circle, Old Orchard Beach, York County, Maine, 04064, United States",
+"tried": "2026-12-13T19:24:52+00:00"
+},
+"home|153 pine lake drive, near easley, south carolina": {
+"miss": true,
+"tried": "2026-12-13T19:25:06+00:00"
+},
+"home|153 pine lake drive, south carolina": {
+"kind": "place/house",
+"lat": 34.70748,
+"lon": -82.79589,
+"name": "153",
+"osm": "153, Pine Lake Drive, The Reserve, Central, Pickens County, South Carolina, 29630, United States",
+"tried": "2026-12-13T19:25:07+00:00"
+},
+"home|1530 duss avenue, ambridge, beaver county, pennsylvania": {
+"kind": "place/house",
+"lat": 40.59836,
+"lon": -80.22609,
+"name": "1530",
+"osm": "1530, Duss Avenue, Ambridge, Beaver County, Pennsylvania, 15003, United States",
+"tried": "2026-12-13T19:26:06+00:00"
+},
+"home|15470 takeoff place, florida": {
+"miss": true,
+"tried": "2026-12-13T19:27:41+00:00"
+},
+"home|15470 takeoff place, wellington, florida": {
+"miss": true,
+"tried": "2026-12-13T19:27:40+00:00"
+},
+"home|16 cliffside trail, denville, new jersey": {
+"kind": "place/house",
+"lat": 40.88733,
+"lon": -74.4845,
+"name": "16",
+"osm": "16, Cliffside Trail, Denville, Morris County, New Jersey, 07834, United States",
+"tried": "2026-12-13T19:26:31+00:00"
+},
+"home|160 panther creek court, davidson county, north carolina": {
+"kind": "place/house",
+"lat": 35.9973,
+"lon": -80.16238,
+"name": "160",
+"osm": "160, Panther Creek Court, Davidson County, North Carolina, 27107, United States",
+"tried": "2026-12-13T19:29:19+00:00"
+},
+"home|166 portland avenue, connecticut": {
+"kind": "place/house",
+"lat": 41.2633,
+"lon": -73.43627,
+"name": "166",
+"osm": "166, Portland Avenue, Georgetown, Redding, Western Connecticut Planning Region, Connecticut, 06896, United States",
+"tried": "2026-12-13T19:25:24+00:00"
+},
+"home|166 portland avenue, georgetown section of redding, connecticut": {
+"miss": true,
+"tried": "2026-12-13T19:25:22+00:00"
+},
+"home|167 fiat avenue, cranston, rhode island": {
+"kind": "place/house",
+"lat": 41.78819,
+"lon": -71.44768,
+"name": "167",
+"osm": "167, Fiat Avenue, Cranston, Providence County, Rhode Island, 02910, United States",
+"tried": "2026-12-13T19:29:37+00:00"
+},
+"home|1833 west buttermilk road, aspen, colorado": {
+"miss": true,
+"tried": "2026-12-13T19:28:18+00:00"
+},
+"home|1833 west buttermilk road, colorado": {
+"kind": "place/house",
+"lat": 39.2022,
+"lon": -106.87225,
+"name": "1833",
+"osm": "1833, West Buttermilk Road, Pitkin County, Colorado, 81611, United States",
+"tried": "2026-12-13T19:28:18+00:00"
+},
+"home|1884 south river road, walton, new york": {
+"kind": "place/house",
+"lat": 42.14479,
+"lon": -75.16861,
+"name": "1884",
+"osm": "1884, South River Road, Village of Walton, Town of Walton, Delaware County, New York, 13856, United States",
+"tried": "2026-12-13T19:28:08+00:00"
+},
+"home|1976 shenandoah drive, fort sumner, new mexico": {
+"miss": true,
+"tried": "2026-12-13T19:27:38+00:00"
+},
+"home|1976 shenandoah drive, new mexico": {
+"kind": "highway/tertiary",
+"lat": 34.43423,
+"lon": -104.20226,
+"name": "Shenandoah Drive",
+"osm": "Shenandoah Drive, De Baca County, New Mexico, United States",
+"tried": "2026-12-13T19:27:39+00:00"
+},
+"home|198 sunrise road, petal, mississippi": {
+"kind": "place/house",
+"lat": 31.31028,
+"lon": -89.2356,
+"name": "198",
+"osm": "198, Sunrise Road, Carterville, Petal, Forrest County, Mississippi, 39465, United States",
+"tried": "2026-12-13T19:25:27+00:00"
+},
+"home|1981 pine valley road, rock hill, south carolina": {
+"kind": "place/house",
+"lat": 34.97022,
+"lon": -81.01059,
+"name": "1981",
+"osm": "1981, Pine Valley Road, Oakwood Acres, Rock Hill, York County, South Carolina, 29732, United States",
+"tried": "2026-12-13T19:26:56+00:00"
+},
+"home|203 route 82, fishkill, new york": {
+"kind": "highway/secondary",
+"lat": 41.58222,
+"lon": -73.80596,
+"name": "State Highway 82",
+"osm": "State Highway 82, Hopewell Junction, Town of East Fishkill, Dutchess County, New York, 12533, United States",
+"tried": "2026-12-13T19:25:45+00:00"
+},
+"home|209 w. greenwood avenue, woodstock, illinois": {
+"kind": "place/house",
+"lat": 42.32724,
+"lon": -88.44815,
+"name": "209",
+"osm": "209, West Greenwood Avenue, Woodstock, McHenry County, Illinois, 60098, United States",
+"tried": "2026-12-13T19:26:01+00:00"
+},
+"home|2168 three bear road, idaho": {
+"kind": "place/house",
+"lat": 46.65781,
+"lon": -116.41399,
+"name": "2168",
+"osm": "2168, Three Bear Road, Latah County, Idaho, 83537, United States",
+"tried": "2026-12-13T19:24:57+00:00"
+},
+"home|2168 three bear road, near kendrick, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:24:56+00:00"
+},
+"home|23000 block of redwood highway, kerby, oregon": {
+"miss": true,
+"tried": "2026-12-13T19:28:26+00:00"
+},
+"home|23000 block of redwood highway, oregon": {
+"miss": true,
+"tried": "2026-12-13T19:28:28+00:00"
+},
+"home|24 jefferson road, north smithfield, rhode island": {
+"kind": "place/house",
+"lat": 41.97332,
+"lon": -71.52735,
+"name": "24",
+"osm": "24, Jefferson Road, Union Village, North Smithfield, Providence County, Rhode Island, 02896, United States",
+"tried": "2026-12-13T19:29:25+00:00"
+},
+"home|2528 kentucky road, quincy, illinois": {
+"kind": "place/house",
+"lat": 39.92755,
+"lon": -91.37531,
+"name": "2528",
+"osm": "2528, Kentucky Road, Quincy, Adams County, Illinois, 62301, United States",
+"tried": "2026-12-13T19:28:48+00:00"
+},
+"home|266 trapper meadow road, darby, montana": {
+"miss": true,
+"tried": "2026-12-13T19:25:43+00:00"
+},
+"home|266 trapper meadow road, montana": {
+"kind": "place/house",
+"lat": 45.95393,
+"lon": -114.15944,
+"name": "266",
+"osm": "266, Trapper Meadow Road, Ravalli County, Montana, 59829, United States",
+"tried": "2026-12-13T19:25:44+00:00"
+},
+"home|2700 block of knob hill drive, clemmons, north carolina": {
+"miss": true,
+"tried": "2026-12-13T19:27:27+00:00"
+},
+"home|2700 block of knob hill drive, north carolina": {
+"miss": true,
+"tried": "2026-12-13T19:27:28+00:00"
+},
+"home|2800 block of grand cayman street, florida": {
+"miss": true,
+"tried": "2026-12-13T19:28:47+00:00"
+},
+"home|2800 block of grand cayman street, sarasota, florida": {
+"miss": true,
+"tried": "2026-12-13T19:28:46+00:00"
+},
+"home|2852 robert drive, columbia, illinois": {
+"kind": "place/house",
+"lat": 38.47333,
+"lon": -90.2188,
+"name": "2852",
+"osm": "2852, Robert Drive, Columbia Lakes, Columbia, Monroe County, Illinois, 62236, United States",
+"tried": "2026-12-13T19:27:07+00:00"
+},
+"home|2900 block of vera cruz avenue north, crystal, minnesota": {
+"miss": true,
+"tried": "2026-12-13T19:27:11+00:00"
+},
+"home|2900 block of vera cruz avenue north, minnesota": {
+"miss": true,
+"tried": "2026-12-13T19:27:12+00:00"
+},
+"home|29558 drake hill road, cochranton, pennsylvania": {
+"miss": true,
+"tried": "2026-12-13T19:26:25+00:00"
+},
+"home|29558 drake hill road, pennsylvania": {
+"kind": "highway/residential",
+"lat": 41.71914,
+"lon": -79.85164,
+"name": "Drake Hill Road",
+"osm": "Drake Hill Road, Drake Corners, Athens Township, Crawford County, Pennsylvania, 16360, United States",
+"tried": "2026-12-13T19:26:26+00:00"
+},
+"home|300 block of west third street at hendren street, walsenburg, colorado": {
+"miss": true,
+"tried": "2026-12-13T19:27:08+00:00"
+},
+"home|3239 valley road, winston-salem, north carolina": {
+"kind": "place/house",
+"lat": 36.14986,
+"lon": -80.31118,
+"name": "3239",
+"osm": "3239, Valley Road, Valley View, Winston-Salem, Forsyth County, North Carolina, 27106, United States",
+"tried": "2026-12-13T19:27:06+00:00"
+},
+"home|329 locust street, jeffersonville, indiana": {
+"kind": "place/house",
+"lat": 38.27371,
+"lon": -85.73852,
+"name": "329",
+"osm": "329, Locust Street, Jeffersonville, Clark County, Indiana, 47130, United States",
+"tried": "2026-12-13T19:28:58+00:00"
+},
+"home|33 del rio drive, brighton, new york": {
+"kind": "place/house",
+"lat": 43.11435,
+"lon": -77.56188,
+"name": "33",
+"osm": "33, Del Rio Drive, City of Rochester, Monroe County, New York, 14618, United States",
+"tried": "2026-12-13T19:28:31+00:00"
+},
+"home|3300 block of linda street, coventry township, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:25:46+00:00"
+},
+"home|3300 block of linda street, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:25:47+00:00"
+},
+"home|3406 jousters way, virginia": {
+"kind": "place/house",
+"lat": 38.661,
+"lon": -77.31283,
+"name": "3406",
+"osm": "3406, Jousters Way, Rollingwood Village, Lake Ridge, Prince William County, Virginia, 22192, United States",
+"tried": "2026-12-13T19:26:18+00:00"
+},
+"home|3406 jousters way, woodbridge, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:26:17+00:00"
+},
+"home|36 brockley drive, delmar, new york": {
+"kind": "place/house",
+"lat": 42.61601,
+"lon": -73.85848,
+"name": "36",
+"osm": "36, Brockley Drive, Slingerlands, Town of Bethlehem, Albany County, New York, 12054, United States",
+"tried": "2026-12-13T19:29:43+00:00"
+},
+"home|4 trow road, mont vernon, new hampshire": {
+"kind": "building/house",
+"lat": 42.88104,
+"lon": -71.685,
+"name": "4",
+"osm": "4, Trow Road, Mont Vernon, Hillsborough County, New Hampshire, 03057, United States",
+"tried": "2026-12-13T19:29:11+00:00"
+},
+"home|410 elm street, skidmore, missouri": {
+"kind": "building/house",
+"lat": 40.28872,
+"lon": -95.07587,
+"name": "410",
+"osm": "410, East Elm Street, Skidmore, Monroe Township, Nodaway County, Missouri, 64487, United States",
+"tried": "2026-12-13T19:29:06+00:00"
+},
+"home|4300 block of jenni lane, arkansas": {
+"miss": true,
+"tried": "2026-12-13T19:28:45+00:00"
+},
+"home|4300 block of jenni lane, jonesboro, arkansas": {
+"miss": true,
+"tried": "2026-12-13T19:28:45+00:00"
+},
+"home|43700 block of west sage brush trail, arizona": {
+"miss": true,
+"tried": "2026-12-13T19:28:10+00:00"
+},
+"home|43700 block of west sage brush trail, maricopa, arizona": {
+"miss": true,
+"tried": "2026-12-13T19:28:09+00:00"
+},
+"home|4410 east pikes peak avenue, apartment 109, colorado springs, colorado": {
+"miss": true,
+"tried": "2026-12-13T19:27:33+00:00"
+},
+"home|4410 east pikes peak avenue, colorado": {
+"miss": true,
+"tried": "2026-12-13T19:27:33+00:00"
+},
+"home|479 mt. olivet road, kingston township, pennsylvania": {
+"kind": "place/house",
+"lat": 41.34443,
+"lon": -75.90394,
+"name": "479",
+"osm": "479, Mount Olivet Road, Kingston Township, Luzerne County, Pennsylvania, 18644, United States",
+"tried": "2026-12-13T19:28:43+00:00"
+},
+"home|505 first avenue, farmville, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:28:50+00:00"
+},
+"home|505 first avenue, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:28:52+00:00"
+},
+"home|5100 block of elaynea lane, garden city, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:25:29+00:00"
+},
+"home|5100 block of elaynea lane, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:25:31+00:00"
+},
+"home|519 16th street nw, minot, north dakota": {
+"kind": "place/house",
+"lat": 48.24217,
+"lon": -101.31786,
+"name": "519",
+"osm": "519, 16th Street Northwest, Minot, Ward County, North Dakota, 58703, United States",
+"tried": "2026-12-13T19:26:37+00:00"
+},
+"home|5291 gunnison county road 76, colorado": {
+"miss": true,
+"tried": "2026-12-13T19:25:39+00:00"
+},
+"home|5291 gunnison county road 76, gunnison county, colorado": {
+"miss": true,
+"tried": "2026-12-13T19:25:37+00:00"
+},
+"home|55 brantwood avenue, elk grove village, illinois": {
+"kind": "place/house",
+"lat": 41.9999,
+"lon": -88.00032,
+"name": "55",
+"osm": "55, Brantwood Avenue, Elk Grove Village, Elk Grove Township, Cook County, Illinois, 60007, United States",
+"tried": "2026-12-13T19:26:29+00:00"
+},
+"home|5802 state road 60 e, florida": {
+"miss": true,
+"tried": "2026-12-13T19:29:24+00:00"
+},
+"home|5802 state road 60 e, plant city, florida": {
+"miss": true,
+"tried": "2026-12-13T19:29:23+00:00"
+},
+"home|59 middle lane, east hampton, new york": {
+"kind": "building/house",
+"lat": 40.96238,
+"lon": -72.16844,
+"name": "59",
+"osm": "59, Middle Lane, Village of East Hampton, East Hampton, Town of East Hampton, Suffolk County, New York, 11937, United States",
+"tried": "2026-12-13T19:29:12+00:00"
+},
+"home|600 block of banks street, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:27:03+00:00"
+},
+"home|600 block of banks street, morris, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:27:02+00:00"
+},
+"home|600 block of west bay front road, lothian, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:26:50+00:00"
+},
+"home|600 block of west bay front road, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:26:51+00:00"
+},
+"home|6112 shaftsbury road, oklahoma": {
+"miss": true,
+"tried": "2026-12-13T19:28:42+00:00"
+},
+"home|6112 shaftsbury road, oklahoma city, oklahoma": {
+"miss": true,
+"tried": "2026-12-13T19:28:41+00:00"
+},
+"home|6400 block of oleander avenue, florida": {
+"miss": true,
+"tried": "2026-12-13T19:28:30+00:00"
+},
+"home|6400 block of oleander avenue, st. lucie county, florida": {
+"miss": true,
+"tried": "2026-12-13T19:28:29+00:00"
+},
+"home|6700 block of dean drive, mclean, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:27:24+00:00"
+},
+"home|6700 block of dean drive, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:27:25+00:00"
+},
+"home|683 knapp road, pembroke, new york": {
+"kind": "building/yes",
+"lat": 43.00949,
+"lon": -78.43514,
+"name": "683",
+"osm": "683, Knapp Road, Village of Akron, Town of Newstead, Genesee County, New York, 14001, United States",
+"tried": "2026-12-13T19:29:28+00:00"
+},
+"home|7 birch view drive, ellington, connecticut": {
+"kind": "place/house",
+"lat": 41.93698,
+"lon": -72.48076,
+"name": "7",
+"osm": "7, Birch View Drive, Ellington, Capitol Planning Region, Connecticut, 06029, United States",
+"tried": "2026-12-13T19:28:17+00:00"
+},
+"home|70 red oak hill lane, epping, new hampshire": {
+"miss": true,
+"tried": "2026-12-13T19:25:01+00:00"
+},
+"home|70 red oak hill lane, new hampshire": {
+"miss": true,
+"tried": "2026-12-13T19:25:02+00:00"
+},
+"home|700 block of west tyrrell road, bennington township, michigan": {
+"miss": true,
+"tried": "2026-12-13T19:27:00+00:00"
+},
+"home|700 block of west tyrrell road, michigan": {
+"miss": true,
+"tried": "2026-12-13T19:27:01+00:00"
+},
+"home|73 school street, chicopee, massachusetts": {
+"kind": "building/yes",
+"lat": 42.14631,
+"lon": -72.61072,
+"name": "73",
+"osm": "73, School Street, The Commons, Chicopee Center, Chicopee, Hampden County, Massachusetts, 01013, United States",
+"tried": "2026-12-13T19:28:34+00:00"
+},
+"home|800 block of stony brook lane, green bay, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:28:55+00:00"
+},
+"home|800 block of stony brook lane, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:28:56+00:00"
+},
+"home|810 seventh street and 639 louisiana street, lake arthur, louisiana": {
+"miss": true,
+"tried": "2026-12-13T19:26:34+00:00"
+},
+"home|810 seventh street and 639 louisiana street, louisiana": {
+"miss": true,
+"tried": "2026-12-13T19:26:35+00:00"
+},
+"home|829 sunday river road, newry, maine": {
+"kind": "building/yes",
+"lat": 44.49583,
+"lon": -70.85256,
+"name": "829",
+"osm": "829, Sunday River Road, Newry, Oxford County, Maine, 04261, United States",
+"tried": "2026-12-13T19:25:32+00:00"
+},
+"home|84 st andrews street, aberdeen, nsw, australia": {
+"kind": "highway/residential",
+"lat": -32.17111,
+"lon": 150.89803,
+"name": "Saint Andrews Street",
+"osm": "Saint Andrews Street, Aberdeen, New South Wales, 2336, Australia",
+"tried": "2026-12-13T19:29:02+00:00"
+},
+"home|8723 fox hills road, agency, iowa": {
+"kind": "building/house",
+"lat": 40.98082,
+"lon": -92.32631,
+"name": "8723",
+"osm": "8723, Fox Hills Road, Agency, Agency Township, Wapello County, Iowa, 52530, United States",
+"tried": "2026-12-13T19:28:12+00:00"
+},
+"home|8800 block of north oracle road, arizona": {
+"miss": true,
+"tried": "2026-12-13T19:29:28+00:00"
+},
+"home|896 verdunville road, franklin, louisiana": {
+"miss": true,
+"tried": "2026-12-13T19:29:56+00:00"
+},
+"home|896 verdunville road, louisiana": {
+"kind": "place/house",
+"lat": 29.75967,
+"lon": -91.40242,
+"name": "896",
+"osm": "896, Verdunville Road, Centerville, Saint Mary Parish, Louisiana, 70538, United States",
+"tried": "2026-12-13T19:29:57+00:00"
+},
+"home|89m whitehall road, hooksett, new hampshire": {
+"kind": "highway/secondary",
+"lat": 43.06592,
+"lon": -71.39912,
+"name": "Whitehall Road",
+"osm": "Whitehall Road, Rowes Corner, Hooksett, Merrimack County, New Hampshire, 03106, United States",
+"tried": "2026-12-13T19:26:23+00:00"
+},
+"home|905 s. topeka ave., burlingame, kansas": {
+"kind": "place/house",
+"lat": 38.74468,
+"lon": -95.83469,
+"name": "905",
+"osm": "905, South Topeka Avenue, Burlingame, Osage County, Kansas, 66413, United States",
+"tried": "2026-12-13T19:24:51+00:00"
+},
+"home|908 south gulfport street, hattiesburg, mississippi": {
+"miss": true,
+"tried": "2026-12-13T19:26:11+00:00"
+},
+"home|908 south gulfport street, mississippi": {
+"miss": true,
+"tried": "2026-12-13T19:26:12+00:00"
+},
+"home|95 west crescent avenue, ramsey, new jersey": {
+"kind": "place/house",
+"lat": 41.04423,
+"lon": -74.16528,
+"name": "95",
+"osm": "95, West Crescent Avenue, Ramsey, Bergen County, New Jersey, 07446, United States",
+"tried": "2026-12-13T19:26:55+00:00"
+},
+"home|abeyta residence along county road 89, chimayo, new mexico": {
+"miss": true,
+"tried": "2026-12-13T19:24:54+00:00"
+},
+"home|airport road, berlin, vermont": {
+"kind": "highway/secondary",
+"lat": 44.19129,
+"lon": -72.5486,
+"name": "Airport Road",
+"osm": "Airport Road, Berlin, Washington County, Vermont, 05670, United States",
+"tried": "2026-12-13T19:30:03+00:00"
+},
+"home|angora way, pines of gahagan, summerville, south carolina": {
+"miss": true,
+"tried": "2026-12-13T19:27:59+00:00"
+},
+"home|angora way, south carolina": {
+"kind": "highway/residential",
+"lat": 33.01013,
+"lon": -80.17098,
+"name": "Angora Way",
+"osm": "Angora Way, Summerville, Charleston County, South Carolina, 39485, United States",
+"tried": "2026-12-13T19:28:00+00:00"
+},
+"home|apartment 4, 212 north sixth street, beatrice, nebraska": {
+"miss": true,
+"tried": "2026-12-13T19:30:08+00:00"
+},
+"home|apartment 4, nebraska": {
+"kind": "landuse/residential",
+"lat": 40.75864,
+"lon": -96.65679,
+"name": "The Lodge Apartment Homes",
+"osm": "The Lodge Apartment Homes, 4600, Briarhurst, Lincoln, Lancaster County, Nebraska, 68516, United States",
+"tried": "2026-12-13T19:30:09+00:00"
+},
+"home|baker brook road near williamsville, vermont": {
+"miss": true,
+"tried": "2026-12-13T19:28:24+00:00"
+},
+"home|barrett road, cleveland county, north carolina": {
+"kind": "highway/residential",
+"lat": 35.239,
+"lon": -81.45007,
+"name": "Barrett Road",
+"osm": "Barrett Road, Cleveland County, North Carolina, 28086, United States",
+"tried": "2026-12-13T19:29:08+00:00"
+},
+"home|blackburn home, ontario": {
+"miss": true,
+"tried": "2026-12-13T19:26:49+00:00"
+},
+"home|blackburn home, st. leonard’s avenue, toronto, ontario": {
+"miss": true,
+"tried": "2026-12-13T19:26:48+00:00"
+},
+"home|bloomfield road, four miles north of town, mineral point, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:25:17+00:00"
+},
+"home|bloomfield road, wisconsin": {
+"kind": "highway/unclassified",
+"lat": 42.92461,
+"lon": -90.22109,
+"name": "Bloomfield Road",
+"osm": "Bloomfield Road, Town of Linden, Iowa County, Wisconsin, 53565, United States",
+"tried": "2026-12-13T19:25:18+00:00"
+},
+"home|breezy hill road, hillsdale, new york": {
+"kind": "highway/residential",
+"lat": 42.16048,
+"lon": -73.49398,
+"name": "Breezy Hill Road",
+"osm": "Breezy Hill Road, Town of Copake, Columbia County, New York, 12517, United States",
+"tried": "2026-12-13T19:25:53+00:00"
+},
+"home|bridge road in the grassy community, padgett home near arab, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:29:48+00:00"
+},
+"home|cameron trailer court, missouri": {
+"miss": true,
+"tried": "2026-12-13T19:26:53+00:00"
+},
+"home|cameron trailer court, st. joseph, missouri": {
+"miss": true,
+"tried": "2026-12-13T19:26:52+00:00"
+},
+"home|canebrake drive, greer, south carolina": {
+"miss": true,
+"tried": "2026-12-13T19:28:59+00:00"
+},
+"home|canebrake drive, south carolina": {
+"kind": "highway/residential",
+"lat": 34.55277,
+"lon": -82.64452,
+"name": "Canebrake Drive",
+"osm": "Canebrake Drive, Concord, Anderson, Anderson County, South Carolina, 29621, United States",
+"tried": "2026-12-13T19:29:00+00:00"
+},
+"home|capano’s rented house on grant avenue, wilmington, delaware": {
+"miss": true,
+"tried": "2026-12-13T19:27:49+00:00"
+},
+"home|carpenter property, end of quimby farm road, lempster, new hampshire": {
+"miss": true,
+"tried": "2026-12-13T19:27:21+00:00"
+},
+"home|carpenter property, new hampshire": {
+"miss": true,
+"tried": "2026-12-13T19:27:23+00:00"
+},
+"home|citronelle, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:28:05+00:00"
+},
+"home|claussville road, weisenberg, pennsylvania": {
+"kind": "highway/tertiary",
+"lat": 40.6047,
+"lon": -75.67497,
+"name": "Claussville Road",
+"osm": "Claussville Road, Seipstown, Weisenberg Township, Lehigh County, Pennsylvania, 18069, United States",
+"tried": "2026-12-13T19:25:34+00:00"
+},
+"home|clydesdale lane, springfield, tennessee": {
+"kind": "highway/residential",
+"lat": 36.4818,
+"lon": -86.82392,
+"name": "Clydesdale Lane",
+"osm": "Clydesdale Lane, Springfield, Robertson County, Middle Tennessee, Tennessee, 37172, United States",
+"tried": "2026-12-13T19:28:36+00:00"
+},
+"home|cole drive, pigeon forge, tennessee": {
+"kind": "highway/residential",
+"lat": 35.78322,
+"lon": -83.56421,
+"name": "Cole Drive",
+"osm": "Cole Drive, Pigeon Forge, Sevier County, East Tennessee, Tennessee, 37863, United States",
+"tried": "2026-12-13T19:25:41+00:00"
+},
+"home|common street, groton, massachusetts": {
+"kind": "highway/residential",
+"lat": 42.62327,
+"lon": -71.57562,
+"name": "Common Street",
+"osm": "Common Street, Groton, Middlesex County, Massachusetts, 01450, United States",
+"tried": "2026-12-13T19:29:17+00:00"
+},
+"home|conant mobile home on oak street, wheatland, wyoming": {
+"miss": true,
+"tried": "2026-12-13T19:25:08+00:00"
+},
+"home|county road 89, chimayo, new mexico": {
+"kind": "highway/unclassified",
+"lat": 36.01279,
+"lon": -105.96308,
+"name": "County Road 89",
+"osm": "County Road 89, Chimayo, Rio Arriba County, New Mexico, 87432, United States",
+"tried": "2026-12-13T19:24:55+00:00"
+},
+"home|craft family home off mississippi highway 3 in sarah, tate county, mississippi": {
+"miss": true,
+"tried": "2026-12-13T19:24:49+00:00"
+},
+"home|crockett senior housing, old florence road, lawrenceburg, tennessee": {
+"miss": true,
+"tried": "2026-12-13T19:27:12+00:00"
+},
+"home|crockett senior housing, tennessee": {
+"miss": true,
+"tried": "2026-12-13T19:27:14+00:00"
+},
+"home|dana place inn, new hampshire": {
+"kind": "tourism/hotel",
+"lat": 44.19857,
+"lon": -71.23604,
+"name": "Dana Place Inn",
+"osm": "Dana Place Inn, 1143, Pinkham Notch Road, Ducks Head, Jackson, Carroll County, New Hampshire, 03846, United States",
+"tried": "2026-12-13T19:28:02+00:00"
+},
+"home|daniels family residence on dasher street, santa claus, georgia": {
+"miss": true,
+"tried": "2026-12-13T19:24:58+00:00"
+},
+"home|dasher street, santa claus, georgia": {
+"kind": "highway/residential",
+"lat": 32.16794,
+"lon": -82.32742,
+"name": "Dasher Street",
+"osm": "Dasher Street, Santa Claus, Toombs County, Georgia, 30436, United States",
+"tried": "2026-12-13T19:24:59+00:00"
+},
+"home|davis home on lawyers hill road, elkridge, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:25:14+00:00"
+},
+"home|dolphin street, bethlehem township, ohio": {
+"kind": "highway/secondary",
+"lat": 40.64974,
+"lon": -81.5315,
+"name": "Dolphin Street Southwest",
+"osm": "Dolphin Street Southwest, Bethlehem Township, Stark County, Ohio, 44608, United States",
+"tried": "2026-12-13T19:27:35+00:00"
+},
+"home|dover, arkansas": {
+"kind": "highway/residential",
+"lat": 35.8691,
+"lon": -90.61648,
+"name": "Dover Drive",
+"osm": "Dover Drive, Jonesboro, Craighead County, Arkansas, 72405, United States",
+"tried": "2026-12-13T19:28:07+00:00"
+},
+"home|driveway near wahl road, freeland, washington": {
+"miss": true,
+"tried": "2026-12-13T19:29:03+00:00"
+},
+"home|dry run road, west virginia": {
+"miss": true,
+"tried": "2026-12-13T19:28:53+00:00"
+},
+"home|dry run road, wood county, west virginia": {
+"miss": true,
+"tried": "2026-12-13T19:28:53+00:00"
+},
+"home|easter road, six miles northwest of dimmitt, texas": {
+"miss": true,
+"tried": "2026-12-13T19:25:56+00:00"
+},
+"home|easter road, texas": {
+"miss": true,
+"tried": "2026-12-13T19:25:57+00:00"
+},
+"home|easton, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:25:50+00:00"
+},
+"home|family apartment in washington terrace, utah": {
+"miss": true,
+"tried": "2026-12-13T19:25:04+00:00"
+},
+"home|farmhouse off kingston road near easton, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:25:48+00:00"
+},
+"home|flood family home on claussville road, weisenberg, pennsylvania": {
+"miss": true,
+"tried": "2026-12-13T19:25:33+00:00"
+},
+"home|four-room house on john’s creek, pike county, kentucky": {
+"miss": true,
+"tried": "2026-12-13T19:26:07+00:00"
+},
+"home|geddes trailer in the 5100 block of elaynea lane, garden city, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:25:28+00:00"
+},
+"home|glenn aspen drive, bellevue, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:25:20+00:00"
+},
+"home|glenn aspen drive, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:25:22+00:00"
+},
+"home|goddard home on gurd road, hope township, barry county, michigan": {
+"miss": true,
+"tried": "2026-12-13T19:25:51+00:00"
+},
+"home|grant avenue, wilmington, delaware": {
+"kind": "highway/residential",
+"lat": 39.7576,
+"lon": -75.56857,
+"name": "North Grant Avenue",
+"osm": "North Grant Avenue, Little Italy, Wawaset Park, Wilmington, New Castle County, Delaware, 19806, United States",
+"tried": "2026-12-13T19:27:50+00:00"
+},
+"home|grassy community, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:29:51+00:00"
+},
+"home|grassy community, padgett home near arab, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:29:50+00:00"
+},
+"home|gregory home on south shelburne road, greenfield, massachusetts": {
+"miss": true,
+"tried": "2026-12-13T19:26:37+00:00"
+},
+"home|gurd road, hope township, barry county, michigan": {
+"kind": "highway/residential",
+"lat": 42.55913,
+"lon": -85.31521,
+"name": "Gurd Road",
+"osm": "Gurd Road, Hope Township, Barry County, Michigan, 49058, United States",
+"tried": "2026-12-13T19:25:52+00:00"
+},
+"home|gypsy bay road, idaho": {
+"kind": "highway/residential",
+"lat": 48.23689,
+"lon": -116.67985,
+"name": "Gypsy Bay Road",
+"osm": "Gypsy Bay Road, Bonner County, Idaho, 83860, United States",
+"tried": "2026-12-13T19:27:37+00:00"
+},
+"home|gypsy bay road, sandpoint, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:27:35+00:00"
+},
+"home|hallowell road, litchfield, maine": {
+"kind": "highway/tertiary",
+"lat": 44.15767,
+"lon": -69.94467,
+"name": "Hallowell Road",
+"osm": "Hallowell Road, Litchfield Corners, Litchfield, Kennebec County, Maine, 04350, United States",
+"tried": "2026-12-13T19:28:56+00:00"
+},
+"home|harvard avenue, villa park, illinois": {
+"kind": "highway/residential",
+"lat": 41.88058,
+"lon": -87.9838,
+"name": "South Harvard Avenue",
+"osm": "South Harvard Avenue, Villa Park, DuPage County, Illinois, 60181, United States",
+"tried": "2026-12-13T19:25:26+00:00"
+},
+"home|hendren street, walsenburg, colorado": {
+"kind": "highway/residential",
+"lat": 37.62811,
+"lon": -104.78698,
+"name": "North Hendren Street",
+"osm": "North Hendren Street, Walsenburg, Huerfano County, Colorado, 81089, United States",
+"tried": "2026-12-13T19:27:09+00:00"
+},
+"home|henry street, mount horeb, wisconsin": {
+"kind": "highway/residential",
+"lat": 43.00447,
+"lon": -89.74149,
+"name": "Henry Street",
+"osm": "Henry Street, Buechner's Subdivision, Mount Horeb, Dane County, Wisconsin, 53572, United States",
+"tried": "2026-12-13T19:26:54+00:00"
+},
+"home|hot springs drive, georgia": {
+"kind": "highway/residential",
+"lat": 33.50852,
+"lon": -82.16606,
+"name": "Hot Springs Drive",
+"osm": "Hot Springs Drive, Orchard Hill, Silver Maple Ridge, Evans, Columbia County, Georgia, 30809, United States",
+"tried": "2026-12-13T19:28:33+00:00"
+},
+"home|hot springs drive, grovetown, georgia": {
+"miss": true,
+"tried": "2026-12-13T19:28:32+00:00"
+},
+"home|house at the end of a dirt road near citronelle, alabama": {
+"miss": true,
+"tried": "2026-12-13T19:28:04+00:00"
+},
+"home|house on a gravel road outside west liberty, iowa": {
+"miss": true,
+"tried": "2026-12-13T19:29:44+00:00"
+},
+"home|hull street, karen sharpe’s home in wenham, massachusetts": {
+"miss": true,
+"tried": "2026-12-13T19:29:58+00:00"
+},
+"home|hull street, massachusetts": {
+"kind": "highway/residential",
+"lat": 42.36675,
+"lon": -71.05561,
+"name": "Hull Street",
+"osm": "Hull Street, North End, Boston, Suffolk County, Massachusetts, 02113, United States",
+"tried": "2026-12-13T19:29:59+00:00"
+},
+"home|hunsaker canyon road, lafayette, california": {
+"kind": "highway/residential",
+"lat": 37.85109,
+"lon": -122.08018,
+"name": "Hunsaker Canyon Road",
+"osm": "Hunsaker Canyon Road, Burton Valley, Lafayette, Contra Costa County, California, 94595, United States",
+"tried": "2026-12-13T19:29:32+00:00"
+},
+"home|jeffrey redden’s trailer, coal city road, pemberton, west virginia": {
+"miss": true,
+"tried": "2026-12-13T19:27:17+00:00"
+},
+"home|jeffrey redden’s trailer, west virginia": {
+"miss": true,
+"tried": "2026-12-13T19:27:18+00:00"
+},
+"home|jess villalovis’s apartment on porphyry street, butte, montana": {
+"miss": true,
+"tried": "2026-12-13T19:26:41+00:00"
+},
+"home|johnson home on glenn aspen drive, bellevue, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:25:19+00:00"
+},
+"home|johnson lane area, nevada": {
+"kind": "leisure/park",
+"lat": 39.02661,
+"lon": -119.69344,
+"name": "Johnson Lane OHV Play Area",
+"osm": "Johnson Lane OHV Play Area, Douglas County, Nevada, United States",
+"tried": "2026-12-13T19:29:18+00:00"
+},
+"home|john’s creek, kentucky": {
+"miss": true,
+"tried": "2026-12-13T19:26:10+00:00"
+},
+"home|john’s creek, pike county, kentucky": {
+"miss": true,
+"tried": "2026-12-13T19:26:09+00:00"
+},
+"home|jones home on cole drive, pigeon forge, tennessee": {
+"miss": true,
+"tried": "2026-12-13T19:25:40+00:00"
+},
+"home|klein and abusharif home on harvard avenue, villa park, illinois": {
+"miss": true,
+"tried": "2026-12-13T19:25:25+00:00"
+},
+"home|knotek home on monohon landing road near raymond, washington": {
+"miss": true,
+"tried": "2026-12-13T19:25:11+00:00"
+},
+"home|lawyers hill road, elkridge, maryland": {
+"kind": "highway/tertiary",
+"lat": 39.21821,
+"lon": -76.72475,
+"name": "Lawyers Hill Road",
+"osm": "Lawyers Hill Road, Lawyers Hill, Elkridge, Howard County, Maryland, 21075, United States",
+"tried": "2026-12-13T19:25:14+00:00"
+},
+"home|loop road, lewis family trailer in keeling, pittsylvania county, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:29:46+00:00"
+},
+"home|loop road, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:29:47+00:00"
+},
+"home|loose chippings, holcomb rock road, bedford county, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:29:15+00:00"
+},
+"home|loose chippings, virginia": {
+"miss": true,
+"tried": "2026-12-13T19:29:15+00:00"
+},
+"home|manager’s living quarters, north dakota": {
+"miss": true,
+"tried": "2026-12-13T19:26:22+00:00"
+},
+"home|manager’s living quarters, swanson motel, 746 w. villard street, dickinson, north dakota": {
+"miss": true,
+"tried": "2026-12-13T19:26:21+00:00"
+},
+"home|mancini home on breezy hill road, hillsdale, new york": {
+"miss": true,
+"tried": "2026-12-13T19:25:53+00:00"
+},
+"home|mann court at barrett road, cleveland county, north carolina": {
+"miss": true,
+"tried": "2026-12-13T19:29:07+00:00"
+},
+"home|mayhue family horse farm, pennsylvania": {
+"miss": true,
+"tried": "2026-12-13T19:26:00+00:00"
+},
+"home|mayhue family horse farm, sunflower road, daugherty township, beaver county, pennsylvania": {
+"miss": true,
+"tried": "2026-12-13T19:25:59+00:00"
+},
+"home|mcintyre apartment, south ludington street, columbus, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:26:19+00:00"
+},
+"home|mcintyre apartment, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:26:19+00:00"
+},
+"home|meadow lane, highland heights, kentucky": {
+"kind": "highway/service",
+"lat": 39.02296,
+"lon": -84.45592,
+"name": "Meadow Lane",
+"osm": "Meadow Lane, Forest Ridge, Highland Heights, Campbell County, Kentucky, 41099, United States",
+"tried": "2026-12-13T19:27:51+00:00"
+},
+"home|mishne family home on poe road, montville township, medina county, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:26:03+00:00"
+},
+"home|mobile home off rural paved road 1934 north of selma, north carolina": {
+"miss": true,
+"tried": "2026-12-13T19:29:54+00:00"
+},
+"home|mount pleasant drive, cape st. claire, maryland": {
+"kind": "highway/residential",
+"lat": 39.03848,
+"lon": -76.44786,
+"name": "Mount Pleasant Drive",
+"osm": "Mount Pleasant Drive, Walnut Ridge, Cape Saint Claire, Anne Arundel County, Maryland, 21409, United States",
+"tried": "2026-12-13T19:27:58+00:00"
+},
+"home|myers home on turkey foot road, westminster area, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:26:13+00:00"
+},
+"home|north reiper street, deer park, washington": {
+"kind": "highway/residential",
+"lat": 47.95879,
+"lon": -117.45806,
+"name": "North Reiper Street",
+"osm": "North Reiper Street, Deer Park, Spokane County, Washington, 99006, United States",
+"tried": "2026-12-13T19:27:26+00:00"
+},
+"home|northeast street, arizona": {
+"miss": true,
+"tried": "2026-12-13T19:27:06+00:00"
+},
+"home|northeast street, flagstaff, arizona": {
+"miss": true,
+"tried": "2026-12-13T19:27:04+00:00"
+},
+"home|northwest fifth street, johnson home in madison, south dakota": {
+"miss": true,
+"tried": "2026-12-13T19:30:06+00:00"
+},
+"home|northwest fifth street, south dakota": {
+"miss": true,
+"tried": "2026-12-13T19:30:06+00:00"
+},
+"home|oak street, wheatland, wyoming": {
+"miss": true,
+"tried": "2026-12-13T19:25:09+00:00"
+},
+"home|oak street, wyoming": {
+"miss": true,
+"tried": "2026-12-13T19:25:11+00:00"
+},
+"home|off park circle drive, southeast fresno, california": {
+"miss": true,
+"tried": "2026-12-13T19:28:37+00:00"
+},
+"home|off rabine drive, illinois": {
+"miss": true,
+"tried": "2026-12-13T19:29:20+00:00"
+},
+"home|ohio match road, east of post falls, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:29:34+00:00"
+},
+"home|ohio match road, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:29:35+00:00"
+},
+"home|owners’ cottage at dana place inn, new hampshire": {
+"miss": true,
+"tried": "2026-12-13T19:28:01+00:00"
+},
+"home|park circle drive, california": {
+"miss": true,
+"tried": "2026-12-13T19:28:41+00:00"
+},
+"home|park circle drive, southeast fresno, california": {
+"miss": true,
+"tried": "2026-12-13T19:28:39+00:00"
+},
+"home|pennicott circle, penfield, new york": {
+"kind": "highway/residential",
+"lat": 43.15753,
+"lon": -77.47841,
+"name": "Pennicott Circle",
+"osm": "Pennicott Circle, Town of Penfield, Monroe County, New York, 14526, United States",
+"tried": "2026-12-13T19:27:31+00:00"
+},
+"home|pennsylvania gulch road, murphys, california": {
+"kind": "highway/tertiary",
+"lat": 38.13033,
+"lon": -120.44552,
+"name": "Pennsylvania Gulch Road",
+"osm": "Pennsylvania Gulch Road, Big Valley, Murphys, Calaveras County, California, 95247, United States",
+"tried": "2026-12-13T19:30:04+00:00"
+},
+"home|poe road, montville township, medina county, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:26:03+00:00"
+},
+"home|poe road, ohio": {
+"miss": true,
+"tried": "2026-12-13T19:26:05+00:00"
+},
+"home|porphyry street, butte, montana": {
+"kind": "highway/residential",
+"lat": 46.00912,
+"lon": -112.53638,
+"name": "Porphyry Street",
+"osm": "Porphyry Street, Pioneer, Butte, Silver Bow County, Montana, 59703, United States",
+"tried": "2026-12-13T19:26:42+00:00"
+},
+"home|presbyterian avenue, lashmeet, west virginia": {
+"kind": "highway/residential",
+"lat": 37.42223,
+"lon": -81.20008,
+"name": "Presbyterian Avenue",
+"osm": "Presbyterian Avenue, Lashmeet, Mercer County, West Virginia, 24733, United States",
+"tried": "2026-12-13T19:29:13+00:00"
+},
+"home|private gravel road off ohio match road, east of post falls, idaho": {
+"miss": true,
+"tried": "2026-12-13T19:29:33+00:00"
+},
+"home|rabine drive, illinois": {
+"kind": "highway/residential",
+"lat": 42.42121,
+"lon": -88.20411,
+"name": "Rabine Drive",
+"osm": "Rabine Drive, Burton Township, McHenry County, Illinois, 60081, United States",
+"tried": "2026-12-13T19:29:21+00:00"
+},
+"home|raymond, washington": {
+"miss": true,
+"tried": "2026-12-13T19:25:13+00:00"
+},
+"home|rock creek road and state road 13, north of phillips, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:27:53+00:00"
+},
+"home|rock creek road and state road 13, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:27:55+00:00"
+},
+"home|rural paved road 1934 north of selma, north carolina": {
+"miss": true,
+"tried": "2026-12-13T19:29:55+00:00"
+},
+"home|ryan mobile home, maine": {
+"miss": true,
+"tried": "2026-12-13T19:27:46+00:00"
+},
+"home|ryan mobile home, us route 1, amity, maine": {
+"miss": true,
+"tried": "2026-12-13T19:27:45+00:00"
+},
+"home|sarah, tate county, mississippi": {
+"kind": "place/hamlet",
+"lat": 34.56961,
+"lon": -90.2092,
+"name": "Sarah",
+"osm": "Sarah, Tate County, Mississippi, 38665, United States",
+"tried": "2026-12-13T19:24:51+00:00"
+},
+"home|sherburne county road 15, big lake township, minnesota": {
+"miss": true,
+"tried": "2026-12-13T19:27:43+00:00"
+},
+"home|sherburne county road 15, minnesota": {
+"miss": true,
+"tried": "2026-12-13T19:27:43+00:00"
+},
+"home|simmons property off broomfield road near dover, arkansas": {
+"miss": true,
+"tried": "2026-12-13T19:28:05+00:00"
+},
+"home|skyline drive, north lebanon township, pennsylvania": {
+"miss": true,
+"tried": "2026-12-13T19:29:26+00:00"
+},
+"home|skyline drive, pennsylvania": {
+"kind": "highway/residential",
+"lat": 40.28238,
+"lon": -79.53613,
+"name": "Skyline Drive",
+"osm": "Skyline Drive, Maplewood Terrace, Hempfield Township, Westmoreland County, Pennsylvania, 15601, United States",
+"tried": "2026-12-13T19:29:27+00:00"
+},
+"home|south carolina highway 90, nixonville, south carolina": {
+"miss": true,
+"tried": "2026-12-13T19:28:23+00:00"
+},
+"home|south carolina highway 90, south carolina": {
+"miss": true,
+"tried": "2026-12-13T19:28:24+00:00"
+},
+"home|south main street, pembroke, kentucky": {
+"kind": "highway/secondary",
+"lat": 36.77221,
+"lon": -87.36035,
+"name": "South Main Street",
+"osm": "South Main Street, Pembroke, Christian County, Kentucky, 42266, United States",
+"tried": "2026-12-13T19:28:35+00:00"
+},
+"home|south shelburne road, greenfield, massachusetts": {
+"kind": "highway/tertiary",
+"lat": 42.58039,
+"lon": -72.63257,
+"name": "South Shelburne Road",
+"osm": "South Shelburne Road, Greenfield, Franklin County, Massachusetts, 01301, United States",
+"tried": "2026-12-13T19:26:38+00:00"
+},
+"home|south street, indiana": {
+"miss": true,
+"tried": "2026-12-13T19:29:53+00:00"
+},
+"home|south street, winchester, indiana": {
+"miss": true,
+"tried": "2026-12-13T19:29:52+00:00"
+},
+"home|southall drive, largo, maryland": {
+"kind": "highway/residential",
+"lat": 38.87325,
+"lon": -76.81984,
+"name": "Southall Drive",
+"osm": "Southall Drive, Largo, Prince George's County, Maryland, 20774, United States",
+"tried": "2026-12-13T19:29:02+00:00"
+},
+"home|southeast kokomo lane, florida": {
+"kind": "highway/residential",
+"lat": 26.97264,
+"lon": -80.14005,
+"name": "Southeast Kokomo Lane",
+"osm": "Southeast Kokomo Lane, Martin County, Florida, 33456, United States",
+"tried": "2026-12-13T19:29:10+00:00"
+},
+"home|southeast kokomo lane, tequesta area, martin county, florida": {
+"miss": true,
+"tried": "2026-12-13T19:29:09+00:00"
+},
+"home|stone driveway on easter road, six miles northwest of dimmitt, texas": {
+"miss": true,
+"tried": "2026-12-13T19:25:55+00:00"
+},
+"home|sultan circle, chuluota, florida": {
+"kind": "highway/residential",
+"lat": 28.62598,
+"lon": -81.10938,
+"name": "Sultan Circle",
+"osm": "Sultan Circle, Chuluota, Seminole County, Florida, 32766, United States",
+"tried": "2026-12-13T19:28:11+00:00"
+},
+"home|sycamore drive, florida": {
+"kind": "highway/residential",
+"lat": 28.01629,
+"lon": -82.7437,
+"name": "Sycamore Drive",
+"osm": "Sycamore Drive, Clearwater, Pinellas County, Florida, 33763, United States",
+"tried": "2026-12-13T19:26:44+00:00"
+},
+"home|sycamore drive, new port richey, florida": {
+"miss": true,
+"tried": "2026-12-13T19:26:43+00:00"
+},
+"home|ted demers home, connecticut": {
+"miss": true,
+"tried": "2026-12-13T19:27:16+00:00"
+},
+"home|ted demers home, mirtl road, willington, connecticut": {
+"miss": true,
+"tried": "2026-12-13T19:27:15+00:00"
+},
+"home|third-floor apartment, georgia": {
+"miss": true,
+"tried": "2026-12-13T19:26:46+00:00"
+},
+"home|third-floor apartment, tahoe vinings apartments, 2606 paces place, cobb county, georgia": {
+"miss": true,
+"tried": "2026-12-13T19:26:46+00:00"
+},
+"home|turkey foot road, maryland": {
+"kind": "highway/tertiary",
+"lat": 39.09565,
+"lon": -77.279,
+"name": "Turkey Foot Road",
+"osm": "Turkey Foot Road, Darnestown Hills, Darnestown, Montgomery County, Maryland, 20878, United States",
+"tried": "2026-12-13T19:26:15+00:00"
+},
+"home|turkey foot road, westminster area, maryland": {
+"miss": true,
+"tried": "2026-12-13T19:26:15+00:00"
+},
+"home|tusseyville road, pennsylvania": {
+"kind": "highway/unclassified",
+"lat": 40.80838,
+"lon": -77.6856,
+"name": "Tusseyville Road",
+"osm": "Tusseyville Road, Tusseyville, Potter Township, Centre County, Pennsylvania, 16828, United States",
+"tried": "2026-12-13T19:27:30+00:00"
+},
+"home|tusseyville road, potter township near centre hall, pennsylvania": {
+"miss": true,
+"tried": "2026-12-13T19:27:29+00:00"
+},
+"home|wahl road, freeland, washington": {
+"kind": "highway/unclassified",
+"lat": 47.9767,
+"lon": -122.53422,
+"name": "Wahl Road",
+"osm": "Wahl Road, Austin, Freeland, Island County, Washington, United States",
+"tried": "2026-12-13T19:29:05+00:00"
+},
+"home|washington terrace, utah": {
+"miss": true,
+"tried": "2026-12-13T19:25:05+00:00"
+},
+"home|watson hill road, fayette, maine": {
+"miss": true,
+"tried": "2026-12-13T19:29:30+00:00"
+},
+"home|watson hill road, maine": {
+"miss": true,
+"tried": "2026-12-13T19:29:31+00:00"
+},
+"home|weber family property off rock creek road and state road 13, north of phillips, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:27:52+00:00"
+},
+"home|west liberty, iowa": {
+"miss": true,
+"tried": "2026-12-13T19:29:45+00:00"
+},
+"home|wilkinstown road, barnett home near parsons, decatur county, tennessee": {
+"miss": true,
+"tried": "2026-12-13T19:29:41+00:00"
+},
+"home|wilkinstown road, tennessee": {
+"kind": "highway/unclassified",
+"lat": 35.63513,
+"lon": -88.15294,
+"name": "Wilkinstown Road",
+"osm": "Wilkinstown Road, Bear Creek, Parsons, Decatur County, West Tennessee, Tennessee, 38363, United States",
+"tried": "2026-12-13T19:29:42+00:00"
+},
+"home|williamsville, vermont": {
+"kind": "place/hamlet",
+"lat": 42.94691,
+"lon": -72.67788,
+"name": "Williamsville",
+"osm": "Williamsville, Newfane, Windham County, Vermont, 05362, United States",
+"tried": "2026-12-13T19:28:25+00:00"
+},
+"home|willie avenue, liberty, new york": {
+"miss": true,
+"tried": "2026-12-13T19:26:57+00:00"
+},
+"home|willie avenue, new york": {
+"miss": true,
+"tried": "2026-12-13T19:26:59+00:00"
+},
+"home|willis branch road, victor, west virginia": {
+"miss": true,
+"tried": "2026-12-13T19:29:39+00:00"
+},
+"home|willis branch road, west virginia": {
+"miss": true,
+"tried": "2026-12-13T19:29:40+00:00"
+},
+"home|word of life church and residential complex, 3300 block of oneida street, chadwicks, new york": {
+"miss": true,
+"tried": "2026-12-13T19:26:32+00:00"
+},
+"home|word of life church and residential complex, new york": {
+"miss": true,
+"tried": "2026-12-13T19:26:33+00:00"
+},
+"home|zimmer farmstead on bloomfield road, four miles north of town, mineral point, wisconsin": {
+"miss": true,
+"tried": "2026-12-13T19:25:16+00:00"
+},
 "hondo|new mexico": {
 "kind": "place/hamlet",
 "lat": 33.38164,
