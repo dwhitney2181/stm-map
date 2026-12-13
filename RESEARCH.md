@@ -82,7 +82,7 @@ episode,warnings,reviewed_by,notes,updated
 
 - `warnings`: the keys that apply, separated by spaces. Leave it blank if none apply; a row with no warnings still marks the episode as reviewed. To remove a wrong automatic tag, write it with a minus (`-suicide`) and say why in `notes`.
 - Tag from the row's research sources or the show's own summary in `worklist.csv`. When a case plainly involves one of these but the sources are thin, tag it anyway and say why in `notes`: a missing warning costs more than an extra one.
-- Change only `content-warnings.csv`. Branch `chatgpt/content-warnings-X-Y`, at most 100 episodes per pull request, titled `Content warnings: episodes X–Y`. Start at episode 1 and work up.
+- Change only `content-warnings.csv`. Branch `chatgpt/content-warnings-X-Y`, at most 120 episodes per pull request, titled `Content warnings: episodes X–Y`. Start at episode 1 and work up.
 - Weekly research should add a row here for each new episode too, in the same pull request.
 
 ## Scenes
@@ -118,7 +118,7 @@ episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 - Never place coordinates on a house, and never use coordinates the sources don't support. If you can't place it honestly, leave it unpinned: the town-center pin is fine.
 - Open fixes for earlier batches are in `data/research/review-notes/scene-fixes.md`.
 - A business that is also someone's home (a farm stand at the farmhouse, a motel the owner lives in) counts as `home`.
-- Change only `scenes.csv`. Branch `chatgpt/scenes-X-Y`, at most 100 episodes per pull request, titled `Scenes: episodes X–Y`. Start at episode 1. Weekly research adds a row for each new episode too.
+- Change only `scenes.csv`. Branch `chatgpt/scenes-X-Y`, at most 120 episodes per pull request, titled `Scenes: episodes X–Y`. Start at episode 1. Weekly research adds a row for each new episode too.
 
 ## Schema
 
