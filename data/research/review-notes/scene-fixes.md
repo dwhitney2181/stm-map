@@ -73,7 +73,7 @@ OpenStreetMap puts these at the middle of a long feature, which can be miles off
 - [x] #215 Rocky Creek Inn — the tourism guide gives the motel's address. Place it from that address on openstreetmap.org (`lat`/`lon`) and make the row `crime`.
 
 ## From episodes 491–760 (merged in PRs #88, #89 and #90, Dec 13, 2026)
-- [ ] **Don't leave `crime`/`body` rows with no `query` or `lat`/`lon`.** #88 and #90 did this for 38 rows and failed the check. Claude converted them to `unknown` at merge, with the place moved into `notes` ("Public scene: …" / "Public recovery site: …"): 491 508 510 511 513 516 519 522 530 544 545 547 551 555 559 562 564 567 568 573 574 578 580 583 584 587 588 591 592 599 600 603 731 744 746 750 756 758. Any of them can be pinned later if a source places it closely enough. Next time, use `unknown` from the start, as #89 did.
+- [x] **Don't leave `crime`/`body` rows with no `query` or `lat`/`lon`.** #88 and #90 did this for 38 rows and failed the check. Claude converted them to `unknown` at merge, with the place moved into `notes` ("Public scene: …" / "Public recovery site: …"): 491 508 510 511 513 516 519 522 530 544 545 547 551 555 559 562 564 567 568 573 574 578 580 583 584 587 588 591 592 599 600 603 731 744 746 750 756 758. Any of them can be pinned later if a source places it closely enough. Next time, use `unknown` from the start, as #89 did.
 - [x] #526 Oshawa (fixed Dec 13: pinned at Oshawa Harbour for Hache): the pin is at Britannia Ave and Bridle Rd for Kandis Fitzpatrick's remains. Reporting puts them in the greenspace behind Secreto Drive near Britannia Ave East (insauga, CBC). The episode also centers on Rori Hache, whose torso was found in Oshawa Harbour. Check which one the episode centers on, and move the pin to that place.
 - [x] #576 Longmont (Desmond, Dec 13: keep it on the residential street): the pin is at a residential junction on the mail carrier's route. It's public and isn't the victim's home, so it stays for now. Desmond may want it reconsidered under the residential-lane rule.
 
@@ -108,7 +108,9 @@ These `home` rows have a street from the sources, but OpenStreetMap search didn'
 
 ## Public scenes left unpinned in 491–760 (Dec 13, 2026)
 
-These 35 rows were turned into `unknown` at merge because they had no `query` or `lat`/`lon`. Each one's place is in its `notes` ("Public scene: …" / "Public recovery site: …"). Fix them in one PR titled `Scenes: fixes for 491–760` that changes only `data/research/scenes.csv`, then tick them here. Rules are in RESEARCH.md, "Scenes" ("Making the pin land").
+These 35 rows were turned into `unknown` at merge because they had no `query` or `lat`/`lon`. Each one's place is in its `notes` ("Public scene: …" / "Public recovery site: …"). Fix them in one PR titled `Scenes: fixes for 491–760` that changes only `data/research/scenes.csv`, then tick them here.
+
+Done in PR #92 (merged Dec 13, 2026): 12 pinned, 23 left `unknown` with the reason in `notes`. Minor, for future scene PRs: #508 pins the whole Turner Reservoir (fine since no shore is given, but prefer a point when a source gives one); #731's "muddy drive" was likely the Sipple farm lane, so the junction pin is an approach point, as its note says. Rules are in RESEARCH.md, "Scenes" ("Making the pin land").
 
 For each row:
 1. Go back to the row's `sources` (add a source if needed) and find the spot: a named place, a road and a cross street or mile marker, or a business address.
@@ -117,38 +119,38 @@ For each row:
 4. If the sources only give a general area ("secluded area in Hudson", "roadside in the Kalamazoo area"), leave the row `unknown` and add a note saying what the sources give and why that isn't enough to place a pin. Accurate matters more than fast here.
 5. Never leave a `crime` or `body` row without a `query` or `lat`/`lon`, because it fails the check. Run `python3 tools/validate_research.py` before opening the PR.
 
-- [ ] #491 (crime) Roadside in the Kalamazoo area
-- [ ] #508 (body) East Providence reservoir
-- [ ] #510 (body) Cornfield along County Road 7 near Delta
-- [ ] #511 (body) Burning rental car in Rutledge
-- [ ] #513 (body) Woods off Suffield Street
-- [ ] #516 (body) Cornfield between Northfield and Faribault
-- [ ] #519 (body) Pasture outside Ord
-- [ ] #522 (body) Woods near Dysart’s in Old Town
-- [ ] #530 (body) Frozen swamp near Tomah
-- [ ] #544 (crime) Road on the way to work in Lancaster County
-- [ ] #545 (body) Drainage ditch off Fielding Drive and Holly Springs Road
-- [ ] #547 (body) Wooded graves in Noble County
-- [ ] #551 (body) Little River beneath a bridge in Menominee County
-- [ ] #555 (crime) Appalachian Trail near the original Wapiti Shelter
-- [ ] #559 (body) Railroad tracks near Alexandria, Missouri
-- [ ] #562 (crime) Slide Mountain Access Road
-- [ ] #564 (crime) Creek near Hilltop Lakes RV Park
-- [ ] #567 (crime) Beside a parked vehicle in Lebanon
-- [ ] #568 (crime) Cornfield in Kosciusko County
-- [ ] #573 (body) Wooded ravine near Route 29 in Silver Spring
-- [ ] #574 (body) Remote desert near Lucin
-- [ ] #578 (body) End of Wagon Wheel Road
-- [ ] #580 (crime) Satterfield’s salon off Highway 221 in Roebuck
-- [ ] #583 (body) Parking lot behind the former Black Angus in Bellevue
-- [ ] #584 (crime) Secluded area north of Powell
-- [ ] #587 (body) Culvert in York County
-- [ ] #588 (crime) Woods near Little Hope Cemetery
-- [ ] #591 (crime) Secluded area in Hudson
-- [ ] #592 (crime) US 191 at mile marker 165
-- [ ] #599 (crime) Convenience store parking lot in Trion
-- [ ] #600 (crime) South Canadian River
-- [ ] #603 (crime) Route 100 in New Castle
-- [ ] #731 (crime) Remote road in Spring Brook
-- [ ] #744 (crime) Wooded trail near Ontonagon
-- [ ] #746 (crime) Short Stop Texaco in Perry
+- [x] #491 (crime) Roadside in the Kalamazoo area
+- [x] #508 (body) East Providence reservoir
+- [x] #510 (body) Cornfield along County Road 7 near Delta
+- [x] #511 (body) Burning rental car in Rutledge
+- [x] #513 (body) Woods off Suffield Street
+- [x] #516 (body) Cornfield between Northfield and Faribault
+- [x] #519 (body) Pasture outside Ord
+- [x] #522 (body) Woods near Dysart’s in Old Town
+- [x] #530 (body) Frozen swamp near Tomah
+- [x] #544 (crime) Road on the way to work in Lancaster County
+- [x] #545 (body) Drainage ditch off Fielding Drive and Holly Springs Road
+- [x] #547 (body) Wooded graves in Noble County
+- [x] #551 (body) Little River beneath a bridge in Menominee County
+- [x] #555 (crime) Appalachian Trail near the original Wapiti Shelter
+- [x] #559 (body) Railroad tracks near Alexandria, Missouri
+- [x] #562 (crime) Slide Mountain Access Road
+- [x] #564 (crime) Creek near Hilltop Lakes RV Park
+- [x] #567 (crime) Beside a parked vehicle in Lebanon
+- [x] #568 (crime) Cornfield in Kosciusko County
+- [x] #573 (body) Wooded ravine near Route 29 in Silver Spring
+- [x] #574 (body) Remote desert near Lucin
+- [x] #578 (body) End of Wagon Wheel Road
+- [x] #580 (crime) Satterfield’s salon off Highway 221 in Roebuck
+- [x] #583 (body) Parking lot behind the former Black Angus in Bellevue
+- [x] #584 (crime) Secluded area north of Powell
+- [x] #587 (body) Culvert in York County
+- [x] #588 (crime) Woods near Little Hope Cemetery
+- [x] #591 (crime) Secluded area in Hudson
+- [x] #592 (crime) US 191 at mile marker 165
+- [x] #599 (crime) Convenience store parking lot in Trion
+- [x] #600 (crime) South Canadian River
+- [x] #603 (crime) Route 100 in New Castle
+- [x] #731 (crime) Remote road in Spring Brook
+- [x] #744 (crime) Wooded trail near Ontonagon
+- [x] #746 (crime) Short Stop Texaco in Perry
