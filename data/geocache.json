@@ -4750,6 +4750,14 @@
 "miss": true,
 "tried": "2026-12-12T18:49:29+00:00"
 },
+"scene|oshawa harbour, oshawa, ontario": {
+"kind": "natural/bay",
+"lat": 43.86752,
+"lon": -78.82557,
+"name": "Oshawa Harbour",
+"osm": "Oshawa Harbour, Oshawa, Durham Region, Ontario, L1J 1A1, Canada",
+"tried": "2026-12-13T18:42:53+00:00"
+},
 "scene|ostle loop, kentucky": {
 "miss": true,
 "tried": "2026-12-12T18:54:44+00:00"
