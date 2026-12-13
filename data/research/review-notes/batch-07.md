@@ -3,7 +3,7 @@
 Merged (PR #11). Validator clean. Spot-check: #162 (urologist found not guilty by insanity of smothering her parents, 92 and 86) matches news reports. Good use of court opinions throughout; #174 follows the wrongful-conviction format.
 
 ## Open gaps
-- Reversed convictions with no retrial outcome found, so `criminals` is blank: #152 (Gary Cameron), #158 (Robert Earl Gaines).
+- #158 (Robert Earl Gaines): the Kentucky Supreme Court vacated the original jury verdict and 46-year sentence in 2007. The outcome on remand remains open. #152 was resolved by the 1984 retrial acquittal by reason of insanity.
 - #161: sentences, Tony Hill's disposition and Peggy Stevens's outcome; #164 and #170 cause of death.
 
 ## Minor, for batch 08 on
@@ -12,4 +12,4 @@ Merged (PR #11). Validator clean. Spot-check: #162 (urologist found not guilty b
 
 ## PR #94 review (Dec 13, 2026)
 
-- #158: `conviction` now names Robert Earl Gaines but `criminals` is still blank. Next pass on this episode: add him to `criminals` (the vacated 2005 verdict is sourced), or drop the name from `conviction`.
+- #158 resolved for PR #94. The `criminals` field now names Robert Earl Gaines and identifies the vacated verdict. The charges and sentence refer only to the vacated judgment. The 2011 belated-appeal denial does not establish a new conviction.
