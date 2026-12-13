@@ -104,3 +104,51 @@ These `home` rows have a street from the sources, but OpenStreetMap search didn'
 - [x] 720: Ohio Match Road, Post Falls, Idaho
 - [x] 730: Willis Branch Road, Victor, West Virginia
 - [x] 738: South Street, Winchester, Indiana
+
+
+## Public scenes left unpinned in 491–760 (Dec 13, 2026)
+
+These 35 rows were turned into `unknown` at merge because they had no `query` or `lat`/`lon`. Each one's place is in its `notes` ("Public scene: …" / "Public recovery site: …"). Fix them in one PR titled `Scenes: fixes for 491–760` that changes only `data/research/scenes.csv`, then tick them here. Rules are in RESEARCH.md, "Scenes" ("Making the pin land").
+
+For each row:
+1. Go back to the row's `sources` (add a source if needed) and find the spot: a named place, a road and a cross street or mile marker, or a business address.
+2. If OpenStreetMap search can find it, put it in `query`. If it can't, find the spot on openstreetmap.org and put its coordinates in `lat`/`lon`, with a note saying how you placed it.
+3. Set `kind` back to `crime` (scene) or `body` (recovery site), as shown below, and fill in `label`.
+4. If the sources only give a general area ("secluded area in Hudson", "roadside in the Kalamazoo area"), leave the row `unknown` and add a note saying what the sources give and why that isn't enough to place a pin. Accurate matters more than fast here.
+5. Never leave a `crime` or `body` row without a `query` or `lat`/`lon`, because it fails the check. Run `python3 tools/validate_research.py` before opening the PR.
+
+- [ ] #491 (crime) Roadside in the Kalamazoo area
+- [ ] #508 (body) East Providence reservoir
+- [ ] #510 (body) Cornfield along County Road 7 near Delta
+- [ ] #511 (body) Burning rental car in Rutledge
+- [ ] #513 (body) Woods off Suffield Street
+- [ ] #516 (body) Cornfield between Northfield and Faribault
+- [ ] #519 (body) Pasture outside Ord
+- [ ] #522 (body) Woods near Dysart’s in Old Town
+- [ ] #530 (body) Frozen swamp near Tomah
+- [ ] #544 (crime) Road on the way to work in Lancaster County
+- [ ] #545 (body) Drainage ditch off Fielding Drive and Holly Springs Road
+- [ ] #547 (body) Wooded graves in Noble County
+- [ ] #551 (body) Little River beneath a bridge in Menominee County
+- [ ] #555 (crime) Appalachian Trail near the original Wapiti Shelter
+- [ ] #559 (body) Railroad tracks near Alexandria, Missouri
+- [ ] #562 (crime) Slide Mountain Access Road
+- [ ] #564 (crime) Creek near Hilltop Lakes RV Park
+- [ ] #567 (crime) Beside a parked vehicle in Lebanon
+- [ ] #568 (crime) Cornfield in Kosciusko County
+- [ ] #573 (body) Wooded ravine near Route 29 in Silver Spring
+- [ ] #574 (body) Remote desert near Lucin
+- [ ] #578 (body) End of Wagon Wheel Road
+- [ ] #580 (crime) Satterfield’s salon off Highway 221 in Roebuck
+- [ ] #583 (body) Parking lot behind the former Black Angus in Bellevue
+- [ ] #584 (crime) Secluded area north of Powell
+- [ ] #587 (body) Culvert in York County
+- [ ] #588 (crime) Woods near Little Hope Cemetery
+- [ ] #591 (crime) Secluded area in Hudson
+- [ ] #592 (crime) US 191 at mile marker 165
+- [ ] #599 (crime) Convenience store parking lot in Trion
+- [ ] #600 (crime) South Canadian River
+- [ ] #603 (crime) Route 100 in New Castle
+- [ ] #731 (crime) Remote road in Spring Brook
+- [ ] #744 (crime) Wooded trail near Ontonagon
+- [ ] #746 (crime) Short Stop Texaco in Perry
