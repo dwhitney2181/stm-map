@@ -2,7 +2,13 @@
 
 Generated Nov 30, 2026. Tick items off (or delete them) as they're filled. Rows marked unsolved don't count criminals/charge/sentence/conviction as gaps.
 
-**Dec 13, 2026 review.** Checked all eight open priority entries and the first 42 open cause entries through #577. The next unreviewed item is #587. Ten entries were filled. The remaining 40 in this pass are still open, including cases with no determinable medical cause. Section counts are from the original export.
+**Dec 13, 2026 review.** Checked all eight open priority entries and the first 42 open cause entries through #577. Ten entries were filled. The remaining 40 in this pass are still open, including cases with no determinable medical cause. Section counts are from the original export.
+
+**Dec 13 follow-up starting at #587.** Reviewed all 14 remaining entries from #587 through #756, then revisited the first 36 open entries in file order (six priority entries and 30 cause entries through #550). Closed #605, #622, #631 and #641. Of the 54 open at the start, 50 remain. The four outside this follow-up were #562, #564, #575 and #577.
+
+- The retrial and sentencing searches for #34, #158, #250 and #632 did not turn up new judgments. The original convictions, a co-defendant’s account and an effective date do not settle those questions.
+- For #232, #4, #43, #56, #60, #142, #192, #219, #441, #480, #483, #535 and #587, the sources describe limitations on determining cause. A more specific entry would need new forensic evidence. For #445, even death is unconfirmed.
+- No new definitive cause emerged for the other earlier cases. In particular, reports of a cut throat (#238), gunfire (#241, #242) or a suspected overdose (#466) do not resolve the medical questions below.
 
 ## Priority: missing people or outcome (85)
 
@@ -230,20 +236,20 @@ Lower priority; often never published. Fill when a source turns up.
 - [ ] #587 Gastonia, North Carolina (2009): Saldana’s strangulation filled. Catterton’s medical examiner classified her cause and manner as undetermined.
 - [ ] #588 Falkner, Mississippi (1981): The Mississippi Supreme Court describes skull damage. The exact cause of death remains open.
 - [ ] #596 Belle Fourche, South Dakota (2004): The South Dakota opinion recounts Tiegen’s reported account of a beating. The medical cause remains open.
-- [ ] #599 Summerville, Georgia (2000): The Blade’s contemporary report confirmed Booher’s age and documented the investigation. The exact medical cause remains open.
-- [ ] #605 Parkersburg, West Virginia (1982): Both Lerch deaths filled from the Ohio capital crimes report. The Marsh case remains open.
-- [ ] #613 New Britain, Connecticut (2003): The Connecticut Division of Criminal Justice documents the pleas and sentences. The official summary does not give individual medical causes.
+- [ ] #599 Summerville, Georgia (2000): The Blade’s contemporary report confirmed Booher’s age and documented the investigation. The exact medical cause remains open. The Jan 31 North Jackson Progress still described an ongoing autopsy in Birmingham.
+- [x] #605 Parkersburg, West Virginia (1982): Marsh’s strangulation confirmed by the Akron Beacon Journal (Apr 13, 1986, A6). Both Lerch causes already recorded.
+- [ ] #613 New Britain, Connecticut (2003): The Connecticut Division of Criminal Justice documents the pleas and sentences. The official summary does not give individual medical causes. Accounts of Howell’s statements do not establish a medical finding for each victim.
 - [x] #615 Jeffersonville, Indiana (2014): Cause of death filled (Sharp-force injuries to the face, neck and torso).
-- [ ] #622 Yutan, Nebraska (1999): Obituary confirmed her name and age and gives May 22 rather than the court’s on-or-about May 21. The medical cause remains open. The Lincoln Journal Star confirmed the plea and sentencing details. The medical finding remains open.
+- [x] #622 Yutan, Nebraska (1999): The Kearney Hub (Jun 23, 1999, p. 3) reports the autopsy attributed death to burns. The beating preceded the fire.
 - [ ] #627 Talladega, Alabama (1986): Added all three Weathers autopsy findings and Jarman’s strangulation. Odum’s cause remains open.
-- [ ] #631 Oak Grove, Oregon (1987): Smith’s fatal stab wounds filled. The state examiner found sharp-force injuries in the seven forest victims and the individual medical findings remain open.
+- [x] #631 Oak Grove, Oregon (1987): State v. Rogers (1992) gives the same autopsy finding for each of the seven forest victims, homicidal violence of undetermined type. Smith’s stab wounds already recorded.
 - [x] #636 Grasshopper Junction, Arizona (1991): Cause of death filled (Dean Morrison and Jacqueline Appelhans: multiple gunshot wounds).
 - [x] #639 Riceboro, Georgia (2022): Cause of death filled (Traumatic injuries).
-- [ ] #641 Poteau, Oklahoma (1984): Cash’s autopsy findings filled. The other victims’ exact causes remain open.
+- [x] #641 Poteau, Oklahoma (1984): Added strangulation for Shaw-Hartzell, Hilburn, Jewell and Lydick from Oklahoma newspaper coverage. Corrected Jewell’s age and removed Roy, whose death occurred in 1986.
 - [x] #645 Mason City, Iowa (1993): Cause of death filled (Greg Nicholson, Lori Duncan, Amber Duncan and Kandi Duncan: gunshot wounds; Terry DeGeus: gunshot wounds and blunt-force injuries).
 - [x] #646 Ville Platte, Louisiana (2003): Cause of death filled (Lawrence Cook: gunshot wound to the neck; Sheila Kirby: gunshot wound to the head).
-- [ ] #663 Greeley, Colorado (1995): The Gazette’s reporting on the recovery of the remains did not establish an exact medical cause.
-- [ ] #714 Coward, South Carolina (?): The local arrest report said authorities had released no cause. The appellate opinion likewise does not establish one.
+- [ ] #663 Greeley, Colorado (1995): The Gazette’s reporting on the recovery of the remains did not establish an exact medical cause. The Weld DA’s 2017 plea announcement confirms recovery and sentencing without identifying a fatal injury.
+- [ ] #714 Coward, South Carolina (?): The local arrest report said authorities had released no cause. The appellate opinion likewise does not establish one. The reported club attack led to hospitalization. Randy survived that incident.
 - [x] #740 Selma, North Carolina (1989): Cause of death filled (Hemorrhage from a gunshot wound to the head).
 - [ ] #747 Belgrade, Montana (1990): The Montana appellate record describes forensic evidence but no medical cause. Brisbin’s remains were never found.
 - [ ] #756 Camp Sherman, Oregon (1978): The Nugget’s hearing and prison-death reports describe the recovery of the remains without giving a medical cause. The Longview Daily News narrows Ackroyd’s verdict to Oct 5, 1993. The medical cause remains open.
