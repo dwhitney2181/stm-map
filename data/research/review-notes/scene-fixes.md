@@ -80,25 +80,27 @@ OpenStreetMap puts these at the middle of a long feature, which can be miles off
 
 ## Home pins the lookup couldn't place (Dec 13, 2026)
 
+**Done (merged in PR #91, Dec 13, 2026).** 13 placed by hand (39 53 67 286 323 398 406 468 504 579 673 696 738). 459 and 581 stay at the episode town (scene over 80 km away). 247 388 605 720 730 stay at the town; each note says why the sources can't place them. #696 moved to Watson Heights Road per Fayette's town road list.
+
 These `home` rows have a street from the sources, but OpenStreetMap search didn't return a match within 80 km of the episode's town. For each: find the address (or the block/road) on openstreetmap.org, put its coordinates in `lat`/`lon` in `scenes.csv`, leave `query` as is, and add "placed by hand on OSM" to `notes`. If the scene really is in a different town from the episode's town (459, 581), say so in `notes` and leave it.
 
-- [ ] 39: 70 Red Oak Hill Lane, Epping, New Hampshire
-- [ ] 53: Oak Street, Wheatland, Wyoming
-- [ ] 67: Glenn Aspen Drive, Bellevue, Idaho
-- [ ] 247: Easter Road, Dimmitt, Texas
-- [ ] 286: 908 South Gulfport Street, Hattiesburg, Mississippi
-- [ ] 323: 1240 Fairgreen Road, Shawnee Township, Ohio
-- [ ] 388: Cameron Trailer Court, St. Joseph, Missouri
-- [ ] 398: Willie Avenue, Liberty, New York
-- [ ] 406: Northeast Street, Flagstaff, Arizona
-- [ ] 459: 4410 East Pikes Peak Avenue, Colorado Springs, Colorado
-- [ ] 468: 15470 Takeoff Place, Wellington, Florida
-- [ ] 504: 43700 West Sage Brush Trail, Maricopa, Arizona
-- [ ] 579: Park Circle Drive, Fresno, California
-- [ ] 581: 6112 Shaftsbury Road, Oklahoma City, Oklahoma
-- [ ] 605: Dry Run Road, Wood County, West Virginia
-- [ ] 673: 5802 State Road 60 East, Plant City, Florida
-- [ ] 696: Watson Hill Road, Fayette, Maine
-- [ ] 720: Ohio Match Road, Post Falls, Idaho
-- [ ] 730: Willis Branch Road, Victor, West Virginia
-- [ ] 738: South Street, Winchester, Indiana
+- [x] 39: 70 Red Oak Hill Lane, Epping, New Hampshire
+- [x] 53: Oak Street, Wheatland, Wyoming
+- [x] 67: Glenn Aspen Drive, Bellevue, Idaho
+- [x] 247: Easter Road, Dimmitt, Texas
+- [x] 286: 908 South Gulfport Street, Hattiesburg, Mississippi
+- [x] 323: 1240 Fairgreen Road, Shawnee Township, Ohio
+- [x] 388: Cameron Trailer Court, St. Joseph, Missouri
+- [x] 398: Willie Avenue, Liberty, New York
+- [x] 406: Northeast Street, Flagstaff, Arizona
+- [x] 459: 4410 East Pikes Peak Avenue, Colorado Springs, Colorado
+- [x] 468: 15470 Takeoff Place, Wellington, Florida
+- [x] 504: 43700 West Sage Brush Trail, Maricopa, Arizona
+- [x] 579: Park Circle Drive, Fresno, California
+- [x] 581: 6112 Shaftsbury Road, Oklahoma City, Oklahoma
+- [x] 605: Dry Run Road, Wood County, West Virginia
+- [x] 673: 5802 State Road 60 East, Plant City, Florida
+- [x] 696: Watson Hill Road, Fayette, Maine
+- [x] 720: Ohio Match Road, Post Falls, Idaho
+- [x] 730: Willis Branch Road, Victor, West Virginia
+- [x] 738: South Street, Winchester, Indiana
