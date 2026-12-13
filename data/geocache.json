@@ -3433,6 +3433,10 @@
 "osm": "County Road 15, Big Lake Township, Sherburne County, Minnesota, 55309, United States",
 "tried": "2026-12-13T19:38:26+00:00"
 },
+"home|county road 76, colorado": {
+"miss": true,
+"tried": "2026-12-13T21:36:23+00:00"
+},
 "home|county road 76, gunnison county, colorado": {
 "kind": "place/house",
 "lat": 39.11454,
@@ -3560,6 +3564,10 @@
 "name": "First Avenue Field",
 "osm": "First Avenue Field, 1st Avenue, The Avenues, Farmville, Prince Edward County, Virginia, 23901, United States",
 "tried": "2026-12-13T19:38:53+00:00"
+},
+"home|first avenue, virginia": {
+"miss": true,
+"tried": "2026-12-13T21:36:25+00:00"
 },
 "home|flood family home on claussville road, weisenberg, pennsylvania": {
 "miss": true,
@@ -3724,6 +3732,10 @@
 "home|jess villalovis’s apartment on porphyry street, butte, montana": {
 "miss": true,
 "tried": "2026-12-13T19:26:41+00:00"
+},
+"home|johns creek, kentucky": {
+"miss": true,
+"tried": "2026-12-13T21:36:24+00:00"
 },
 "home|johns creek, pike county, kentucky": {
 "kind": "waterway/river",
