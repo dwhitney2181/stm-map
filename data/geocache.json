@@ -4389,6 +4389,14 @@
 "osm": "West Camp Wood Road, Yavapai County, Arizona, United States",
 "tried": "2026-12-12T18:48:47+00:00"
 },
+"scene|candy cane park, la grande, oregon": {
+"kind": "leisure/park",
+"lat": 45.31989,
+"lon": -118.08569,
+"name": "Candy Cane Park",
+"osm": "Candy Cane Park, La Grande, Union County, Oregon, United States",
+"tried": "2026-12-13T01:35:14+00:00"
+},
 "scene|children's island, marblehead, massachusetts": {
 "miss": true,
 "tried": "2026-12-12T18:49:22+00:00"
@@ -4525,6 +4533,14 @@
 "scene|harmony missionary baptist church, walker county, alabama": {
 "miss": true,
 "tried": "2026-12-12T18:48:57+00:00"
+},
+"scene|harry strunk lake, nebraska": {
+"kind": "water/reservoir",
+"lat": 40.41008,
+"lon": -100.22731,
+"name": "Harry Strunk Lake",
+"osm": "Harry Strunk Lake, Frontier County, Nebraska, United States",
+"tried": "2026-12-13T01:35:11+00:00"
 },
 "scene|hoke county, north carolina": {
 "miss": true,
@@ -4685,6 +4701,14 @@
 "miss": true,
 "tried": "2026-12-12T18:48:39+00:00"
 },
+"scene|piney cemetery, little river county, arkansas": {
+"kind": "landuse/cemetery",
+"lat": 33.83443,
+"lon": -94.47474,
+"name": "Piney Cemetery",
+"osm": "Piney Cemetery, Little River County, Arkansas, United States",
+"tried": "2026-12-13T01:35:13+00:00"
+},
 "scene|randolph township, new jersey": {
 "miss": true,
 "tried": "2026-12-12T18:49:50+00:00"
@@ -4742,6 +4766,14 @@
 "scene|rural road near marmaduke, marmaduke, arkansas": {
 "miss": true,
 "tried": "2026-12-12T18:49:37+00:00"
+},
+"scene|saint andrew's school, barrington, rhode island": {
+"kind": "amenity/school",
+"lat": 41.74939,
+"lon": -71.32469,
+"name": "Saint Andrew's School Rhode Island",
+"osm": "Saint Andrew's School Rhode Island, 63, Federal Road, Barrington, Bristol County, Rhode Island, 02806, United States",
+"tried": "2026-12-13T01:35:12+00:00"
 },
 "scene|scribner cemetery, new hampshire": {
 "miss": true,
