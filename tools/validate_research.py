@@ -126,11 +126,6 @@ def main():
                     if re.search(r"\b(TODO|TBD|unknown\?|\?\?\?)", row[col], re.I):
                         warn(f"{where}: {col} looks unfinished ('{row[col][:40]}')")
 
-    gha = os.environ.get("GITHUB_ACTIONS") == "true"
-    for w in warnings:
-        print(f"::warning title=Research check::{w}" if gha else f"warning: {w}")
-    for e in errors:
-        print(f"::error title=Research check::{e}" if gha else f"ERROR: {e}")
     # content-warnings.csv (RESEARCH.md, "Content warnings")
     cw_seen = set()
     try:
@@ -206,6 +201,11 @@ def main():
                     err(f"{where}: updated must be YYYY-MM-DD")
     except OSError:
         pass
+    gha = os.environ.get("GITHUB_ACTIONS") == "true"
+    for w in warnings:
+        print(f"::warning title=Research check::{w}" if gha else f"warning: {w}")
+    for e in errors:
+        print(f"::error title=Research check::{e}" if gha else f"ERROR: {e}")
     print(f"{len(sc_seen)} scenes checked")
     print(f"{len(cw_seen)} content-warning reviews checked")
     print(f"{len(seen)} researched episodes checked, {len(errors)} errors, {len(warnings)} warnings")
