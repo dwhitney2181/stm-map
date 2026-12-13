@@ -6650,6 +6650,14 @@
 "miss": true,
 "tried": "2026-12-06T18:04:02+00:00"
 },
+"scene|james v. turner reservoir, east providence, rhode island": {
+"kind": "water/reservoir",
+"lat": 41.83735,
+"lon": -71.33847,
+"name": "James V. Turner Reservoir",
+"osm": "James V. Turner Reservoir, Rumford, East Providence, Providence County, Rhode Island, United States",
+"tried": "2026-12-13T21:30:30+00:00"
+},
 "scene|kaw wildlife area, kansas": {
 "kind": "leisure/nature_reserve",
 "lat": 37.03964,
@@ -6777,6 +6785,14 @@
 "scene|nuaʻailua bay, maui, hawaiʻi": {
 "miss": true,
 "tried": "2026-12-06T19:08:47+00:00"
+},
+"scene|oak grove park, hudson, ohio": {
+"kind": "leisure/park",
+"lat": 41.2095,
+"lon": -81.4153,
+"name": "Oak Grove Park",
+"osm": "Oak Grove Park, 2200, Hudson, Summit County, Ohio, 44236, United States",
+"tried": "2026-12-13T21:30:31+00:00"
 },
 "scene|oilfield access road north of us 550, flora vista, new mexico": {
 "miss": true,
