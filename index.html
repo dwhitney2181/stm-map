@@ -521,7 +521,7 @@
   function sceneHTML(e) {
     const s = e.scene;
     if (!s || e.lat == null) return "";
-    if (s.kind === "home") return `<p class="scene-line">📍 Pinned at ${s.label ? `<b>${esc(s.label)}</b>` : "the home"}, where it happened.</p>`;
+    if (s.kind === "home") return "";  // home pins aren't labeled on the tile (Desmond, Dec 13, 2026)
     const what = s.kind === "body" ? "where the remains were found" : "where it happened";
     return `<p class="scene-line">📍 Pinned at <b>${esc(s.label)}</b>, ${what}.</p>`;
   }

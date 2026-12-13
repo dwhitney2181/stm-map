@@ -156,6 +156,20 @@ def home_match(named, display):
     return bool(words & got)
 
 
+# Results that only share the street's name ("First Avenue Field") or are a long feature, not a home.
+NOT_HOME = ("leisure/", "waterway/", "natural/", "landuse/")
+
+
+def home_kind_ok(kind, query):
+    """A home pin must land on the house, its building or its road, never on a park, field,
+    river or neighborhood that only shares the name. Without a house number in the search,
+    a single house result is some other house on that road, so it doesn't count either."""
+    if kind.startswith(NOT_HOME):
+        return False
+    numbered = re.match(r"^\s*\d+[a-z]?\s+\S", query or "", re.I)
+    return bool(numbered) or not kind.startswith("place/house")
+
+
 def home_candidates(query):
     """Searches for a home: as written, then without the house number (the street still places it)."""
     out = candidates(query)

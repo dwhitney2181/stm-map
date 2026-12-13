@@ -533,12 +533,13 @@ class Geocoder:
         named street (scenes.home_match). Never a whole town or county."""
         named = scenes.core(query)
 
-        def ok(kind, name, lat, lon, display=""):
+        def ok(kind, name, lat, lon, display="", q=""):
             cat, _, typ = kind.partition("/")
             if scenes.km(near["lat"], near["lon"], lat, lon) > scenes.MAX_KM:
                 return False
             if home:
-                return not kind.startswith(scenes.AREA) and scenes.home_match(named, display or name)
+                return (not kind.startswith(scenes.AREA) and scenes.home_kind_ok(kind, q)
+                        and scenes.home_match(named, display or name))
             return (scenes.public_result({"category": cat, "type": typ})
                     and scenes.matches(named, kind, name))
 
@@ -547,7 +548,7 @@ class Geocoder:
             hit = self.cache.get(ck)
             if hit and "lat" in hit:
                 name = hit.get("name") or hit.get("osm", "").split(",")[0]
-                if ok(hit.get("kind", "/"), name, hit["lat"], hit["lon"], hit.get("osm", "")):
+                if ok(hit.get("kind", "/"), name, hit["lat"], hit["lon"], hit.get("osm", ""), q):
                     return hit
                 continue
             if hit and hit.get("miss"):
@@ -568,7 +569,7 @@ class Geocoder:
                     kind = f'{f.get("category", "")}/{f.get("type", "")}'
                     name = f.get("name") or f.get("display_name", "").split(",")[0]
                     if ((home or scenes.public_result(f))
-                            and ok(kind, name, float(f["lat"]), float(f["lon"]), f.get("display_name", ""))):
+                            and ok(kind, name, float(f["lat"]), float(f["lon"]), f.get("display_name", ""), q)):
                         found = {"lat": round(float(f["lat"]), 5), "lon": round(float(f["lon"]), 5),
                                  "name": name[:80], "osm": f.get("display_name", "")[:160], "kind": kind}
                         break
