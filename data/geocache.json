@@ -4294,6 +4294,14 @@
 "osm": "Scarborough, Cumberland County, Maine, 04074, United States",
 "tried": "2026-11-29T18:39:12+00:00"
 },
+"scene|1244 watervale road, arcadia, michigan": {
+"miss": true,
+"tried": "2026-12-13T18:41:42+00:00"
+},
+"scene|1244 watervale road, michigan": {
+"miss": true,
+"tried": "2026-12-13T18:41:43+00:00"
+},
 "scene|allotment in mexborough, mexborough, south yorkshire, england": {
 "miss": true,
 "tried": "2026-12-12T18:49:31+00:00"
@@ -4640,6 +4648,14 @@
 "osm": "Marmaduke High School, 1010, Greyhound Drive, Marmaduke, Greene County, Arkansas, 72443, United States",
 "tried": "2026-12-12T18:49:38+00:00"
 },
+"scene|mccarthy airport, alaska": {
+"kind": "aeroway/aerodrome",
+"lat": 61.43943,
+"lon": -142.89761,
+"name": "McCarthy Airport",
+"osm": "McCarthy Airport, Kennicott Road, McCarthy, Unorganized Borough, Alaska, United States",
+"tried": "2026-12-13T18:41:40+00:00"
+},
 "scene|mexborough, mexborough, south yorkshire, england": {
 "kind": "railway/station",
 "lat": 53.49083,
@@ -4655,6 +4671,14 @@
 "osm": "Mineral Spring Cemetery, Pawtucket, Providence County, Rhode Island, United States",
 "tried": "2026-12-13T02:10:40+00:00"
 },
+"scene|mississippi ridge kennels, bellevue, iowa": {
+"kind": "amenity/animal_boarding",
+"lat": 42.31474,
+"lon": -90.46557,
+"name": "Mississippi Ridge Kennels",
+"osm": "Mississippi Ridge Kennels, 31821, Great River Road, River Pointe Estates, North Bellevue, Bellevue, Tete Des Morts Township, Jackson County, Iowa, 52031, United",
+"tried": "2026-12-13T18:41:45+00:00"
+},
 "scene|mississippi river, minnesota": {
 "miss": true,
 "tried": "2026-12-12T18:54:49+00:00"
@@ -4669,6 +4693,14 @@
 "lon": -119.3467,
 "osm": "Moses Lake, Grant County, Washington, United States",
 "tried": "2026-12-12T18:49:52+00:00"
+},
+"scene|moss glen falls, stowe, vermont": {
+"kind": "waterway/waterfall",
+"lat": 44.48238,
+"lon": -72.6245,
+"name": "Moss Glen Falls",
+"osm": "Moss Glen Falls, Stowe, Lamoille County, Vermont, United States",
+"tried": "2026-12-13T18:41:44+00:00"
 },
 "scene|murphy hollow road, whiteside, tennessee": {
 "kind": "highway/unclassified",
@@ -4776,6 +4808,14 @@
 "miss": true,
 "tried": "2026-12-12T18:54:54+00:00"
 },
+"scene|river house inn, snow hill, maryland": {
+"kind": "tourism/guest_house",
+"lat": 38.17787,
+"lon": -75.39202,
+"name": "River House Inn Bed & Breakfast",
+"osm": "River House Inn Bed & Breakfast, 201, East Market Street, Snow Hill, Worcester County, Maryland, 21863, United States",
+"tried": "2026-12-13T18:41:40+00:00"
+},
 "scene|river road, doyle township, schoolcraft county, michigan": {
 "kind": "highway/tertiary",
 "lat": 46.03246,
@@ -4831,6 +4871,14 @@
 "miss": true,
 "tried": "2026-12-12T18:48:59+00:00"
 },
+"scene|sinclair, ontario, oregon": {
+"kind": "amenity/fuel",
+"lat": 44.02534,
+"lon": -116.95725,
+"name": "Sinclair",
+"osm": "Sinclair, East Idaho Avenue, Ontario, Malheur County, Oregon, 97914, United States",
+"tried": "2026-12-13T18:41:38+00:00"
+},
 "scene|somerset county, maine": {
 "miss": true,
 "tried": "2026-12-12T18:49:55+00:00"
@@ -4850,6 +4898,14 @@
 "scene|stillwater, stillwater, new york": {
 "miss": true,
 "tried": "2026-12-12T18:49:18+00:00"
+},
+"scene|stony creek metropark, michigan": {
+"kind": "leisure/park",
+"lat": 42.74406,
+"lon": -83.06697,
+"name": "Stony Creek Metropark",
+"osm": "Stony Creek Metropark, Washington Charter Township, Macomb County, Michigan, United States",
+"tried": "2026-12-13T18:41:46+00:00"
 },
 "scene|sunbury, sunbury, pennsylvania": {
 "kind": "waterway/weir",
