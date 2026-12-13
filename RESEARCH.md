@@ -118,6 +118,7 @@ episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 - Never place coordinates on a house, and never use coordinates the sources don't support. If you can't place it honestly, leave it unpinned: the town-center pin is fine.
 - Open fixes for earlier batches are in `data/research/review-notes/scene-fixes.md`.
 - A business that is also someone's home (a farm stand at the farmhouse, a motel the owner lives in) counts as `home`.
+- A short residential road where the victim or their neighbors live (a cul-de-sac, a dead-end lane, a driveway, the road right outside the house) counts as `home`, even though the road itself is public: a pin there points at people's houses. Use `crime` for a road only when it's a through road away from the victims' homes (a highway, a county road between towns, a stretch with no houses nearby).
 - Change only `scenes.csv`. Branch `chatgpt/scenes-X-Y`, at most 120 episodes per pull request, titled `Scenes: episodes X–Y`. Start at episode 1. Weekly research adds a row for each new episode too.
 
 ## Schema
