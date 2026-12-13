@@ -82,7 +82,7 @@ episode,warnings,reviewed_by,notes,updated
 
 - `warnings`: the keys that apply, separated by spaces. Leave it blank if none apply; a row with no warnings still marks the episode as reviewed. To remove a wrong automatic tag, write it with a minus (`-suicide`) and say why in `notes`.
 - Tag from the row's research sources or the show's own summary in `worklist.csv`. When a case plainly involves one of these but the sources are thin, tag it anyway and say why in `notes`: a missing warning costs more than an extra one.
-- Change only `content-warnings.csv`. Branch `chatgpt/content-warnings-X-Y`, at most 120 episodes per pull request, titled `Content warnings: episodes X–Y`. Start at episode 1 and work up.
+- Change only `content-warnings.csv`. Branch `chatgpt/content-warnings-X-Y`, at most 100 episodes per pull request, titled `Content warnings: episodes X–Y`. Start at episode 1 and work up.
 - Weekly research should add a row here for each new episode too, in the same pull request.
 
 ## Scenes
