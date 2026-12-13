@@ -521,7 +521,7 @@
   function sceneHTML(e) {
     const s = e.scene;
     if (!s || e.lat == null) return "";
-    if (s.kind === "home") return `<p class="scene-line">📍 The pin marks the town; the scene was a private home.</p>`;
+    if (s.kind === "home") return `<p class="scene-line">📍 Pinned at ${s.label ? `<b>${esc(s.label)}</b>` : "the home"}, where it happened.</p>`;
     const what = s.kind === "body" ? "where the remains were found" : "where it happened";
     return `<p class="scene-line">📍 Pinned at <b>${esc(s.label)}</b>, ${what}.</p>`;
   }

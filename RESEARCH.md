@@ -87,25 +87,26 @@ episode,warnings,reviewed_by,notes,updated
 
 ## Scenes
 
-Pins sit at the town center unless `data/research/scenes.csv` puts them somewhere better. **Only public places get their own pin. A private home is never pinned, and no address of one is ever written anywhere in this repo.**
+Pins sit at the town center unless `data/research/scenes.csv` puts them somewhere better. **Every scene gets pinned where it actually happened when the sources say where, homes included** (Desmond's call, Dec 13, 2026).
 
 | `kind` | Use when | Pin |
 |---|---|---|
 | `crime` | The killing happened at a public place: a road, trail, park, river, lake, field, business, parking lot, school, motel | That place |
 | `body` | The killing was at a home or an unknown place, and the remains were found at a public place | Where the remains were found |
-| `home` | The scene was private property where people live (house, apartment, trailer, farm, ranch, private cabin) and there's no public discovery site | Town center |
+| `home` | The scene was private property where people live (house, apartment, trailer, farm, ranch, private cabin) and there's no public discovery site | The house (or its road), when a source says where; otherwise town center |
 | `unknown` | The sources don't say | Town center |
 
 ```
 episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 758,body,Metolius River trail,"Metolius River Trail, Camp Sherman, Oregon",,,chatgpt,https://...,Remains found by searchers (The Nugget).,2026-12-07
-757,home,,,,,chatgpt,https://...,Killed at the couple's condo.,2026-12-07
+757,home,,"1200 Example Road, Sisters, Oregon",,,chatgpt,https://...,Killed at the couple's condo (The Nugget gives the address).,2026-12-07
 ```
 
-- `label`: the place name shown on the map ("Highway 20 east of Sisters", "the Elk Lodge parking lot"). Required for `crime` and `body`.
-- `query`: a search OpenStreetMap can find, usually `place, town or county, state`. The build looks it up and rejects anything that is a house or residential address, or more than 80 km from the town. When a source gives coordinates for the spot (a Wikipedia article, a marker), put them in `lat`/`lon` instead and leave `query` blank.
-- `home` and `unknown` rows leave `label`, `query`, `lat` and `lon` blank. Don't name the street or the address in `notes` either; "the victims' home" is enough.
-- For every `home` row, record the home's location in the private repo **dwhitney2181/stm-private** (`homes.csv`, rules in its README), in a pull request there alongside this one. It is kept for possible later use and never goes in this public repo.
+- `label`: the place name shown on the map ("Highway 20 east of Sisters", "the Elk Lodge parking lot"). Required for `crime` and `body`. Optional for `home` (blank shows "the home"; something like "the Beets family farmhouse" is fine). Don't put a street address in `label`; it goes in `query`.
+- `query`: a search OpenStreetMap can find, usually `place, town or county, state`. For a public scene the build rejects a result that is a house or residential address; for a `home` it accepts the house or its street. Either way it rejects a whole town or county, and anything more than 80 km from the town. When a source gives coordinates for the spot (a Wikipedia article, a marker), put them in `lat`/`lon` instead and leave `query` blank.
+- `home` rows: `query` is the full street address when a cited source states it (`123 Example Rd, Town, State`), otherwise the most specific road the sources give (`County Road 89, Chimayo, New Mexico`). Use only what a source states; never look addresses up in property records or people-search sites. If the sources only say "the family home", leave `query` blank and the pin stays at the town.
+- `unknown` rows leave `label`, `query`, `lat` and `lon` blank.
+- The private repo dwhitney2181/stm-private is retired: home locations go straight into this file now.
 - If public sources don't say where it happened, Desmond's Newspapers.com subscription (through his browser) is fair game. Cite pages as `https://www.newspapers.com/image/ID/`.
 - If both the killing and the discovery were in public places, use `crime`. With several victims or places, use the one the episode centers on.
 - Vague is fine: "a ditch along Highway 20 east of town" can be `Highway 20 east of Sisters`. Don't guess a spot the sources don't support; use `unknown`.
@@ -115,10 +116,10 @@ episode,kind,label,query,lat,lon,reviewed_by,sources,notes,updated
 - Use names OpenStreetMap knows: the place's current name, the business's street address (`Motel Name, 123 Main St, Town, State` is fine for a business), or the nearest named road or intersection (`Road A and Road B, Town, State`). Don't start `query` with a description ("Wooded area off…"); that goes in `label`.
 - If the place is gone or isn't on the map, but the sources say where it was (an address, "the old motel on Route 1 at the town line", a mile marker), find that spot on openstreetmap.org and put its coordinates in `lat`/`lon` (right-click → "Show address", or the numbers in the page URL), with `query` blank and a note saying how you placed it.
 - For a river, lake or long road, give the spot along it the sources describe (bridge, boat ramp, crossroad) as coordinates; the middle of a long feature can be miles off.
-- Never place coordinates on a house, and never use coordinates the sources don't support. If you can't place it honestly, leave it unpinned: the town-center pin is fine.
+- Never use coordinates the sources don't support, and never put a public scene on a house. If you can't place it honestly, leave it unpinned: the town-center pin is fine.
 - Open fixes for earlier batches are in `data/research/review-notes/scene-fixes.md`.
 - A business that is also someone's home (a farm stand at the farmhouse, a motel the owner lives in) counts as `home`.
-- A short residential road where the victim or their neighbors live (a cul-de-sac, a dead-end lane, a driveway, the road right outside the house) counts as `home`, even though the road itself is public: a pin there points at people's houses. Use `crime` for a road only when it's a through road away from the victims' homes (a highway, a county road between towns, a stretch with no houses nearby).
+- A killing in the driveway, yard or on the road right outside the house counts as `home`, with the house's address as `query`. Use `crime` for a road only when it's a through road away from the victims' homes (a highway, a county road between towns).
 - Change only `scenes.csv`. Branch `chatgpt/scenes-X-Y`, at most 120 episodes per pull request, titled `Scenes: episodes X–Y`. Start at episode 1. Weekly research adds a row for each new episode too.
 
 ## Schema

@@ -496,7 +496,7 @@ class Geocoder:
             town = k.split("|")[0]
             county = (v.get("osm", "").split(",")[0].lower().endswith(" county")
                       and "county" not in town)
-            if k.startswith("scene|"):
+            if k.startswith(("scene|", "home|")):
                 continue
             if "lat" in v and (v.get("kind", "").startswith(BAD_KINDS) or county):
                 del self.cache[k]
@@ -527,23 +527,27 @@ class Geocoder:
             return False
         return True
 
-    def scene(self, query, near):
-        """A public place near the town (data/research/scenes.csv), or None. Never a home,
-        a whole town or county, or a result that isn't the named place (scenes.matches)."""
+    def scene(self, query, near, home=False):
+        """The scene's spot near the town (data/research/scenes.csv), or None. A public scene
+        must be the named place (scenes.matches) and not a house; a home scene must be on the
+        named street (scenes.home_match). Never a whole town or county."""
         named = scenes.core(query)
 
-        def ok(kind, name, lat, lon):
+        def ok(kind, name, lat, lon, display=""):
             cat, _, typ = kind.partition("/")
+            if scenes.km(near["lat"], near["lon"], lat, lon) > scenes.MAX_KM:
+                return False
+            if home:
+                return not kind.startswith(scenes.AREA) and scenes.home_match(named, display or name)
             return (scenes.public_result({"category": cat, "type": typ})
-                    and scenes.matches(named, kind, name)
-                    and scenes.km(near["lat"], near["lon"], lat, lon) <= scenes.MAX_KM)
+                    and scenes.matches(named, kind, name))
 
         for q in scenes.candidates(query):
-            ck = f"scene|{q}".lower()
+            ck = f"{'home' if home else 'scene'}|{q}".lower()
             hit = self.cache.get(ck)
             if hit and "lat" in hit:
                 name = hit.get("name") or hit.get("osm", "").split(",")[0]
-                if ok(hit.get("kind", "/"), name, hit["lat"], hit["lon"]):
+                if ok(hit.get("kind", "/"), name, hit["lat"], hit["lon"], hit.get("osm", "")):
                     return hit
                 continue
             if hit and hit.get("miss"):
@@ -563,7 +567,8 @@ class Geocoder:
                                     "viewbox": box, "bounded": 1}):
                     kind = f'{f.get("category", "")}/{f.get("type", "")}'
                     name = f.get("name") or f.get("display_name", "").split(",")[0]
-                    if scenes.public_result(f) and ok(kind, name, float(f["lat"]), float(f["lon"])):
+                    if ((home or scenes.public_result(f))
+                            and ok(kind, name, float(f["lat"]), float(f["lon"]), f.get("display_name", ""))):
                         found = {"lat": round(float(f["lat"]), 5), "lon": round(float(f["lon"]), 5),
                                  "name": name[:80], "osm": f.get("display_name", "")[:160], "kind": kind}
                         break
@@ -786,7 +791,7 @@ def main(argv):
                     ep["town"], ep["region"], ep["st"] = t, r, ab
                     break
         sc = scene_rows.get(n)
-        if loc and sc and sc["kind"] in ("crime", "body") and sc["label"]:
+        if loc and sc and sc["kind"] in ("crime", "body", "home") and (sc["label"] or sc["kind"] == "home"):
             spot = None
             if sc["lat"] and sc["lon"]:
                 try:
@@ -797,12 +802,10 @@ def main(argv):
                     print(f"  #{n}: scene coordinates are over {scenes.MAX_KM} km from the town; using the town")
                     spot = None
             elif sc["query"]:
-                spot = geo.scene(sc["query"], loc)
+                spot = geo.scene(sc["query"], loc, home=sc["kind"] == "home")
             if spot:
                 ep["scene"] = {"kind": sc["kind"], "label": sc["label"]}
                 loc = spot
-        elif sc and sc["kind"] == "home":
-            ep["scene"] = {"kind": "home"}
         if loc:
             ep["lat"], ep["lon"] = loc["lat"], loc["lon"]
         else:

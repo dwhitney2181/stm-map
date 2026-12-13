@@ -1,7 +1,7 @@
 """Crime-scene pins: data/research/scenes.csv says where an episode's pin goes.
 
-Only public places get their own pin. A private home is recorded as kind "home"
-with no address or coordinates, and its pin stays at the town center. Used by
+Every kind of scene can get its own pin: a public place ("crime", "body") or the home
+where it happened ("home", pinned on the house when a source gives the address). Used by
 build.py and validate_research.py; RESEARCH.md ("Scenes") has the rules.
 """
 import csv
@@ -14,12 +14,13 @@ COLS = ["episode", "kind", "label", "query", "lat", "lon", "reviewed_by", "sourc
 KINDS = {
     "crime": "where the crime happened",      # a public place
     "body": "where the remains were found",   # a public place; the killing was elsewhere or unknown
-    "home": "a private home",                 # never pinned; the pin stays at the town center
+    "home": "the home where it happened",     # pinned at the house (or its road) when sources say where
     "unknown": "not known",
 }
 MAX_KM = 80  # a scene farther than this from the town is treated as a wrong match
 
-# OpenStreetMap results that are, or may be, someone's home. Never pinned.
+# OpenStreetMap results that are, or may be, someone's home. Not accepted for a public scene
+# (a "crime" or "body" query that lands on a house is a wrong match); fine for a "home" scene.
 RESIDENTIAL = ("building/house", "building/residential", "building/detached", "building/apartments",
                "building/semidetached_house", "building/terrace", "building/bungalow", "building/farm",
                "building/cabin", "building/dormitory", "building/static_caravan", "building/yes",
@@ -122,3 +123,17 @@ def public_result(res):
     if (res.get("address") or {}).get("house_number") and res.get("category") not in PUBLIC_WITH_ADDRESS:
         return False
     return True
+
+
+# A home's query names a street: a house number, or a road word.
+STREETISH = re.compile(r"^\s*\d+\s+\w|\b(road|rd|street|avenue|ave|drive|lane|ln|highway|hwy|route|way|court|"
+                       r"circle|boulevard|blvd|place|trail|pike|terrace|parkway|loop|run|hollow)\b", re.I)
+
+
+def home_match(named, display):
+    """Does an OpenStreetMap result plausibly sit at the home's address? It mustn't be a whole
+    town or county, and its full address must share a distinctive word (the street name)."""
+    words = {w for w in re.findall(r"[a-z0-9]+", named.lower())
+             if (len(w) >= 4 and w not in GENERIC) or w.isdigit()}  # "County Road 89" -> {"89"}
+    got = set(re.findall(r"[a-z0-9]+", (display or "").lower()))
+    return bool(words) and bool(words & got)
