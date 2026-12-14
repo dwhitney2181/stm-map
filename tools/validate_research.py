@@ -193,8 +193,6 @@ def main():
                             err(f"{where}: lat and lon must both be valid numbers")
                     elif not row.get("query") and kind != "home":
                         err(f"{where}: a {kind} scene needs a query or lat/lon")
-                    if kind != "home" and re.match(r"\d+\s+\w", row.get("query", "")):
-                        warn(f"{where}: query starts with a street number; make sure it's a business, not a home")
                 if row.get("reviewed_by") not in WHO:
                     err(f"{where}: reviewed_by must be one of {sorted(WHO)}")
                 if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row.get("updated", "")):

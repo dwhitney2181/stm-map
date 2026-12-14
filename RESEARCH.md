@@ -135,7 +135,7 @@ episode,crime_date,victims,cause_of_death,criminals,charge,sentence,conviction,l
 | `episode` | Episode number (matches the show / the map) | `500` |
 | `crime_date` | Date(s) of the crime | `Aug 20, 2016` · `Mar 31 and Apr 2, 2007` · `May 1981` |
 | `victims` | Full names, one per line, with age at the time; survivors marked | `Shannon Melissa Randall (35)` ↵ `Jacob Thompson, survived` |
-| `cause_of_death` | How each victim died; prefix with the name when they differ | `Harrison: raped and strangled` |
+| `cause_of_death` | How each victim died; prefix with the name when they differ. Write `Undetermined` only when a source says the examiner couldn't determine it, and `Undetermined; remains never recovered` when the body was never found. If the cause just isn't published, leave it blank | `Harrison: raped and strangled` · `Undetermined` |
 | `criminals` | Full names, one per line, age at the time, role if several | `Leroy W. Wentzel (brother-in-law, triggerman)` |
 | `charge` | What each was convicted of / pleaded to | `Wentzel: second-degree murder (guilty plea)` |
 | `sentence` | Sentence and what happened after (released, died in prison, executed) | `Death. Executed by lethal injection Oct 17, 2024` |
