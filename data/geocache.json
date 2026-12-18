@@ -160,6 +160,13 @@
 "osm": "Apache Junction, Pinal County, Arizona, United States",
 "tried": "2026-11-29T18:35:35+00:00"
 },
+"apollo|pennsylvania": {
+"kind": "boundary/administrative",
+"lat": 40.58263,
+"lon": -79.56703,
+"osm": "Apollo, Armstrong County, Pennsylvania, United States",
+"tried": "2026-12-18T18:55:07+00:00"
+},
 "arab|alabama": {
 "kind": "boundary/administrative",
 "lat": 34.31815,

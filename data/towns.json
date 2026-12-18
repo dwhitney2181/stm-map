@@ -420,6 +420,32 @@
 "title": "Apache Junction, Arizona",
 "url": "https://en.wikipedia.org/wiki/Apache_Junction%2C_Arizona"
 },
+"Apollo|Pennsylvania": {
+"census": {
+"1850": 331,
+"1860": 449,
+"1870": 764,
+"1880": 1156,
+"1890": 2156,
+"1900": 2924,
+"1910": 3006,
+"1920": 3227,
+"1930": 3406,
+"1940": 3232,
+"1950": 3015,
+"1960": 2694,
+"1970": 2308,
+"1980": 2212,
+"1990": 1895,
+"2000": 1765,
+"2010": 1647,
+"2020": 1615
+},
+"census_checked": "2026-12-18T18:55:07+00:00",
+"extract": "Apollo is a borough in Armstrong County, Pennsylvania, United States, 35 miles (56 km) northeast of Pittsburgh in a former coal-mining region. Apollo was settled in 1790, laid out in 1816, and incorporated as a borough in 1848. The population was 1,615 at the 2020 United States census",
+"title": "Apollo, Pennsylvania",
+"url": "https://en.wikipedia.org/wiki/Apollo%2C_Pennsylvania"
+},
 "Arab|Alabama": {
 "census": {
 "1920": 264,
