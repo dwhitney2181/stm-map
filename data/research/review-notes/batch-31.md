@@ -57,3 +57,6 @@ Checked against the 3rd Circuit opinion (2022), Commonwealth v. Travaglia (Pa. 2
   2. #762 `cause_of_death` is a full sentence; use the short form (`Shotgun wounds to the head`).
   3. Dorsey's age (34) isn't stated in the cited sources; give an age only when a source states it.
   4. #760 cites hallapproved.com, an aggregator; prefer the court's own copy of the 2018 order when one turns up.
+
+## PR #99 (#760, #762 fixes), merged Dec 20, 2026
+- All four "for next time" items above applied. #760 now cites the Delaware Supreme Court's own Jan 31, 2018 order on CourtListener (footnote 5 dates the Apr 28, 2017 resentencing). #762 leads with the corrections officers' clemency support (AP: 72 officers), uses the short cause of death, and drops Dorsey's unsourced age. Validator clean.
