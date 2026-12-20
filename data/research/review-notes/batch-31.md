@@ -48,3 +48,12 @@ Checked against the 3rd Circuit opinion (2022), Commonwealth v. Travaglia (Pa. 2
 6. **`criminals`:** add ages at the time as WPXI states them (both 21).
 7. **`scenes.csv`:** add a row for #761 (the episode centers on Officer Miller: a traffic stop just over the line in Oklahoma, Westmoreland County, near the Apollo Stop-and-Go; WPXI, Pa. 2011). Check the `query` on OpenStreetMap, or use `unknown` if it won't place honestly.
 8. **#762 is missing.** `worklist.csv` lists New Bloomfield, Missouri (released Dec 19) as unresearched. Add its row, warnings row and scenes row to this PR (and retitle it "episodes 761–762").
+
+## Weekly PR #98 (#761–762), merged Dec 20, 2026 after the fix round
+- All eight fixes above applied on the branch; validator clean; only the three allowed files changed (plus the #760 fixes requested on Dec 13).
+- #762 checked against AP, Fox News, KOMO and the Missouri AG: Bonnies 25 and 28, Dec 23, 2006, March 2008 guilty plea, Aug 2008 death sentences, Apr 9, 2024 execution, last meal and the `sexual` warning all hold up.
+- For next time:
+  1. #762 `claim_to_fame` is a crime summary. The hook is the clemency bid backed by about 70 corrections officers who called him a model prisoner; lead with that.
+  2. #762 `cause_of_death` is a full sentence; use the short form (`Shotgun wounds to the head`).
+  3. Dorsey's age (34) isn't stated in the cited sources; give an age only when a source states it.
+  4. #760 cites hallapproved.com, an aggregator; prefer the court's own copy of the 2018 order when one turns up.
