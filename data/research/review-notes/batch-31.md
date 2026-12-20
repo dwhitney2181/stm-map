@@ -36,3 +36,15 @@ Applied from the quoted Steamboat Radio line, QA note deleted: #751 Coit's June 
 - #760 checked against both Delaware opinions (2011 Supreme Court, 2015 Superior Court): Aug 13 killing, pronounced Aug 14, blunt force trauma, the three convictions, Oct 30, 2009 verdict, the missed rehearsal and the `sexual` warning (cucumbers inserted in the corpse) all hold up.
 - For next time: #760's victim age is in the 2015 opinion (Mumford was 44); fill it rather than noting it as unverified. The WMDT link for the 2017 resentencing now redirects to the homepage; swap in a working source when one turns up.
 - The PR itself had no `scenes.csv` rows; 757–760 came in through the scenes pass (PR #90). Weekly PRs should still add one per new episode (RESEARCH.md, "Scenes").
+
+## Weekly PR #98 (#761), not merged, Dec 20, 2026
+Checked against the 3rd Circuit opinion (2022), Commonwealth v. Travaglia (Pa. 2011), the Post-Gazette (2011), WPXI (2020) and the Butler Eagle (2022). Names, the Miller-case charges (first-degree murder and conspiracy, Pa. 2011 opinion), the 1981 joint jury trial, Lesko's 1995 resentencing upheld in 2022, and Travaglia's 2005 resentencing and Sept 2017 death all hold up. Fix these on the same branch, then the PR can merge:
+
+1. **Content warning:** tag `gore`. The 3rd Circuit opinion and WPXI both say Nicholls was tortured ("beat and tortured him", WPXI). A blank row is wrong here.
+2. **`crime_date`:** the dates are in the sources: `Dec 27, 1979 – Jan 3, 1980` (Levato Dec 27; Newcomer Jan 1; Nicholls Jan 2; Miller Jan 3; 3rd Circuit opinion and WPXI).
+3. **Levato's age:** the 3rd Circuit opinion (stronger source) says 52; the Post-Gazette, WPXI and Butler Eagle say 49. Per rule 4, use 52 and record the 49 in `notes`.
+4. **`cause_of_death`:** published, so fill it. Levato, Newcomer, Miller: shot (3rd Circuit opinion; Miller: two .38 bullets, Pa. 2011). Nicholls: shot, beaten and left in a frozen lake; the 3rd Circuit notes the record doesn't settle whether he drowned, so say that in `notes` and keep the shown value to what's stated.
+5. **`claim_to_fame`:** say the hook, not that it's "remembered for" one. E.g. two young drifters' week-long "kill for thrill" spree ends when they shoot a 21-year-old rookie Apollo officer during a traffic stop (WPXI, Post-Gazette).
+6. **`criminals`:** add ages at the time as WPXI states them (both 21).
+7. **`scenes.csv`:** add a row for #761 (the episode centers on Officer Miller: a traffic stop just over the line in Oklahoma, Westmoreland County, near the Apollo Stop-and-Go; WPXI, Pa. 2011). Check the `query` on OpenStreetMap, or use `unknown` if it won't place honestly.
+8. **#762 is missing.** `worklist.csv` lists New Bloomfield, Missouri (released Dec 19) as unresearched. Add its row, warnings row and scenes row to this PR (and retitle it "episodes 761–762").

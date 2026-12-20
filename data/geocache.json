@@ -5536,6 +5536,13 @@
 "osm": "Nettie, Nicholas County, West Virginia, 26681, United States",
 "tried": "2026-11-29T18:44:12+00:00"
 },
+"new bloomfield|missouri": {
+"kind": "boundary/administrative",
+"lat": 38.72032,
+"lon": -92.0913,
+"osm": "New Bloomfield, Callaway County, Missouri, 65063, United States",
+"tried": "2026-12-20T15:15:09+00:00"
+},
 "new britain|connecticut": {
 "kind": "boundary/administrative",
 "lat": 41.66119,

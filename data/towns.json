@@ -9677,6 +9677,21 @@
 "title": "Nettie, West Virginia",
 "url": "https://en.wikipedia.org/wiki/Nettie%2C_West_Virginia"
 },
+"New Bloomfield|Missouri": {
+"census": {
+"1960": 359,
+"1970": 427,
+"1980": 519,
+"1990": 480,
+"2000": 599,
+"2010": 669,
+"2020": 687
+},
+"census_checked": "2026-12-20T15:15:09+00:00",
+"extract": "New Bloomfield is a city in Cedar Township, Callaway County, Missouri, United States. As of the 2020 census, New Bloomfield had a population of 687. It is part of the Jefferson City Metropolitan Statistical Area.",
+"title": "New Bloomfield, Missouri",
+"url": "https://en.wikipedia.org/wiki/New_Bloomfield%2C_Missouri"
+},
 "New Britain|Connecticut": {
 "census": {
 "1880": 11800,
