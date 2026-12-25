@@ -9567,6 +9567,28 @@
 "title": "Mustang, Oklahoma",
 "url": "https://en.wikipedia.org/wiki/Mustang%2C_Oklahoma"
 },
+"Nampa|Idaho": {
+"census": {
+"1890": 347,
+"1900": 799,
+"1910": 4205,
+"1920": 7621,
+"1930": 8206,
+"1940": 12149,
+"1950": 16185,
+"1960": 18013,
+"1970": 20768,
+"1980": 25112,
+"1990": 28365,
+"2000": 51867,
+"2010": 81557,
+"2020": 100200
+},
+"census_checked": "2026-12-25T19:50:19+00:00",
+"extract": "Nampa is the most populous city in Canyon County, Idaho, United States. The population was 100,200 at the 2020 census. It is Idaho's third-most populous city.",
+"title": "Nampa, Idaho",
+"url": "https://en.wikipedia.org/wiki/Nampa%2C_Idaho"
+},
 "Naples|Florida": {
 "census": {
 "1930": 391,

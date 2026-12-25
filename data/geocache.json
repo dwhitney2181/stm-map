@@ -5494,6 +5494,13 @@
 "osm": "Mustang, Canadian County, Oklahoma, 73064, United States",
 "tried": "2026-11-29T18:34:47+00:00"
 },
+"nampa|idaho": {
+"kind": "boundary/administrative",
+"lat": 43.57804,
+"lon": -116.56169,
+"osm": "Nampa, Canyon County, Idaho, United States",
+"tried": "2026-12-25T19:50:19+00:00"
+},
 "naples|florida": {
 "kind": "boundary/administrative",
 "lat": 26.1422,
