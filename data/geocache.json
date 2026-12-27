@@ -5221,6 +5221,13 @@
 "osm": "Menomonie, Dunn County, Wisconsin, 54751, United States",
 "tried": "2026-11-29T18:43:31+00:00"
 },
+"meridian|mississippi": {
+"kind": "boundary/administrative",
+"lat": 32.36431,
+"lon": -88.70366,
+"osm": "Meridian, Lauderdale County, Mississippi, United States",
+"tried": "2026-12-27T16:10:53+00:00"
+},
 "mexborough|south yorkshire,\nuk": {
 "kind": "place/town",
 "lat": 53.49371,

@@ -8813,6 +8813,30 @@
 "title": "Menomonie, Wisconsin",
 "url": "https://en.wikipedia.org/wiki/Menomonie%2C_Wisconsin"
 },
+"Meridian|Mississippi": {
+"census": {
+"1870": 2709,
+"1880": 4008,
+"1890": 10624,
+"1900": 14050,
+"1910": 23285,
+"1920": 23339,
+"1930": 31954,
+"1940": 35481,
+"1950": 41893,
+"1960": 49374,
+"1970": 45083,
+"1980": 46577,
+"1990": 41036,
+"2000": 39968,
+"2010": 41148,
+"2020": 35052
+},
+"census_checked": "2026-12-27T16:10:53+00:00",
+"extract": "Meridian is the eighth most populous city in the U.S. state of Mississippi, with a population of 35,052 at the 2020 census. It is the county seat of Lauderdale County and the principal city of the Meridian, Mississippi Micropolitan Statistical Area. Along major highways, the city is 93 mi (150 km) east of Jackson; 154 mi (248 km) southwest of Birmingham, Alabama; 202 mi (325 km) northeast of New Orleans, Louisiana; and 231 mi (372 km) southeast of Memphis, Tennessee.",
+"title": "Meridian, Mississippi",
+"url": "https://en.wikipedia.org/wiki/Meridian%2C_Mississippi"
+},
 "Mexborough|South Yorkshire, England": {
 "census_checked": "2026-12-01T05:50:03+00:00",
 "extract": "Mexborough is a town in the City of Doncaster District, South Yorkshire, England, between Manvers and Denaby Main, on the River Don close to where it joins the River Dearne, and the A6023 road. It is contiguous with Swinton to the southwest and Conisbrough to the east.",
