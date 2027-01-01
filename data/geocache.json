@@ -8125,6 +8125,13 @@
 "osm": "Woonsocket, Providence County, Rhode Island, 02895, United States",
 "tried": "2026-11-29T18:35:36+00:00"
 },
+"wylie|texas": {
+"kind": "boundary/administrative",
+"lat": 33.01516,
+"lon": -96.5388,
+"osm": "Wylie, Collin County, Texas, United States",
+"tried": "2027-01-01T21:20:35+00:00"
+},
 "yankton|south dakota": {
 "kind": "boundary/administrative",
 "lat": 42.87129,

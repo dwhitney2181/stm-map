@@ -14971,6 +14971,28 @@
 "title": "Woonsocket, Rhode Island",
 "url": "https://en.wikipedia.org/wiki/Woonsocket%2C_Rhode_Island"
 },
+"Wylie|Texas": {
+"census": {
+"1890": 239,
+"1900": 773,
+"1910": 620,
+"1920": 945,
+"1930": 771,
+"1940": 914,
+"1950": 1295,
+"1960": 1804,
+"1970": 2675,
+"1980": 3152,
+"1990": 8716,
+"2000": 15132,
+"2010": 41427,
+"2020": 57526
+},
+"census_checked": "2027-01-01T21:20:36+00:00",
+"extract": "Wylie is a city and northeastern suburb of Dallas, that was once solely located in Collin County, but now extends into neighboring Dallas and Rockwall counties in the U.S. state of Texas. It is located on State Route 78 about 24 miles (39 km) northeast of central Dallas and centrally located between nearby Lavon Lake and Lake Ray Hubbard.",
+"title": "Wylie, Texas",
+"url": "https://en.wikipedia.org/wiki/Wylie%2C_Texas"
+},
 "Yankton|South Dakota": {
 "census": {
 "1880": 3431,
